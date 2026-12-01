@@ -294,17 +294,25 @@ def _strip_hints(text):
 
 
 def _rebuild_pages():
-    """Regenerate docs/index.html and auto-push to update GitHub Pages."""
+    """Regenerate docs/index.html + api/status.json and auto-push."""
     try:
         html = pages.build()
         out = os.path.join(pages.DOCS_DIR, "index.html")
         os.makedirs(os.path.dirname(out), exist_ok=True)
         with open(out, "w") as f:
             f.write(html)
+
+        api_json = pages.build_api()
+        api_out = os.path.join(pages.DOCS_DIR, "api", "status.json")
+        os.makedirs(os.path.dirname(api_out), exist_ok=True)
+        with open(api_out, "w") as f:
+            f.write(api_json)
+
         repo_root = os.path.dirname(catalogue.ROOT)
         progress_rel = os.path.relpath(progress.path(), repo_root)
         docs_rel = os.path.relpath(out, repo_root)
-        subprocess.run(["git", "add", progress_rel, docs_rel],
+        api_rel = os.path.relpath(api_out, repo_root)
+        subprocess.run(["git", "add", progress_rel, docs_rel, api_rel],
                        cwd=repo_root, capture_output=True)
         subprocess.run(["git", "commit", "-m", "Update progress dashboard"],
                        cwd=repo_root, capture_output=True)
