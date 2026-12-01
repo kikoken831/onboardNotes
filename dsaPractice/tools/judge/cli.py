@@ -370,8 +370,50 @@ def cmd_run(args):
             print(ease_str)
         if verdict == "ACCEPTED":
             _rebuild_pages()
+            _offer_next(problem["slug"])
         print()
     sys.exit(0 if verdict == "ACCEPTED" else 1)
+
+
+def _offer_next(just_solved_slug):
+    """After a successful run, offer to open the next problem."""
+    state = progress.load()
+    due = progress.due_now(state)
+
+    nxt = None
+    if due:
+        nxt = catalogue.by_slug(due[0])
+        label = "re-solve due"
+    else:
+        for p in catalogue.all_problems():
+            if not catalogue.is_implemented(p):
+                continue
+            e = state["problems"].get(p["slug"])
+            if e and e["solved"]:
+                continue
+            nxt = p
+            label = "next new"
+            break
+
+    if not nxt:
+        return
+
+    slug = nxt["slug"]
+    cmd = "judge open %s" % slug
+    if nxt.get("slug") in [s for s in progress.due_now(state)]:
+        cmd = "judge open %s --reset" % slug
+
+    print()
+    print("  %s  %s  %s" % (bold("up next:"), bold(slug),
+                             dim("(%s)" % label)))
+    try:
+        ans = input("  open it? [Y/n] ").strip().lower()
+    except (EOFError, KeyboardInterrupt):
+        print()
+        return
+
+    if ans in ("", "y", "yes"):
+        main(["open", slug] + (["--reset"] if label == "re-solve due" else []))
 
 
 # ----------------------------------------------------------------------- time
@@ -508,7 +550,7 @@ def cmd_next(args):
             print("  %s" % bold("re-solve due"))
             print(dim("  You solved this before. Do it again from a blank file."))
             print()
-            _print_pick(problem)
+            _print_pick(problem, is_due=True)
             return
 
     candidates = []
@@ -535,13 +577,18 @@ def cmd_next(args):
     _print_pick(candidates[0])
 
 
-def _print_pick(problem):
+def _print_pick(problem, is_due=False):
     print("  %s  %s" % (bold(problem["slug"]),
                         dim(problem.get("difficulty", "") + " · tier %d" % problem["tier"])))
     print(dim("  %s" % ", ".join(problem.get("pattern", []))))
     print()
-    print("    judge open %s" % problem["slug"])
-    print()
+    try:
+        ans = input("  open it? [Y/n] ").strip().lower()
+    except (EOFError, KeyboardInterrupt):
+        print()
+        return
+    if ans in ("", "y", "yes"):
+        main(["open", problem["slug"]] + (["--reset"] if is_due else []))
 
 
 # ---------------------------------------------------------------------- due
@@ -699,9 +746,68 @@ def cmd_pages(args):
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w") as f:
         f.write(html)
+
+    api_json = pages.build_api()
+    api_out = os.path.join(pages.DOCS_DIR, "api", "status.json")
+    os.makedirs(os.path.dirname(api_out), exist_ok=True)
+    with open(api_out, "w") as f:
+        f.write(api_json)
+
     print()
     print("  %s" % bold(out))
+    print("  %s" % bold(api_out))
     print(dim("  commit and push to update GitHub Pages"))
+    print()
+
+
+# ----------------------------------------------------------------------- undo
+
+def cmd_undo(args):
+    result = progress.pop_undo()
+    if result is None:
+        die("nothing to undo (only the last judge run can be undone)")
+    slug, snapshot = result
+    state = progress.load()
+    if slug not in state["problems"]:
+        die("problem %s not found in progress" % slug)
+
+    current = state["problems"][slug]
+    print()
+    print("  %s  %s" % (bold("undo last run:"), bold(slug)))
+    print()
+
+    def _show(label, key, fmt=str):
+        old, new = fmt(snapshot.get(key)), fmt(current.get(key))
+        if old != new:
+            print("  %-14s %s → %s" % (label, new, old))
+
+    _show("verdict", "last_verdict")
+    _show("attempts", "attempts")
+    _show("repetition", "repetition")
+    _show("interval", "interval", lambda v: "%sd" % v)
+    _show("ease", "ease", lambda v: "%.2f" % v if v else "?")
+    if snapshot.get("due") and current.get("due"):
+        import time as _t
+        old_days = max(1, int((snapshot["due"] - _t.time()) / 86400 + 0.5))
+        new_days = max(1, int((current["due"] - _t.time()) / 86400 + 0.5))
+        if old_days != new_days:
+            print("  %-14s in %sd → in %sd" % ("due", new_days, old_days))
+    print()
+
+    try:
+        ans = input("  restore? [Y/n] ").strip().lower()
+    except (EOFError, KeyboardInterrupt):
+        print()
+        return
+
+    if ans not in ("", "y", "yes"):
+        print(dim("  cancelled"))
+        return
+
+    state["problems"][slug] = snapshot
+    progress.save(state)
+    _rebuild_pages()
+    print(green("  restored ✓"))
     print()
 
 
@@ -775,6 +881,9 @@ def main(argv=None):
 
     p = sub.add_parser("pages", help="generate GitHub Pages dashboard")
     p.set_defaults(func=cmd_pages)
+
+    p = sub.add_parser("undo", help="undo the last judge run")
+    p.set_defaults(func=cmd_undo)
 
     args = ap.parse_args(argv)
     if not getattr(args, "func", None):

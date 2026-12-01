@@ -1,0 +1,55 @@
+{
+  "generated": 1796139540.1386409,
+  "generated_iso": "2026-12-01T23:39:00.138641",
+  "total_solved": 115,
+  "total_implemented": 306,
+  "due": [
+    {
+      "slug": "find-the-town-judge",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Hash Table",
+        "Graph Theory"
+      ],
+      "overdue_days": 0,
+      "statement": "# Find the Town Judge\n\nLeetCode 997 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-the-town-judge/\n\n## Brief\n\nPeople are labelled `1..n`. `trust[i] = [a, b]` means `a` trusts `b`. The town judge, if one\nexists, **trusts nobody** and is **trusted by everybody else**. There is at most one. Return\nthe judge's label, or `-1`.\n\n## Constraints\n\n- `1 <= n <= 1000`\n- `0 <= trust.length <= 10^4`\n- all pairs unique, `a != b`\n\n## Examples\n\n```\nn=2, [[1,2]]              ->  2\nn=3, [[1,3],[2,3]]        ->  3\nn=3, [[1,3],[2,3],[3,1]]  ->  -1    3 trusts someone\n```\n\n## Signature\n\n```java\npublic int findJudge(int n, int[][] trust)\n```\n\n## Target complexity\n\nO(n + trust.length), O(n) space."
+    }
+  ],
+  "next_new": [
+    {
+      "slug": "kth-largest-element-in-a-stream",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Design",
+        "Heap (Priority Queue)",
+        "Data Stream"
+      ],
+      "statement": "# Kth Largest Element in a Stream\n\nLeetCode 703 \u00b7 Easy \u00b7 https://leetcode.com/problems/kth-largest-element-in-a-stream/\n\n## Brief\n\nConstruct with `k` and initial values `nums`. Each `add(val)` inserts `val` and returns the\n**k-th largest** value seen so far (counting duplicates). It is guaranteed there are at least\n`k` values whenever `add` returns.\n\nDesign problem: implement `class KthLargest`.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- `1 <= k <= nums.length + 1`\n- at most `10^4` calls to `add`\n\n## Examples\n\n```\n[\"KthLargest\",\"add\",\"add\",\"add\",\"add\",\"add\"]\n[[3,[4,5,8,2]],[3],[5],[10],[9],[4]]\n->  [null,4,5,5,8,8]\n```\n\n## Signature\n\n```java\nclass KthLargest {\n\n    public KthLargest(int k, int[] nums) {\n\n    }\n\n    public int add(int val) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log k) per `add`, O(k) space."
+    },
+    {
+      "slug": "flipping-an-image",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ],
+      "statement": "# Flipping an Image\n\nLeetCode 832 \u00b7 Easy \u00b7 https://leetcode.com/problems/flipping-an-image/\n\n## Brief\n\nFor an `n \u00d7 n` binary matrix, reverse each row, then invert every bit (`0 \u2194 1`). Return the\nresult.\n\n## Constraints\n\n- `1 <= n <= 20`\n- cells are `0` or `1`\n\n## Examples\n\n```\n[[1,1,0],[1,0,1],[0,0,0]]  ->  [[1,0,0],[0,1,0],[1,1,1]]\n```\n\n## Signature\n\n```java\npublic int[][] flipAndInvertImage(int[][] image)\n```\n\n## Target complexity\n\nO(n\u00b2), and in place if you like."
+    },
+    {
+      "slug": "transpose-matrix",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "statement": "# Transpose Matrix\n\nLeetCode 867 \u00b7 Easy \u00b7 https://leetcode.com/problems/transpose-matrix/\n\n## Brief\n\nReturn the transpose of an `m \u00d7 n` matrix: rows become columns, so the result is `n \u00d7 m`\nwith `t[j][i] = matrix[i][j]`.\n\n## Constraints\n\n- `1 <= m, n <= 1000`, `1 <= m \u00d7 n <= 10^5`\n\n## Examples\n\n```\n[[1,2,3],[4,5,6],[7,8,9]]  ->  [[1,4,7],[2,5,8],[3,6,9]]\n[[1,2,3],[4,5,6]]          ->  [[1,4],[2,5],[3,6]]\n```\n\n## Signature\n\n```java\npublic int[][] transpose(int[][] matrix)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
+    }
+  ]
+}

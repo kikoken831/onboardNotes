@@ -173,14 +173,97 @@ h2 { font-size: 1rem; font-weight: 600; color: var(--fg-bright); margin-bottom: 
 .badge-hard { background: var(--red); color: #fff; }
 .badge-drill { background: var(--accent); color: #fff; }
 
-.group-label { font-size: 0.78rem; color: var(--fg-muted); padding: 10px 0 4px; }
+.group-label { font-size: 0.78rem; color: var(--fg-muted); padding: 10px 0 4px; display: flex; align-items: center; gap: 8px; }
+.group-count { background: var(--accent); color: #fff; font-size: 0.7rem; font-weight: 600; padding: 1px 7px; border-radius: 10px; }
 .empty { color: var(--fg-muted); font-size: 0.85rem; font-style: italic; }
+
+.due-item.tappable { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.due-item.tappable:active { background: var(--border); }
+
+/* statement modal */
+.modal-overlay {
+  display: none; position: fixed; inset: 0; z-index: 200;
+  background: rgba(0,0,0,0.6); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+}
+.modal-overlay.open { display: flex; align-items: flex-end; justify-content: center; }
+.modal {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 16px 16px 0 0; width: 100%; max-width: 640px;
+  max-height: 92vh; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 0; animation: slideUp 0.25s ease;
+}
+@keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+.modal-handle { width: 36px; height: 4px; background: var(--fg-muted); border-radius: 2px; margin: 10px auto 0; opacity: 0.5; }
+.modal-header {
+  position: sticky; top: 0; background: var(--bg-card); z-index: 1;
+  padding: 16px 20px 12px; border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.modal-header h3 { font-size: 0.95rem; font-weight: 600; color: var(--fg-bright); margin: 0; word-break: break-word; }
+.modal-close {
+  background: none; border: none; color: var(--fg-muted); font-size: 1.5rem;
+  padding: 4px 8px; cursor: pointer; flex-shrink: 0; line-height: 1;
+}
+.modal-body {
+  padding: 16px 20px 32px; font-size: 0.88rem; line-height: 1.6;
+  padding-bottom: max(32px, env(safe-area-inset-bottom, 0px));
+}
+.modal-body h1, .modal-body h2 { font-size: 0.92rem; font-weight: 600; color: var(--fg-bright); margin: 18px 0 8px; }
+.modal-body h1:first-child { margin-top: 0; }
+.modal-body p { margin: 8px 0; }
+.modal-body ul, .modal-body ol { margin: 8px 0; padding-left: 20px; }
+.modal-body code {
+  font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
+  background: var(--bg); padding: 1px 5px; border-radius: 3px;
+}
+.modal-body pre {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+  padding: 12px 14px; overflow-x: auto; margin: 10px 0;
+  font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; line-height: 1.5;
+}
+.modal-body pre code { background: none; padding: 0; }
 
 @media (max-width: 600px) {
   .stats { grid-template-columns: repeat(2, 1fr); }
   .due-item { flex-wrap: wrap; }
   .due-item .meta { margin-left: 0; }
 }
+@media (min-width: 641px) {
+  .modal { border-radius: 12px; max-height: 85vh; margin-bottom: 5vh; }
+  .modal-handle { display: none; }
+}
+
+/* catch-up / mark-done */
+.done-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--green-2); color: #fff; border: none; border-radius: 8px;
+  padding: 10px 18px; font-size: 0.88rem; font-weight: 600; cursor: pointer;
+  width: 100%; justify-content: center; margin-top: 12px;
+  -webkit-tap-highlight-color: transparent;
+}
+.done-btn.is-done { background: var(--fg-muted); }
+.done-btn:active { opacity: 0.8; }
+.due-item .done-check {
+  color: var(--green-4); font-weight: 700; margin-right: 4px; flex-shrink: 0;
+}
+.due-item.marked-done .slug { text-decoration: line-through; opacity: 0.5; }
+.catchup-card { border-left: 3px solid var(--green-4); }
+.catchup-card .catchup-list { list-style: none; padding: 0; margin: 8px 0 0; }
+.catchup-card .catchup-list li {
+  padding: 6px 0; font-family: 'JetBrains Mono', monospace; font-size: 0.82rem;
+  display: flex; align-items: center; gap: 8px;
+}
+.catchup-card .catchup-list li .undo-btn {
+  background: none; border: none; color: var(--red); font-size: 0.78rem;
+  cursor: pointer; padding: 2px 6px; -webkit-tap-highlight-color: transparent;
+}
+.catchup-copy {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 6px;
+  padding: 10px 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem;
+  line-height: 1.5; margin: 10px 0 0; white-space: pre-wrap; word-break: break-all;
+  color: var(--fg); user-select: all; -webkit-user-select: all;
+}
+.copy-hint { font-size: 0.75rem; color: var(--fg-muted); margin-top: 4px; }
 </style>
 
 <div class="wrap">
@@ -193,6 +276,13 @@ h2 { font-size: 1rem; font-weight: 600; color: var(--fg-bright); margin-bottom: 
   <div class="card">
     <h2>Progress by Tier</h2>
     <div style="overflow-x:auto"><table class="tier-table" id="tier-table"></table></div>
+  </div>
+  <div class="card catchup-card" id="catchup-card" style="display:none">
+    <h2>Catch-up <span id="catchup-count" class="group-count"></span></h2>
+    <p style="color:var(--fg-muted);font-size:0.82rem;margin:0 0 8px">Marked done on phone — run these when back on your machine</p>
+    <ul class="catchup-list" id="catchup-list"></ul>
+    <div class="catchup-copy" id="catchup-copy"></div>
+    <div class="copy-hint">Tap above to select, then copy</div>
   </div>
   <div class="card">
     <h2>Due Today</h2>
@@ -207,6 +297,16 @@ h2 { font-size: 1rem; font-weight: 600; color: var(--fg-bright); margin-bottom: 
   </div>
 </div>
 <div class="tooltip" id="tooltip"></div>
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-header">
+      <h3 id="modal-title"></h3>
+      <button class="modal-close" id="modal-close">&times;</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
 
 <script>
 const DATA = __DATA_PLACEHOLDER__;
@@ -256,8 +356,10 @@ function render() {
   } else {
     dueEl.innerHTML = '<ul class="due-list">' + d.due_today.map(p => {
       const badge = diffBadge(p.difficulty);
+      const has = d.statements && d.statements[p.slug];
+      const tap = has ? 'tappable' : '';
       const overdue = p.overdue_days >= 1 ? `<span style="color:var(--orange)">${p.overdue_days}d overdue</span>` : '';
-      return `<li class="due-item">${badge}<span class="slug">${p.slug}</span><span class="meta">${p.patterns} ${overdue}</span></li>`;
+      return `<li class="due-item ${tap}" ${has ? `data-slug="${p.slug}"` : ''}>${badge}<span class="slug">${p.slug}</span><span class="meta">${p.patterns} ${overdue}</span></li>`;
     }).join('') + '</ul>';
   }
 
@@ -272,16 +374,80 @@ function render() {
     });
     let html = '';
     Object.keys(groups).sort((a,b) => a - b).forEach(days => {
-      html += `<div class="group-label">in ${days} day${days == 1 ? '' : 's'}</div><ul class="due-list">`;
+      const count = groups[days].length;
+      html += `<div class="group-label">in ${days} day${days == 1 ? '' : 's'} <span class="group-count">${count}</span></div><ul class="due-list">`;
       groups[days].forEach(p => {
         const badge = diffBadge(p.difficulty);
-        html += `<li class="due-item">${badge}<span class="slug">${p.slug}</span><span class="meta">${p.patterns}</span></li>`;
+        const has = d.statements && d.statements[p.slug];
+        const tap = has ? 'tappable' : '';
+        html += `<li class="due-item ${tap}" ${has ? `data-slug="${p.slug}"` : ''}>${badge}<span class="slug">${p.slug}</span><span class="meta">${p.patterns}</span></li>`;
       });
       html += '</ul>';
     });
     upEl.innerHTML = html;
   }
 }
+
+// --- statement modal ---
+function mdToHtml(md) {
+  let html = md
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/^### (.+)$/gm, '<h3>$1</h3>')
+    .replace(/^## (.+)$/gm, '<h2>$1</h2>')
+    .replace(/^# (.+)$/gm, '<h1>$1</h1>');
+  // code blocks
+  html = html.replace(/```(\w*)\n([\s\S]*?)```/g, (_, lang, code) =>
+    `<pre><code>${code.trimEnd()}</code></pre>`);
+  // inline code
+  html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+  // bold
+  html = html.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // list items
+  html = html.replace(/^- (.+)$/gm, '<li>$1</li>');
+  html = html.replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`);
+  // paragraphs: wrap non-tag lines separated by blank lines
+  html = html.replace(/\n{2,}/g, '\n\n');
+  const blocks = html.split('\n\n');
+  html = blocks.map(b => {
+    b = b.trim();
+    if (!b) return '';
+    if (/^<(h[1-3]|pre|ul|ol|li|div)/.test(b)) return b;
+    return `<p>${b.replace(/\n/g, '<br>')}</p>`;
+  }).join('\n');
+  return html;
+}
+
+function openStatement(slug) {
+  const stmt = DATA.statements && DATA.statements[slug];
+  if (!stmt) return;
+  const overlay = document.getElementById('modal-overlay');
+  document.getElementById('modal-title').textContent = slug;
+  const done = loadDone();
+  const isDone = done.has(slug);
+  document.getElementById('modal-body').innerHTML = mdToHtml(stmt) +
+    `<button class="done-btn ${isDone ? 'is-done' : ''}" id="modal-done-btn" data-slug="${slug}">${isDone ? 'Marked done' : 'Mark done'}</button>`;
+  document.getElementById('modal-done-btn').addEventListener('click', function() {
+    const d = loadDone();
+    if (d.has(slug)) unmarkDone(slug); else markDone(slug);
+  });
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modal-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.getElementById('modal-close').addEventListener('click', closeModal);
+document.getElementById('modal-overlay').addEventListener('click', e => {
+  if (e.target === e.currentTarget) closeModal();
+});
+
+document.addEventListener('click', e => {
+  const item = e.target.closest('.due-item[data-slug]');
+  if (item) openStatement(item.dataset.slug);
+});
 
 function diffBadge(diff) {
   const cls = {'Easy':'badge-easy','Medium':'badge-medium','Hard':'badge-hard','Drill':'badge-drill'}[diff] || 'badge-drill';
@@ -373,7 +539,72 @@ function renderHeatmap(dailyActivity) {
   container.addEventListener('mouseout', () => { tooltip.style.display = 'none'; });
 }
 
+// --- localStorage catch-up checklist ---
+const DONE_KEY = 'dsa-done-slugs';
+function loadDone() {
+  try { return new Set(JSON.parse(localStorage.getItem(DONE_KEY) || '[]')); }
+  catch(e) { return new Set(); }
+}
+function saveDone(s) {
+  try { localStorage.setItem(DONE_KEY, JSON.stringify([...s])); } catch(e) {}
+}
+function markDone(slug) {
+  const done = loadDone(); done.add(slug); saveDone(done);
+  refreshDoneUI();
+}
+function unmarkDone(slug) {
+  const done = loadDone(); done.delete(slug); saveDone(done);
+  refreshDoneUI();
+}
+function refreshDoneUI() {
+  const done = loadDone();
+  // update due/upcoming item styling
+  document.querySelectorAll('.due-item[data-slug]').forEach(el => {
+    const slug = el.dataset.slug;
+    if (done.has(slug)) {
+      el.classList.add('marked-done');
+      if (!el.querySelector('.done-check'))
+        el.insertAdjacentHTML('afterbegin', '<span class="done-check">&#10003;</span>');
+    } else {
+      el.classList.remove('marked-done');
+      const chk = el.querySelector('.done-check');
+      if (chk) chk.remove();
+    }
+  });
+  // update modal button if open
+  const btn = document.getElementById('modal-done-btn');
+  if (btn) {
+    const slug = btn.dataset.slug;
+    if (done.has(slug)) {
+      btn.textContent = 'Marked done';
+      btn.classList.add('is-done');
+    } else {
+      btn.textContent = 'Mark done';
+      btn.classList.remove('is-done');
+    }
+  }
+  // catch-up card
+  const card = document.getElementById('catchup-card');
+  const list = document.getElementById('catchup-list');
+  const copyBox = document.getElementById('catchup-copy');
+  const countEl = document.getElementById('catchup-count');
+  if (done.size === 0) { card.style.display = 'none'; return; }
+  card.style.display = '';
+  countEl.textContent = done.size;
+  list.innerHTML = [...done].map(s =>
+    `<li><span>${s}</span><button class="undo-btn" data-undo="${s}">&times; undo</button></li>`
+  ).join('');
+  copyBox.textContent = [...done].map(s => `judge open ${s} --reset && judge run ${s}`).join('\n');
+}
+
+// hook undo buttons in catch-up card
+document.getElementById('catchup-list').addEventListener('click', e => {
+  const btn = e.target.closest('[data-undo]');
+  if (btn) unmarkDone(btn.dataset.undo);
+});
+
 render();
+refreshDoneUI();
 </script>"""
 
 
@@ -428,6 +659,33 @@ def _streak(daily):
     return count
 
 
+def _read_statement(slug):
+    """Read statement.md for a problem, stripping hints. Returns None if missing."""
+    p = catalogue.by_slug(slug)
+    if not p:
+        return None
+    paths = catalogue.paths(p)
+    stmt_path = paths["statement"]
+    if not os.path.exists(stmt_path):
+        return None
+    with open(stmt_path) as f:
+        text = f.read()
+    # Strip everything from ## Hints onward
+    lines, skipping = [], False
+    for line in text.splitlines():
+        if line.strip().startswith("## Hints"):
+            break
+        # Also strip "## The skill" section (spoilers)
+        if line.strip().startswith("## The skill"):
+            skipping = True
+            continue
+        if skipping and line.startswith("## "):
+            skipping = False
+        if not skipping:
+            lines.append(line)
+    return "\n".join(lines).rstrip()
+
+
 def build():
     """Generate docs/index.html with embedded progress data."""
     state = progress.load()
@@ -479,6 +737,18 @@ def build():
             "days_until": max(1, int((due_epoch - now) / 86400 + 0.5)),
         })
 
+    # embed statements for due + upcoming problems
+    statements = {}
+    for slug in due_slugs:
+        stmt = _read_statement(slug)
+        if stmt:
+            statements[slug] = stmt
+    for due_epoch, slug in upcoming_raw:
+        if slug not in statements:
+            stmt = _read_statement(slug)
+            if stmt:
+                statements[slug] = stmt
+
     daily = _daily_activity(state)
 
     data = {
@@ -494,6 +764,7 @@ def build():
         "tiers": [tiers[t] for t in sorted(tiers)],
         "due_today": due_today,
         "upcoming": upcoming_list,
+        "statements": statements,
     }
 
     html = _TEMPLATE_TOP.replace("__DATA_PLACEHOLDER__", json.dumps(data))
@@ -505,3 +776,62 @@ def build():
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n"
             + head_content +
             "</head>\n<body>\n" + body_content + "\n</body>\n</html>\n")
+
+
+def build_api():
+    """Generate docs/api/status.json with due and next-new problems for agents."""
+    state = progress.load()
+    all_problems = catalogue.all_problems()
+    now = time.time()
+
+    due_slugs = progress.due_now(state)
+    due_list = []
+    for slug in due_slugs:
+        p = catalogue.by_slug(slug)
+        if not p:
+            continue
+        e = state["problems"][slug]
+        entry = {
+            "slug": slug,
+            "difficulty": p.get("difficulty", ""),
+            "tier": p["tier"],
+            "patterns": p.get("pattern", []),
+            "overdue_days": max(0, int((now - e["due"]) / 86400)),
+        }
+        stmt = _read_statement(slug)
+        if stmt:
+            entry["statement"] = stmt
+        due_list.append(entry)
+
+    # next new: unsolved, implemented, catalogue order (same logic as cmd_next)
+    next_new = []
+    for p in all_problems:
+        if not catalogue.is_implemented(p):
+            continue
+        e = state["problems"].get(p["slug"])
+        if e and e["solved"]:
+            continue
+        entry = {
+            "slug": p["slug"],
+            "difficulty": p.get("difficulty", ""),
+            "tier": p["tier"],
+            "patterns": p.get("pattern", []),
+        }
+        stmt = _read_statement(p["slug"])
+        if stmt:
+            entry["statement"] = stmt
+        next_new.append(entry)
+        if len(next_new) >= 3:
+            break
+
+    total_solved = sum(1 for e in state["problems"].values() if e.get("solved"))
+    total_implemented = sum(1 for p in all_problems if catalogue.is_implemented(p))
+
+    return json.dumps({
+        "generated": now,
+        "generated_iso": datetime.fromtimestamp(now).isoformat(),
+        "total_solved": total_solved,
+        "total_implemented": total_implemented,
+        "due": due_list,
+        "next_new": next_new,
+    }, indent=2)

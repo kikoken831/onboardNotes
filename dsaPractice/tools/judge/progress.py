@@ -24,6 +24,7 @@ Ease adjusts after each review:
     ease = max(1.3, ease)
 """
 
+import copy
 import json
 import os
 import time
@@ -146,6 +147,30 @@ def mark_opened(slug):
     save(state)
 
 
+def _undo_path():
+    return os.path.join(catalogue.ROOT, ".progress_undo.json")
+
+
+def save_undo(slug, entry_snapshot):
+    """Save a pre-run snapshot so `judge undo` can restore it."""
+    data = {"slug": slug, "snapshot": entry_snapshot, "saved_at": time.time()}
+    tmp = _undo_path() + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(data, f, indent=2)
+    os.replace(tmp, _undo_path())
+
+
+def pop_undo():
+    """Load and delete the undo snapshot. Returns (slug, snapshot) or None."""
+    p = _undo_path()
+    if not os.path.exists(p):
+        return None
+    with open(p) as f:
+        data = json.load(f)
+    os.remove(p)
+    return data["slug"], data["snapshot"]
+
+
 def record(slug, verdict, elapsed_ms=None, full=True):
     """
     Log one attempt and move the SM-2 schedule. Returns (entry, event).
@@ -158,6 +183,8 @@ def record(slug, verdict, elapsed_ms=None, full=True):
     state = load()
     e = entry(state, slug)
     now = time.time()
+
+    save_undo(slug, copy.deepcopy(e))
 
     e["attempts"] += 1
     e["last_verdict"] = verdict

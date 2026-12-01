@@ -173,6 +173,63 @@ cat drills/00-java-mechanics/README.md    # tier 0, read it once
 ./judge next --tier 1
 ```
 
+### The 17 Tier 2 groups
+
+Where each tier 1 sub-skill pays off on a real LeetCode Easy.
+
+| Group | Problems | What it tests |
+|---|---|---|
+| write-index | 9 | two-pointer removal, merge, parity partition on real arrays |
+| hash-counting | 8 | frequency maps, set intersection, character counting, graph degree |
+| recursion-shape | 7 | inorder/preorder/postorder, diameter, balance check, symmetry, BST range sum |
+| design | 6 | queue-from-stacks, stack-from-queues, hashset, hashmap, parking, stream counter |
+| binary-search | 5 | insert position, guess game, coins, sqrt, perfect square |
+| string | 4 | reverse, merge alternately, parsing, word splitting |
+| matrix | 3 | transpose, reshape, row sums |
+| dynamic-programming | 3 | fibonacci, tribonacci, min-cost climbing stairs |
+| grid-search | 2 | island perimeter, flood fill |
+| heap | 2 | last stone weight, kth-largest stream |
+| prefix-sum | 2 | running sum, pivot index |
+| monotonic-stack | 2 | baseball game (stack simulation), remove adjacent duplicates |
+| greedy | 2 | assign cookies, lemonade change |
+| union-find | 1 | find if path exists in graph |
+| bit-manipulation | 1 | power of two |
+| BST | 1 | search in a binary search tree |
+
+Five tier 1 groups — **backtracking, trie, topological sort, iterative-traversal,
+and linked-list** — have no tier 2 entry because LeetCode has no Easy problems for
+them. They jump directly to tier 3 Mediums.
+
+### Tier 3 pattern groups
+
+The 179-problem target list. Problems appear in multiple groups when they use
+multiple patterns. Difficulty breakdown: 41 Easy, 112 Medium, 26 Hard.
+
+| Group | Total | E / M / H | What it tests |
+|---|---|---|---|
+| dynamic-programming | 30 | 4 / 22 / 4 | 1D/2D state, memoisation → tabulation, knapsack, LIS, interval DP |
+| two-pointers | 27 | 8 / 17 / 2 | shrink-from-both, fast/slow, partition, linked-list pointer chasing |
+| backtracking | 23 | 1 / 18 / 4 | subsets, permutations, combinations, pruning, constraint propagation |
+| tree-traversal | 20 | 9 / 9 / 2 | level-order, zigzag, path sums, LCA, serialize/deserialize, max-path |
+| linked-list | 18 | 7 / 9 / 2 | reverse, merge, cycle detection, reorder, k-group, sort |
+| binary-search | 18 | 3 / 13 / 2 | rotated arrays, search space, 2D matrix, kth-smallest, peak finding |
+| heap | 18 | 0 / 10 / 8 | top-k, merge-k, median stream, sliding window, scheduling, autocomplete |
+| sliding-window | 13 | 1 / 7 / 5 | variable-size with hashmap, fixed-size, minimum window, concatenation |
+| hash-table | 10 | 5 / 4 / 1 | two-sum, anagram grouping, duplicate detection, set-matrix-zeroes |
+| trie | 10 | 1 / 4 / 5 | insert/search, wildcard, word-break, prefix/suffix, autocomplete |
+| graph-traversal | 7 | 0 / 6 / 1 | course schedule, clone, components, alien dictionary, min-height trees |
+| prefix-sum | 5 | 1 / 4 / 0 | range queries, product-except-self, subarray product, meeting rooms |
+| stack | 5 | 3 / 1 / 1 | valid parentheses, backspace compare, max-frequency stack |
+| union-find | 4 | 0 / 4 / 0 | connected components, longest consecutive, graph validity, islands |
+| topological-sort | 4 | 0 / 3 / 1 | course ordering, alien dictionary, min-height trees |
+| bit-manipulation | 4 | 3 / 1 / 0 | single number, reverse bits, hamming weight, sum without + |
+| monotonic-stack | 3 | 0 / 1 / 2 | trapping rain water, sliding-window max, max binary tree |
+| grid-search | 3 | 0 / 3 / 0 | word search, number of islands, pacific-atlantic water flow |
+| BST | 3 | 0 / 3 / 0 | validate BST, kth-smallest, LCA in BST |
+| greedy | 2 | 0 / 2 / 0 | gas station, minimum arrows |
+| sorting | 2 | 1 / 1 / 0 | merge intervals, meeting rooms |
+| design | — | — | serialize/deserialize (297, 271), autocomplete (642), max-freq stack (895) |
+
 ---
 
 ## Spaced re-solving
