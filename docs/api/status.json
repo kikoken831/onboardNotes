@@ -1,6 +1,6 @@
 {
-  "generated": 1796215319.3394701,
-  "generated_iso": "2026-12-02T20:41:59.339470",
+  "generated": 1796215326.1168141,
+  "generated_iso": "2026-12-02T20:42:06.116814",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
@@ -50,6 +50,17 @@
       ],
       "overdue_days": 0,
       "statement": "# Mark visited at enqueue, not dequeue\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 994, 1091\n\n## Brief\n\nReturn the number of **enqueue operations** a correct BFS performs while flood-filling\nfrom `(0,0)` over all `0` cells of the grid, counting the initial seed.\n\nFor a correct implementation this equals the number of reachable cells. That is the\nwhole point: if your answer is larger, you enqueued something twice.\n\n## Constraints\n\n- `1 <= rows, cols <= 60`\n\n## Examples\n\n```\n[[0,0],[0,0]]        ->  4\n[[0,1],[1,0]]        ->  1   (only the start is reachable)\n[[0]]                ->  1\n[[1]]                ->  0   (start is a wall)\n[[0,0,0],[0,0,0]]    ->  6\n```\n\n## Signature\n\n```java\npublic int countEnqueues(int[][] grid)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols)."
+    },
+    {
+      "slug": "p-mono-sentinel",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "overdue_days": 0,
+      "statement": "# Flush a monotonic stack with a sentinel\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 84, 42, 654\n\n## Brief\n\nGiven bar `heights`, return the area of the largest rectangle that fits entirely under\nthe histogram. Bars have width 1.\n\n## Constraints\n\n- `0 <= heights.length <= 10^5`\n- `0 <= heights[i] <= 10^4`\n\n## Examples\n\n```\n[2,1,5,6,2,3]  ->  10   (bars 5 and 6, height 5, width 2)\n[2,4]          ->  4\n[]             ->  0\n[5]            ->  5\n[3,3,3]        ->  9\n[0]            ->  0\n```\n\n## Signature\n\n```java\npublic int largestRectangle(int[] heights)\n```\n\n## Target complexity\n\nO(n) time."
     },
     {
       "slug": "arranging-coins",
