@@ -1,21 +1,9 @@
 {
-  "generated": 1796214916.678591,
-  "generated_iso": "2026-12-02T20:35:16.678591",
+  "generated": 1796214921.092958,
+  "generated_iso": "2026-12-02T20:35:21.092958",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "implement-stack-using-queues",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Stack",
-        "Design",
-        "Queue"
-      ],
-      "overdue_days": 0,
-      "statement": "# Implement Stack using Queues\n\nLeetCode 225 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-stack-using-queues/\n\n## Brief\n\nImplement a LIFO stack using **only queues** \u2014 only `add` to the back, `peek`/`poll` from the\nfront, `size` and `isEmpty`. `pop` and `top` are always called on a non-empty stack.\n\nDesign problem: implement `class MyStack`.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls, all valid\n\n## Examples\n\n```\n[\"MyStack\",\"push\",\"push\",\"top\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,2,2,false]\n```\n\n## Signature\n\n```java\nclass MyStack {\n\n    public MyStack() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int top() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nOne operation O(n), the others O(1). The follow-up asks for a **single** queue."
-    },
     {
       "slug": "remove-all-adjacent-duplicates-in-string",
       "difficulty": "Easy",
