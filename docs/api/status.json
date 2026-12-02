@@ -1,20 +1,9 @@
 {
-  "generated": 1796214727.215368,
-  "generated_iso": "2026-12-02T20:32:07.215368",
+  "generated": 1796214732.406948,
+  "generated_iso": "2026-12-02T20:32:12.406948",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-reverse-in-place",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Array",
-        "Two Pointers"
-      ],
-      "overdue_days": 0,
-      "statement": "# Reverse an array in place\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 344, 151, 189\n\n## Brief\n\nReverse `nums` **in place**. No second array.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n\n## Examples\n\n```\n[1,2,3,4]  ->  [4,3,2,1]\n[1,2,3]    ->  [3,2,1]\n[]         ->  []\n[9]        ->  [9]\n```\n\n## Signature\n\n```java\npublic void reverseInPlace(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    },
     {
       "slug": "implement-stack-using-queues",
       "difficulty": "Easy",
