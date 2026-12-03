@@ -1,21 +1,9 @@
 {
-  "generated": 1796310087.207529,
-  "generated_iso": "2026-12-03T23:01:27.207529",
+  "generated": 1796310143.539374,
+  "generated_iso": "2026-12-03T23:02:23.539374",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "binary-tree-preorder-traversal",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Stack",
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 1,
-      "statement": "# Binary Tree Preorder Traversal\n\nLeetCode 144 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-preorder-traversal/\n\n## Brief\n\nReturn the node values in **preorder**: node, left subtree, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [1,2,3]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [1,2,4,5,6,7,3,8,9]\n```\n\n## Signature\n\n```java\npublic List<Integer> preorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
-    },
     {
       "slug": "p-grid-visited-on-enqueue",
       "difficulty": "Drill",
