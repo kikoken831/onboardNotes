@@ -1,6 +1,6 @@
 {
-  "generated": 1796215456.101634,
-  "generated_iso": "2026-12-02T20:44:16.101634",
+  "generated": 1796309529.144799,
+  "generated_iso": "2026-12-03T22:52:09.144799",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
@@ -13,7 +13,7 @@
         "Queue",
         "Data Stream"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Number of Recent Calls\n\nLeetCode 933 \u00b7 Easy \u00b7 https://leetcode.com/problems/number-of-recent-calls/\n\n## Brief\n\n`ping(t)` records a request at time `t` (milliseconds) and returns how many requests\nhappened in the **inclusive** window `[t - 3000, t]`, including this one. Every call uses a\nstrictly larger `t` than the previous.\n\nDesign problem: implement `class RecentCounter`.\n\n## Constraints\n\n- `1 <= t <= 10^9`, strictly increasing\n- at most `10^4` calls\n\n## Examples\n\n```\n[\"RecentCounter\",\"ping\",\"ping\",\"ping\",\"ping\"]\n[[],[1],[100],[3001],[3002]]\n->  [null,1,2,3,3]\n```\n\n## Signature\n\n```java\nclass RecentCounter {\n\n    public RecentCounter() {\n\n    }\n\n    public int ping(int t) {\n\n    }\n}\n```\n\n## Target complexity\n\nAmortised O(1) per call."
     },
     {
@@ -25,7 +25,7 @@
         "Tree",
         "Depth-First Search"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Binary Tree Inorder Traversal\n\nLeetCode 94 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-inorder-traversal/\n\n## Brief\n\nReturn the node values in **inorder**: left subtree, node, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                     ->  [1,3,2]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,2,6,5,7,1,3,9,8]\n[]                               ->  []\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
     },
     {
@@ -37,7 +37,7 @@
         "Tree",
         "Depth-First Search"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Binary Tree Preorder Traversal\n\nLeetCode 144 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-preorder-traversal/\n\n## Brief\n\nReturn the node values in **preorder**: node, left subtree, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [1,2,3]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [1,2,4,5,6,7,3,8,9]\n```\n\n## Signature\n\n```java\npublic List<Integer> preorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
     },
     {
@@ -48,7 +48,7 @@
         "Breadth-First Search",
         "Matrix"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Mark visited at enqueue, not dequeue\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 994, 1091\n\n## Brief\n\nReturn the number of **enqueue operations** a correct BFS performs while flood-filling\nfrom `(0,0)` over all `0` cells of the grid, counting the initial seed.\n\nFor a correct implementation this equals the number of reachable cells. That is the\nwhole point: if your answer is larger, you enqueued something twice.\n\n## Constraints\n\n- `1 <= rows, cols <= 60`\n\n## Examples\n\n```\n[[0,0],[0,0]]        ->  4\n[[0,1],[1,0]]        ->  1   (only the start is reachable)\n[[0]]                ->  1\n[[1]]                ->  0   (start is a wall)\n[[0,0,0],[0,0,0]]    ->  6\n```\n\n## Signature\n\n```java\npublic int countEnqueues(int[][] grid)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols)."
     },
     {
@@ -108,6 +108,119 @@
       ],
       "overdue_days": 0,
       "statement": "# Find the Town Judge\n\nLeetCode 997 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-the-town-judge/\n\n## Brief\n\nPeople are labelled `1..n`. `trust[i] = [a, b]` means `a` trusts `b`. The town judge, if one\nexists, **trusts nobody** and is **trusted by everybody else**. There is at most one. Return\nthe judge's label, or `-1`.\n\n## Constraints\n\n- `1 <= n <= 1000`\n- `0 <= trust.length <= 10^4`\n- all pairs unique, `a != b`\n\n## Examples\n\n```\nn=2, [[1,2]]              ->  2\nn=3, [[1,3],[2,3]]        ->  3\nn=3, [[1,3],[2,3],[3,1]]  ->  -1    3 trusts someone\n```\n\n## Signature\n\n```java\npublic int findJudge(int n, int[][] trust)\n```\n\n## Target complexity\n\nO(n + trust.length), O(n) space."
+    },
+    {
+      "slug": "flipping-an-image",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Two Pointers",
+        "Matrix"
+      ],
+      "overdue_days": 0,
+      "statement": "# Flipping an Image\n\nLeetCode 832 \u00b7 Easy \u00b7 https://leetcode.com/problems/flipping-an-image/\n\n## Brief\n\nFor an `n \u00d7 n` binary matrix, reverse each row, then invert every bit (`0 \u2194 1`). Return the\nresult.\n\n## Constraints\n\n- `1 <= n <= 20`\n- cells are `0` or `1`\n\n## Examples\n\n```\n[[1,1,0],[1,0,1],[0,0,0]]  ->  [[1,0,0],[0,1,0],[1,1,1]]\n```\n\n## Signature\n\n```java\npublic int[][] flipAndInvertImage(int[][] image)\n```\n\n## Target complexity\n\nO(n\u00b2), and in place if you like."
+    },
+    {
+      "slug": "p-tree-postorder-iter",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Tree",
+        "Stack"
+      ],
+      "overdue_days": 0,
+      "statement": "# Postorder without recursion\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 145, 590\n\n## Brief\n\nReturn the postorder traversal (left, right, root) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [3,2,1]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,3,1]\n[3,1,2]       ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+    },
+    {
+      "slug": "p-tree-inorder-iter",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Tree",
+        "Stack"
+      ],
+      "overdue_days": 0,
+      "statement": "# Inorder without recursion (left spine)\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 94, 230, 98, 173\n\n## Brief\n\nReturn the inorder traversal (left, root, right) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [1,3,2]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,1,3]\n[3,1,2]       ->  [1,3,2]\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+    },
+    {
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
+    },
+    {
+      "slug": "p-mono-sentinel",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Stack",
+        "Monotonic Stack"
+      ],
+      "overdue_days": 0,
+      "statement": "# Flush a monotonic stack with a sentinel\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 84, 42, 654\n\n## Brief\n\nGiven bar `heights`, return the area of the largest rectangle that fits entirely under\nthe histogram. Bars have width 1.\n\n## Constraints\n\n- `0 <= heights.length <= 10^5`\n- `0 <= heights[i] <= 10^4`\n\n## Examples\n\n```\n[2,1,5,6,2,3]  ->  10   (bars 5 and 6, height 5, width 2)\n[2,4]          ->  4\n[]             ->  0\n[5]            ->  5\n[3,3,3]        ->  9\n[0]            ->  0\n```\n\n## Signature\n\n```java\npublic int largestRectangle(int[] heights)\n```\n\n## Target complexity\n\nO(n) time."
+    },
+    {
+      "slug": "p-tree-count-matching",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Tree",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Count nodes satisfying a predicate\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 938, 1315\n\n## Brief\n\nReturn the sum of all node values that lie within the inclusive range `[low, high]`.\nEmpty tree returns 0. The tree is **not** necessarily a BST \u2014 visit every node.\n\n## Constraints\n\n- `0 <= node count <= 2 * 10^4`\n- `-10^5 <= values, low, high <= 10^5`, and `low <= high`\n\n## Examples\n\n```\n[10,5,15,3,7,null,18], low=7,  high=15  ->  32   (10 + 7 + 15)\n[10,5,15,3,7,13,18,1,null,6], low=6, high=10 -> 23  (10 + 7 + 6)\n[], low=1, high=2   ->  0\n[5], low=5, high=5  ->  5\n[5], low=6, high=9  ->  0\n```\n\n## Signature\n\n```java\npublic int rangeSum(TreeNode root, int low, int high)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
+    },
+    {
+      "slug": "p-replace-and-remove",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Array",
+        "Two Pointers"
+      ],
+      "overdue_days": 0,
+      "statement": "# Replace and remove, length changes\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 443, 833\n\n## Brief\n\nYou are given a `char[] s` and a count `size` saying how many of its leading slots are\nlive; the rest is spare capacity. Apply two rules to the live prefix:\n\n- every `'a'` becomes **two** `'d'` characters\n- every `'b'` is **deleted**\n\nReturn the new live length. The array is guaranteed to be large enough to hold the\nresult. Anything beyond the returned length is ignored.\n\n## Constraints\n\n- `0 <= size <= s.length <= 10^4`\n- `s` contains lowercase letters only\n\n## Examples\n\n```\ns = ['a','c','d','b','b','c','a', _, _, _], size = 7\n  live prefix is \"acdbbca\"\n  delete the b's      -> \"acdca\"\n  expand each a to dd -> \"ddcdcdd\"\n  returns 7, s starts ['d','d','c','d','c','d','d']\n\ns = ['b','b','b'],                size = 3  ->  returns 0\ns = ['a', _],                     size = 1  ->  returns 2, s starts ['d','d']\ns = ['c'],                        size = 1  ->  returns 1, s starts ['c']\n```\n\n## Signature\n\n```java\npublic int replaceAndRemove(char[] s, int size)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
+    },
+    {
+      "slug": "p-prefix-count-target",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Prefix Sum",
+        "Hash Table"
+      ],
+      "overdue_days": 0,
+      "statement": "# Count subarrays summing to k\n\nTier 1 drill \u00b7 prefix-sum \u00b7 unlocks LC 560, 437, 974, 523\n\n## Brief\n\nReturn the number of **contiguous** subarrays of `nums` whose sum equals `k`. Values may\nbe negative and subarrays may overlap; count every distinct `(start, end)` pair.\n\n## Constraints\n\n- `1 <= nums.length <= 2 * 10^4`\n- `-1000 <= nums[i], k <= 1000`\n\n## Examples\n\n```\n[1,1,1],     k=2   ->  2    ([0,1] and [1,2])\n[1,2,3],     k=3   ->  2    ([0,1] and [2,2])\n[1],         k=0   ->  0\n[0,0,0],     k=0   ->  6    (every one of the 6 subarrays)\n[1,-1,0],    k=0   ->  3\n[-1,-1,1],   k=0   ->  1\n```\n\n## Signature\n\n```java\npublic int countSubarraysSumK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(n) space."
+    },
+    {
+      "slug": "implement-queue-using-stacks",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Stack",
+        "Design",
+        "Queue"
+      ],
+      "overdue_days": 0,
+      "statement": "# Implement Queue using Stacks\n\nLeetCode 232 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-queue-using-stacks/\n\n## Brief\n\nImplement a FIFO queue using **only two stacks** \u2014 only `push`-to-top, `peek`/`pop`-from-top,\n`size` and `isEmpty` are allowed. `pop` and `peek` are always called on a non-empty queue.\n\nThis is a **design** problem: implement `class MyQueue`, not `class Solution`. The judge\nreplays LeetCode-style call sequences and compares every return value.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls\n- every `pop` and `peek` is valid\n\n## Examples\n\n```\n[\"MyQueue\",\"push\",\"push\",\"peek\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,1,1,false]\n```\n\n## Signature\n\n```java\nclass MyQueue {\n\n    public MyQueue() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int peek() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nFollow-up: **amortised** O(1) per operation."
+    },
+    {
+      "slug": "binary-tree-postorder-traversal",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Stack",
+        "Tree",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Binary Tree Postorder Traversal\n\nLeetCode 145 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-postorder-traversal/\n\n## Brief\n\nReturn the node values in **postorder**: left subtree, right subtree, node.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [3,2,1]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,6,7,5,2,9,8,3,1]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
     }
   ],
   "next_new": [
