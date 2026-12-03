@@ -1,20 +1,9 @@
 {
-  "generated": 1796312671.592005,
-  "generated_iso": "2026-12-03T23:44:31.592005",
+  "generated": 1796312680.057884,
+  "generated_iso": "2026-12-03T23:44:40.057884",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-replace-and-remove",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Array",
-        "Two Pointers"
-      ],
-      "overdue_days": 0,
-      "statement": "# Replace and remove, length changes\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 443, 833\n\n## Brief\n\nYou are given a `char[] s` and a count `size` saying how many of its leading slots are\nlive; the rest is spare capacity. Apply two rules to the live prefix:\n\n- every `'a'` becomes **two** `'d'` characters\n- every `'b'` is **deleted**\n\nReturn the new live length. The array is guaranteed to be large enough to hold the\nresult. Anything beyond the returned length is ignored.\n\n## Constraints\n\n- `0 <= size <= s.length <= 10^4`\n- `s` contains lowercase letters only\n\n## Examples\n\n```\ns = ['a','c','d','b','b','c','a', _, _, _], size = 7\n  live prefix is \"acdbbca\"\n  delete the b's      -> \"acdca\"\n  expand each a to dd -> \"ddcdcdd\"\n  returns 7, s starts ['d','d','c','d','c','d','d']\n\ns = ['b','b','b'],                size = 3  ->  returns 0\ns = ['a', _],                     size = 1  ->  returns 2, s starts ['d','d']\ns = ['c'],                        size = 1  ->  returns 1, s starts ['c']\n```\n\n## Signature\n\n```java\npublic int replaceAndRemove(char[] s, int size)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    },
     {
       "slug": "p-prefix-count-target",
       "difficulty": "Drill",
