@@ -1,21 +1,9 @@
 {
-  "generated": 1796310931.0695648,
-  "generated_iso": "2026-12-03T23:15:31.069565",
+  "generated": 1796310943.628371,
+  "generated_iso": "2026-12-03T23:15:43.628371",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "symmetric-tree",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Tree",
-        "Depth-First Search",
-        "Breadth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Symmetric Tree\n\nLeetCode 101 \u00b7 Easy \u00b7 https://leetcode.com/problems/symmetric-tree/\n\n## Brief\n\nReturn whether the tree is a mirror of itself around its centre.\n\n## Constraints\n\n- `1 <= number of nodes <= 1000`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,2,2,3,4,4,3]        ->  true\n[1,2,2,null,3,null,3]  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isSymmetric(TreeNode root)\n```\n\n## Target complexity\n\nO(n)."
-    },
     {
       "slug": "search-in-a-binary-search-tree",
       "difficulty": "Easy",
