@@ -1,20 +1,9 @@
 {
-  "generated": 1796312346.806696,
-  "generated_iso": "2026-12-03T23:39:06.806696",
+  "generated": 1796312454.009017,
+  "generated_iso": "2026-12-03T23:40:54.009017",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-count-matching",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Count nodes satisfying a predicate\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 938, 1315\n\n## Brief\n\nReturn the sum of all node values that lie within the inclusive range `[low, high]`.\nEmpty tree returns 0. The tree is **not** necessarily a BST \u2014 visit every node.\n\n## Constraints\n\n- `0 <= node count <= 2 * 10^4`\n- `-10^5 <= values, low, high <= 10^5`, and `low <= high`\n\n## Examples\n\n```\n[10,5,15,3,7,null,18], low=7,  high=15  ->  32   (10 + 7 + 15)\n[10,5,15,3,7,13,18,1,null,6], low=6, high=10 -> 23  (10 + 7 + 6)\n[], low=1, high=2   ->  0\n[5], low=5, high=5  ->  5\n[5], low=6, high=9  ->  0\n```\n\n## Signature\n\n```java\npublic int rangeSum(TreeNode root, int low, int high)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
-    },
     {
       "slug": "p-replace-and-remove",
       "difficulty": "Drill",
