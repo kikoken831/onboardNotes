@@ -1,6 +1,6 @@
 {
-  "generated": 1796310719.266376,
-  "generated_iso": "2026-12-03T23:11:59.266376",
+  "generated": 1796310777.678777,
+  "generated_iso": "2026-12-03T23:12:57.678777",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
@@ -62,17 +62,6 @@
       ],
       "overdue_days": 0,
       "statement": "# Flipping an Image\n\nLeetCode 832 \u00b7 Easy \u00b7 https://leetcode.com/problems/flipping-an-image/\n\n## Brief\n\nFor an `n \u00d7 n` binary matrix, reverse each row, then invert every bit (`0 \u2194 1`). Return the\nresult.\n\n## Constraints\n\n- `1 <= n <= 20`\n- cells are `0` or `1`\n\n## Examples\n\n```\n[[1,1,0],[1,0,1],[0,0,0]]  ->  [[1,0,0],[0,1,0],[1,1,1]]\n```\n\n## Signature\n\n```java\npublic int[][] flipAndInvertImage(int[][] image)\n```\n\n## Target complexity\n\nO(n\u00b2), and in place if you like."
-    },
-    {
-      "slug": "p-tree-postorder-iter",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Stack"
-      ],
-      "overdue_days": 0,
-      "statement": "# Postorder without recursion\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 145, 590\n\n## Brief\n\nReturn the postorder traversal (left, right, root) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [3,2,1]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,3,1]\n[3,1,2]       ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
     },
     {
       "slug": "p-tree-inorder-iter",
