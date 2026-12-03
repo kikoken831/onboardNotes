@@ -1,21 +1,9 @@
 {
-  "generated": 1796309529.144799,
-  "generated_iso": "2026-12-03T22:52:09.144799",
+  "generated": 1796309580.9766169,
+  "generated_iso": "2026-12-03T22:53:00.976617",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "number-of-recent-calls",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Design",
-        "Queue",
-        "Data Stream"
-      ],
-      "overdue_days": 1,
-      "statement": "# Number of Recent Calls\n\nLeetCode 933 \u00b7 Easy \u00b7 https://leetcode.com/problems/number-of-recent-calls/\n\n## Brief\n\n`ping(t)` records a request at time `t` (milliseconds) and returns how many requests\nhappened in the **inclusive** window `[t - 3000, t]`, including this one. Every call uses a\nstrictly larger `t` than the previous.\n\nDesign problem: implement `class RecentCounter`.\n\n## Constraints\n\n- `1 <= t <= 10^9`, strictly increasing\n- at most `10^4` calls\n\n## Examples\n\n```\n[\"RecentCounter\",\"ping\",\"ping\",\"ping\",\"ping\"]\n[[],[1],[100],[3001],[3002]]\n->  [null,1,2,3,3]\n```\n\n## Signature\n\n```java\nclass RecentCounter {\n\n    public RecentCounter() {\n\n    }\n\n    public int ping(int t) {\n\n    }\n}\n```\n\n## Target complexity\n\nAmortised O(1) per call."
-    },
     {
       "slug": "binary-tree-inorder-traversal",
       "difficulty": "Easy",
