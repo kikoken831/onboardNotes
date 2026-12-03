@@ -1,20 +1,9 @@
 {
-  "generated": 1796310943.628371,
-  "generated_iso": "2026-12-03T23:15:43.628371",
+  "generated": 1796311548.283257,
+  "generated_iso": "2026-12-03T23:25:48.283257",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "search-in-a-binary-search-tree",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Tree",
-        "Binary Search Tree"
-      ],
-      "overdue_days": 0,
-      "statement": "# Search in a Binary Search Tree\n\nLeetCode 700 \u00b7 Easy \u00b7 https://leetcode.com/problems/search-in-a-binary-search-tree/\n\n## Brief\n\nFind the node whose value equals `val` and return the **subtree rooted there**, or `null`\nif there is none.\n\n## Constraints\n\n- `1 <= number of nodes <= 5000`\n- a valid BST with distinct values\n- `1 <= val <= 10^7`\n\n## Examples\n\n```\n[4,2,7,1,3], val=2  ->  [2,1,3]\n[4,2,7,1,3], val=5  ->  []\n```\n\n## Signature\n\n```java\npublic TreeNode searchBST(TreeNode root, int val)\n```\n\n## Target complexity\n\nO(h) \u2014 not O(n). Don't search both sides."
-    },
     {
       "slug": "island-perimeter",
       "difficulty": "Easy",
