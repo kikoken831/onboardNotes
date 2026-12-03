@@ -1,20 +1,9 @@
 {
-  "generated": 1796312680.057884,
-  "generated_iso": "2026-12-03T23:44:40.057884",
+  "generated": 1796312923.262387,
+  "generated_iso": "2026-12-03T23:48:43.262387",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-prefix-count-target",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Prefix Sum",
-        "Hash Table"
-      ],
-      "overdue_days": 0,
-      "statement": "# Count subarrays summing to k\n\nTier 1 drill \u00b7 prefix-sum \u00b7 unlocks LC 560, 437, 974, 523\n\n## Brief\n\nReturn the number of **contiguous** subarrays of `nums` whose sum equals `k`. Values may\nbe negative and subarrays may overlap; count every distinct `(start, end)` pair.\n\n## Constraints\n\n- `1 <= nums.length <= 2 * 10^4`\n- `-1000 <= nums[i], k <= 1000`\n\n## Examples\n\n```\n[1,1,1],     k=2   ->  2    ([0,1] and [1,2])\n[1,2,3],     k=3   ->  2    ([0,1] and [2,2])\n[1],         k=0   ->  0\n[0,0,0],     k=0   ->  6    (every one of the 6 subarrays)\n[1,-1,0],    k=0   ->  3\n[-1,-1,1],   k=0   ->  1\n```\n\n## Signature\n\n```java\npublic int countSubarraysSumK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(n) space."
-    },
     {
       "slug": "implement-queue-using-stacks",
       "difficulty": "Easy",
