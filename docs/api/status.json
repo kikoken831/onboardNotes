@@ -1,22 +1,9 @@
 {
-  "generated": 1796312923.262387,
-  "generated_iso": "2026-12-03T23:48:43.262387",
+  "generated": 1796313056.647244,
+  "generated_iso": "2026-12-03T23:50:56.647244",
   "total_solved": 117,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "implement-queue-using-stacks",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Stack",
-        "Design",
-        "Queue"
-      ],
-      "overdue_days": 0,
-      "statement": "# Implement Queue using Stacks\n\nLeetCode 232 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-queue-using-stacks/\n\n## Brief\n\nImplement a FIFO queue using **only two stacks** \u2014 only `push`-to-top, `peek`/`pop`-from-top,\n`size` and `isEmpty` are allowed. `pop` and `peek` are always called on a non-empty queue.\n\nThis is a **design** problem: implement `class MyQueue`, not `class Solution`. The judge\nreplays LeetCode-style call sequences and compares every return value.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls\n- every `pop` and `peek` is valid\n\n## Examples\n\n```\n[\"MyQueue\",\"push\",\"push\",\"peek\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,1,1,false]\n```\n\n## Signature\n\n```java\nclass MyQueue {\n\n    public MyQueue() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int peek() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nFollow-up: **amortised** O(1) per operation."
-    }
-  ],
+  "due": [],
   "next_new": [
     {
       "slug": "transpose-matrix",
