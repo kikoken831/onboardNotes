@@ -1,21 +1,9 @@
 {
-  "generated": 1796311900.504332,
-  "generated_iso": "2026-12-03T23:31:40.504332",
+  "generated": 1796312060.447291,
+  "generated_iso": "2026-12-03T23:34:20.447291",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "flipping-an-image",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Two Pointers",
-        "Matrix"
-      ],
-      "overdue_days": 0,
-      "statement": "# Flipping an Image\n\nLeetCode 832 \u00b7 Easy \u00b7 https://leetcode.com/problems/flipping-an-image/\n\n## Brief\n\nFor an `n \u00d7 n` binary matrix, reverse each row, then invert every bit (`0 \u2194 1`). Return the\nresult.\n\n## Constraints\n\n- `1 <= n <= 20`\n- cells are `0` or `1`\n\n## Examples\n\n```\n[[1,1,0],[1,0,1],[0,0,0]]  ->  [[1,0,0],[0,1,0],[1,1,1]]\n```\n\n## Signature\n\n```java\npublic int[][] flipAndInvertImage(int[][] image)\n```\n\n## Target complexity\n\nO(n\u00b2), and in place if you like."
-    },
     {
       "slug": "sqrtx",
       "difficulty": "Easy",
