@@ -1,20 +1,9 @@
 {
-  "generated": 1796310460.992026,
-  "generated_iso": "2026-12-03T23:07:40.992026",
+  "generated": 1796310719.266376,
+  "generated_iso": "2026-12-03T23:11:59.266376",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "arranging-coins",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Binary Search"
-      ],
-      "overdue_days": 1,
-      "statement": "# Arranging Coins\n\nLeetCode 441 \u00b7 Easy \u00b7 https://leetcode.com/problems/arranging-coins/\n\n## Brief\n\nYou build a staircase with `n` coins: row `i` needs exactly `i` coins. Return how many\nrows are **complete**.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n5  ->  2    rows of 1, 2, then 2 of the 3 needed\n8  ->  3\n```\n\n## Signature\n\n```java\npublic int arrangeCoins(int n)\n```\n\n## Target complexity\n\nO(log n) by binary search, or O(1) with the quadratic formula."
-    },
     {
       "slug": "symmetric-tree",
       "difficulty": "Easy",
