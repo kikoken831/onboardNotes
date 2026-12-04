@@ -1,6 +1,6 @@
 {
-  "generated": 1796399699.7681978,
-  "generated_iso": "2026-12-04T23:54:59.768198",
+  "generated": 1796400098.914447,
+  "generated_iso": "2026-12-05T00:01:38.914447",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
@@ -25,6 +25,39 @@
       ],
       "overdue_days": 0,
       "statement": "# Size of one connected region\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 695, 733, 1254\n\n## Brief\n\nGiven a grid of `0` and `1`, return the size of the connected region of `1`s containing\ncell `(r, c)`. Connected means orthogonally adjacent \u2014 up, down, left, right, **not**\ndiagonal. If `(r, c)` is a `0`, return 0.\n\nYou may modify the grid.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- cells are `0` or `1`\n- `(r, c)` is inside the grid\n\n## Examples\n\n```\n[[1,1,0],[0,1,0],[0,0,1]], r=0, c=0  ->  3\n[[1,1,0],[0,1,0],[0,0,1]], r=2, c=2  ->  1\n[[0]],                     r=0, c=0  ->  0\n[[1,1],[1,1]],             r=0, c=0  ->  4\n```\n\n## Signature\n\n```java\npublic int regionSize(int[][] grid, int r, int c)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time."
+    },
+    {
+      "slug": "valid-perfect-square",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Valid Perfect Square\n\nLeetCode 367 \u00b7 Easy \u00b7 https://leetcode.com/problems/valid-perfect-square/\n\n## Brief\n\nReturn whether `num` is a perfect square, without `sqrt`.\n\n## Constraints\n\n- `1 <= num <= 2^31 - 1`\n\n## Examples\n\n```\n16  ->  true\n14  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPerfectSquare(int num)\n```\n\n## Target complexity\n\nO(log num)."
+    },
+    {
+      "slug": "arranging-coins",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Arranging Coins\n\nLeetCode 441 \u00b7 Easy \u00b7 https://leetcode.com/problems/arranging-coins/\n\n## Brief\n\nYou build a staircase with `n` coins: row `i` needs exactly `i` coins. Return how many\nrows are **complete**.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n5  ->  2    rows of 1, 2, then 2 of the 3 needed\n8  ->  3\n```\n\n## Signature\n\n```java\npublic int arrangeCoins(int n)\n```\n\n## Target complexity\n\nO(log n) by binary search, or O(1) with the quadratic formula."
+    },
+    {
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
     }
   ],
   "next_new": [
