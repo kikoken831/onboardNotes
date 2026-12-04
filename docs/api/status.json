@@ -1,20 +1,9 @@
 {
-  "generated": 1796400826.328824,
-  "generated_iso": "2026-12-05T00:13:46.328824",
+  "generated": 1796400842.979199,
+  "generated_iso": "2026-12-05T00:14:02.979199",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-grid-dfs-region",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Depth-First Search",
-        "Matrix"
-      ],
-      "overdue_days": 0,
-      "statement": "# Size of one connected region\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 695, 733, 1254\n\n## Brief\n\nGiven a grid of `0` and `1`, return the size of the connected region of `1`s containing\ncell `(r, c)`. Connected means orthogonally adjacent \u2014 up, down, left, right, **not**\ndiagonal. If `(r, c)` is a `0`, return 0.\n\nYou may modify the grid.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- cells are `0` or `1`\n- `(r, c)` is inside the grid\n\n## Examples\n\n```\n[[1,1,0],[0,1,0],[0,0,1]], r=0, c=0  ->  3\n[[1,1,0],[0,1,0],[0,0,1]], r=2, c=2  ->  1\n[[0]],                     r=0, c=0  ->  0\n[[1,1],[1,1]],             r=0, c=0  ->  4\n```\n\n## Signature\n\n```java\npublic int regionSize(int[][] grid, int r, int c)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time."
-    },
     {
       "slug": "valid-perfect-square",
       "difficulty": "Easy",
