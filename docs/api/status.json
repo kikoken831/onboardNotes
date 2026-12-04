@@ -1,20 +1,9 @@
 {
-  "generated": 1796399530.0312278,
-  "generated_iso": "2026-12-04T23:52:10.031228",
+  "generated": 1796399631.678685,
+  "generated_iso": "2026-12-04T23:53:51.678685",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-is-balanced",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Balanced check with a sentinel height\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 110, 124\n\n## Brief\n\nReturn `true` if the tree is height-balanced: for **every** node, the heights of its two\nsubtrees differ by at most 1. An empty tree is balanced.\n\nMust be O(n). The obvious recursive definition is O(n\u00b2) and will time out.\n\n## Constraints\n\n- `0 <= node count <= 5000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]            ->  true\n[1,2,2,3,3,null,null,4,4]          ->  false\n[]                                 ->  true\n[1,2,null,3]                       ->  false\n[1,2,3]                            ->  true\n```\n\n## Signature\n\n```java\npublic boolean isBalanced(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
-    },
     {
       "slug": "sqrtx",
       "difficulty": "Easy",
