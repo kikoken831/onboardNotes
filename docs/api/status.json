@@ -1,9 +1,66 @@
 {
-  "generated": 1796313056.647244,
-  "generated_iso": "2026-12-03T23:50:56.647244",
+  "generated": 1796399446.71045,
+  "generated_iso": "2026-12-04T23:50:46.710450",
   "total_solved": 117,
   "total_implemented": 306,
-  "due": [],
+  "due": [
+    {
+      "slug": "symmetric-tree",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Symmetric Tree\n\nLeetCode 101 \u00b7 Easy \u00b7 https://leetcode.com/problems/symmetric-tree/\n\n## Brief\n\nReturn whether the tree is a mirror of itself around its centre.\n\n## Constraints\n\n- `1 <= number of nodes <= 1000`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,2,2,3,4,4,3]        ->  true\n[1,2,2,null,3,null,3]  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isSymmetric(TreeNode root)\n```\n\n## Target complexity\n\nO(n)."
+    },
+    {
+      "slug": "p-tree-is-balanced",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Tree",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Balanced check with a sentinel height\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 110, 124\n\n## Brief\n\nReturn `true` if the tree is height-balanced: for **every** node, the heights of its two\nsubtrees differ by at most 1. An empty tree is balanced.\n\nMust be O(n). The obvious recursive definition is O(n\u00b2) and will time out.\n\n## Constraints\n\n- `0 <= node count <= 5000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]            ->  true\n[1,2,2,3,3,null,null,4,4]          ->  false\n[]                                 ->  true\n[1,2,null,3]                       ->  false\n[1,2,3]                            ->  true\n```\n\n## Signature\n\n```java\npublic boolean isBalanced(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
+    },
+    {
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
+    },
+    {
+      "slug": "p-trie-insert-search",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Trie",
+        "Design"
+      ],
+      "overdue_days": 0,
+      "statement": "# Insert and search with a 26-child trie\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 211, 212, 720\n\n## Brief\n\nGiven a list of `words` to insert and a list of `queries`, return a `List<String>` with\none entry per query: `\"word\"` if the query was inserted as a complete word,\n`\"prefix\"` if it is a strict prefix of some inserted word but not itself a word, and\n`\"none\"` otherwise.\n\nBuild an actual trie. A `HashSet` would pass the word check but not the prefix check in\nthe right complexity, and the trie is the point.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters only, `0 <= word length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\"], queries = [\"app\",\"appl\",\"apple\",\"b\",\"\"]\n  ->  [\"word\",\"prefix\",\"word\",\"none\",\"prefix\"]\n\nwords = [], queries = [\"a\"]        ->  [\"none\"]\nwords = [\"a\"], queries = [\"\"]      ->  [\"prefix\"]\nwords = [\"\"], queries = [\"\"]       ->  [\"word\"]\n```\n\nNote `\"\"` is a prefix of everything, so with any non-empty word inserted, querying `\"\"`\ngives `\"prefix\"`.\n\n## Signature\n\n```java\npublic List<String> trieQueries(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, O(query length) per query."
+    },
+    {
+      "slug": "p-grid-dfs-region",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Depth-First Search",
+        "Matrix"
+      ],
+      "overdue_days": 0,
+      "statement": "# Size of one connected region\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 695, 733, 1254\n\n## Brief\n\nGiven a grid of `0` and `1`, return the size of the connected region of `1`s containing\ncell `(r, c)`. Connected means orthogonally adjacent \u2014 up, down, left, right, **not**\ndiagonal. If `(r, c)` is a `0`, return 0.\n\nYou may modify the grid.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- cells are `0` or `1`\n- `(r, c)` is inside the grid\n\n## Examples\n\n```\n[[1,1,0],[0,1,0],[0,0,1]], r=0, c=0  ->  3\n[[1,1,0],[0,1,0],[0,0,1]], r=2, c=2  ->  1\n[[0]],                     r=0, c=0  ->  0\n[[1,1],[1,1]],             r=0, c=0  ->  4\n```\n\n## Signature\n\n```java\npublic int regionSize(int[][] grid, int r, int c)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time."
+    }
+  ],
   "next_new": [
     {
       "slug": "transpose-matrix",
