@@ -1,20 +1,9 @@
 {
-  "generated": 1796400294.9194229,
-  "generated_iso": "2026-12-05T00:04:54.919423",
+  "generated": 1796400363.17068,
+  "generated_iso": "2026-12-05T00:06:03.170680",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-trie-insert-search",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Trie",
-        "Design"
-      ],
-      "overdue_days": 0,
-      "statement": "# Insert and search with a 26-child trie\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 211, 212, 720\n\n## Brief\n\nGiven a list of `words` to insert and a list of `queries`, return a `List<String>` with\none entry per query: `\"word\"` if the query was inserted as a complete word,\n`\"prefix\"` if it is a strict prefix of some inserted word but not itself a word, and\n`\"none\"` otherwise.\n\nBuild an actual trie. A `HashSet` would pass the word check but not the prefix check in\nthe right complexity, and the trie is the point.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters only, `0 <= word length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\"], queries = [\"app\",\"appl\",\"apple\",\"b\",\"\"]\n  ->  [\"word\",\"prefix\",\"word\",\"none\",\"prefix\"]\n\nwords = [], queries = [\"a\"]        ->  [\"none\"]\nwords = [\"a\"], queries = [\"\"]      ->  [\"prefix\"]\nwords = [\"\"], queries = [\"\"]       ->  [\"word\"]\n```\n\nNote `\"\"` is a prefix of everything, so with any non-empty word inserted, querying `\"\"`\ngives `\"prefix\"`.\n\n## Signature\n\n```java\npublic List<String> trieQueries(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, O(query length) per query."
-    },
     {
       "slug": "p-grid-dfs-region",
       "difficulty": "Drill",
