@@ -1,20 +1,9 @@
 {
-  "generated": 1796400842.979199,
-  "generated_iso": "2026-12-05T00:14:02.979199",
+  "generated": 1796482013.248228,
+  "generated_iso": "2026-12-05T22:46:53.248228",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "valid-perfect-square",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Binary Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Valid Perfect Square\n\nLeetCode 367 \u00b7 Easy \u00b7 https://leetcode.com/problems/valid-perfect-square/\n\n## Brief\n\nReturn whether `num` is a perfect square, without `sqrt`.\n\n## Constraints\n\n- `1 <= num <= 2^31 - 1`\n\n## Examples\n\n```\n16  ->  true\n14  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPerfectSquare(int num)\n```\n\n## Target complexity\n\nO(log num)."
-    },
     {
       "slug": "arranging-coins",
       "difficulty": "Easy",
