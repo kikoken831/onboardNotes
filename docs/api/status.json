@@ -1,21 +1,9 @@
 {
-  "generated": 1796564803.391273,
-  "generated_iso": "2026-12-06T21:46:43.391273",
+  "generated": 1796564875.967629,
+  "generated_iso": "2026-12-06T21:47:55.967629",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "assign-cookies",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Greedy",
-        "Sorting"
-      ],
-      "overdue_days": 0,
-      "statement": "# Assign Cookies\n\nLeetCode 455 \u00b7 Easy \u00b7 https://leetcode.com/problems/assign-cookies/\n\n## Brief\n\nChild `i` is content with a cookie of size `>= g[i]`. Each child gets at most one cookie\nand each cookie goes to at most one child. Return the maximum number of content children.\n\n## Constraints\n\n- `1 <= g.length <= 3 * 10^4`, `0 <= s.length <= 3 * 10^4`\n- `1 <= g[i], s[j] <= 2^31 - 1`\n\n## Examples\n\n```\ng=[1,2,3], s=[1,1]    ->  1\ng=[1,2],   s=[1,2,3]  ->  2\n```\n\n## Signature\n\n```java\npublic int findContentChildren(int[] g, int[] s)\n```\n\n## Target complexity\n\nO(n log n + m log m)."
-    },
     {
       "slug": "lemonade-change",
       "difficulty": "Easy",
