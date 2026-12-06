@@ -1,21 +1,9 @@
 {
-  "generated": 1796565008.581258,
-  "generated_iso": "2026-12-06T21:50:08.581258",
+  "generated": 1796565145.166326,
+  "generated_iso": "2026-12-06T21:52:25.166326",
   "total_solved": 117,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "last-stone-weight",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Heap (Priority Queue)"
-      ],
-      "overdue_days": 0,
-      "statement": "# Last Stone Weight\n\nLeetCode 1046 \u00b7 Easy \u00b7 https://leetcode.com/problems/last-stone-weight/\n\n## Brief\n\nRepeatedly smash the two **heaviest** stones `y >= x`: if equal both vanish, otherwise one\nstone of weight `y - x` remains. Return the weight of the last stone, or `0` if none.\n\n## Constraints\n\n- `1 <= stones.length <= 30`\n- `1 <= stones[i] <= 1000`\n\n## Examples\n\n```\n[2,7,4,1,8,1]  ->  1\n[1]            ->  1\n```\n\n## Signature\n\n```java\npublic int lastStoneWeight(int[] stones)\n```\n\n## Target complexity\n\nO(n log n) with a max-heap."
-    }
-  ],
+  "due": [],
   "next_new": [
     {
       "slug": "transpose-matrix",
