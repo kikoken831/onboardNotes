@@ -1,20 +1,9 @@
 {
-  "generated": 1796561939.3201542,
-  "generated_iso": "2026-12-06T20:58:59.320154",
+  "generated": 1796561945.794606,
+  "generated_iso": "2026-12-06T20:59:05.794606",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-preorder-iter",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Stack"
-      ],
-      "overdue_days": 0,
-      "statement": "# Preorder without recursion\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 144, 589\n\n## Brief\n\nReturn the preorder traversal (root, left, right) as a `List<Integer>`, **iteratively**\nusing an explicit stack. No recursion.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [1,2,3]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [1,2,3]\n[3,1,2]       ->  [3,1,2]\n```\n\n## Signature\n\n```java\npublic List<Integer> preorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
-    },
     {
       "slug": "how-many-numbers-are-smaller-than-the-current-number",
       "difficulty": "Easy",
