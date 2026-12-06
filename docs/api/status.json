@@ -1,20 +1,9 @@
 {
-  "generated": 1796564202.941492,
-  "generated_iso": "2026-12-06T21:36:42.941492",
+  "generated": 1796564206.4542341,
+  "generated_iso": "2026-12-06T21:36:46.454234",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-topo-kahn",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Topological Sort",
-        "Breadth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Kahn's algorithm with in-degrees\n\nTier 1 drill \u00b7 topological-sort \u00b7 unlocks LC 207, 210, 269, 310\n\n## Brief\n\nGiven `n` nodes labelled `0..n-1` and a list of directed `edges` where `[a,b]` means\n\"a must come before b\", return **any** valid topological order as an `int[]`. If the\ngraph has a cycle, return an empty array.\n\nAny valid order is accepted \u2014 the judge validates the ordering property rather than\ncomparing against one specific answer.\n\n## Constraints\n\n- `1 <= n <= 2000`\n- `0 <= edges.length <= 5000`\n\n## Examples\n\n```\nn=4, edges=[[0,1],[0,2],[1,3],[2,3]]  ->  [0,1,2,3] or [0,2,1,3]\nn=2, edges=[[0,1],[1,0]]              ->  []          (cycle)\nn=1, edges=[]                         ->  [0]\nn=3, edges=[]                         ->  any order of 0,1,2\n```\n\n## Signature\n\n```java\npublic int[] topoKahn(int n, int[][] edges)\n```\n\n## Target complexity\n\nO(n + e)."
-    },
     {
       "slug": "valid-perfect-square",
       "difficulty": "Easy",
