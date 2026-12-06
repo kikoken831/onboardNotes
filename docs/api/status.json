@@ -1,20 +1,9 @@
 {
-  "generated": 1796562857.832353,
-  "generated_iso": "2026-12-06T21:14:17.832353",
+  "generated": 1796562886.956476,
+  "generated_iso": "2026-12-06T21:14:46.956476",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-grid-bfs-shortest",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Breadth-First Search",
-        "Matrix"
-      ],
-      "overdue_days": 0,
-      "statement": "# Shortest path on an unweighted grid\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 1091, 994, 542, 286\n\n## Brief\n\nGiven a grid where `0` is open and `1` is a wall, return the length of the shortest path\nfrom `(0,0)` to the bottom-right cell, counting **cells visited** including both ends.\nMovement is 4-directional. Return `-1` if no path exists, or if either endpoint is a\nwall.\n\n## Constraints\n\n- `1 <= rows, cols <= 100`\n\n## Examples\n\n```\n[[0,0],[1,0]]                ->  3\n[[0,1],[1,0]]                -> -1\n[[0]]                        ->  1\n[[1]]                        -> -1\n[[0,0,0],[1,1,0],[0,0,0]]    ->  5\n```\n\n## Signature\n\n```java\npublic int shortestPath(int[][] grid)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time and space."
-    },
     {
       "slug": "p-tree-root-to-leaf",
       "difficulty": "Drill",
