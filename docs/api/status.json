@@ -1,22 +1,9 @@
 {
-  "generated": 1796564339.9908118,
-  "generated_iso": "2026-12-06T21:38:59.990812",
+  "generated": 1796564550.818332,
+  "generated_iso": "2026-12-06T21:42:30.818332",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "find-if-path-exists-in-graph",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Union-Find",
-        "Graph Theory"
-      ],
-      "overdue_days": 0,
-      "statement": "# Find if Path Exists in Graph\n\nLeetCode 1971 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-if-path-exists-in-graph/\n\n## Brief\n\nAn **undirected** graph has `n` vertices `0..n-1` and the given edges (no self-loops, no\nduplicates). Return whether there is a path from `source` to `destination`.\n\n## Constraints\n\n- `1 <= n <= 2 * 10^5`\n- `0 <= edges.length <= 2 * 10^5`\n- `source` may equal `destination`\n\n## Examples\n\n```\nn=3, [[0,1],[1,2],[2,0]], 0 -> 2                ->  true\nn=6, [[0,1],[0,2],[3,5],[5,4],[4,3]], 0 -> 5    ->  false\n```\n\n## Signature\n\n```java\npublic boolean validPath(int n, int[][] edges, int source, int destination)\n```\n\n## Target complexity\n\nO(n + E)."
-    },
     {
       "slug": "arranging-coins",
       "difficulty": "Easy",
