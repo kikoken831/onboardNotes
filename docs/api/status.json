@@ -1,21 +1,10 @@
 {
-  "generated": 1796567625.465336,
-  "generated_iso": "2026-12-06T22:33:45.465336",
-  "total_solved": 118,
+  "generated": 1796568159.464093,
+  "generated_iso": "2026-12-06T22:42:39.464093",
+  "total_solved": 119,
   "total_implemented": 306,
   "due": [],
   "next_new": [
-    {
-      "slug": "reshape-the-matrix",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Matrix",
-        "Simulation"
-      ],
-      "statement": "# Reshape the Matrix\n\nLeetCode 566 \u00b7 Easy \u00b7 https://leetcode.com/problems/reshape-the-matrix/\n\n## Brief\n\nReshape an `m \u00d7 n` matrix into `r \u00d7 c`, filling row by row in the original row-traversal\norder. If the reshape is impossible, return the **original** matrix unchanged.\n\n## Constraints\n\n- `1 <= m, n <= 100`\n- `1 <= r, c <= 300`\n\n## Examples\n\n```\n[[1,2],[3,4]], r=1, c=4  ->  [[1,2,3,4]]\n[[1,2],[3,4]], r=2, c=4  ->  [[1,2],[3,4]]    2x2 has 4 cells, 2x4 needs 8\n```\n\n## Signature\n\n```java\npublic int[][] matrixReshape(int[][] mat, int r, int c)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
-    },
     {
       "slug": "richest-customer-wealth",
       "difficulty": "Easy",
@@ -36,6 +25,17 @@
         "Simulation"
       ],
       "statement": "# Design Parking System\n\nLeetCode 1603 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-parking-system/\n\n## Brief\n\nA car park has `big`, `medium` and `small` slots. `addCar(carType)` \u2014 `1` big, `2` medium,\n`3` small \u2014 parks the car in a slot **of its own size** if one is free and returns `true`,\nelse `false`. Cars never leave.\n\nDesign problem: implement `class ParkingSystem`.\n\n## Constraints\n\n- `0 <= big, medium, small <= 1000`\n- `carType` is 1, 2 or 3\n- at most 1000 calls\n\n## Examples\n\n```\n[\"ParkingSystem\",\"addCar\",\"addCar\",\"addCar\",\"addCar\"]\n[[1,1,0],[1],[2],[3],[1]]\n->  [null,true,true,false,false]\n```\n\n## Signature\n\n```java\nclass ParkingSystem {\n\n    public ParkingSystem(int big, int medium, int small) {\n\n    }\n\n    public boolean addCar(int carType) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) per call."
+    },
+    {
+      "slug": "design-hashset",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Hash Table",
+        "Design"
+      ],
+      "statement": "# Design HashSet\n\nLeetCode 705 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-hashset/\n\n## Brief\n\nImplement a hash set of integers **without any built-in hash table** (`HashSet`, `HashMap`,\n\u2026): `add(key)`, `remove(key)` (a no-op if absent), `contains(key)`.\n\nDesign problem: implement `class MyHashSet`.\n\n## Constraints\n\n- `0 <= key <= 10^6`\n- at most `10^4` calls\n\n## Examples\n\n```\n[\"MyHashSet\",\"add\",\"add\",\"contains\",\"contains\",\"add\",\"contains\",\"remove\",\"contains\"]\n[[],[1],[2],[1],[3],[2],[2],[2],[2]]\n->  [null,null,null,true,false,null,true,null,false]\n```\n\n## Signature\n\n```java\nclass MyHashSet {\n\n    public MyHashSet() {\n\n    }\n\n    public void add(int key) {\n\n    }\n\n    public void remove(int key) {\n\n    }\n\n    public boolean contains(int key) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) average per call."
     }
   ]
 }
