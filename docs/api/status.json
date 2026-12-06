@@ -1,20 +1,9 @@
 {
-  "generated": 1796562266.999703,
-  "generated_iso": "2026-12-06T21:04:26.999703",
+  "generated": 1796562357.999361,
+  "generated_iso": "2026-12-06T21:05:57.999361",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "balanced-binary-tree",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Balanced Binary Tree\n\nLeetCode 110 \u00b7 Easy \u00b7 https://leetcode.com/problems/balanced-binary-tree/\n\n## Brief\n\nA tree is height-balanced when, **at every node**, the heights of the left and right\nsubtrees differ by at most one. Return whether `root` is balanced. The empty tree is.\n\n## Constraints\n\n- `0 <= number of nodes <= 5000`\n- `-10^4 <= Node.val <= 10^4`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]    ->  true\n[1,2,2,3,3,null,null,4,4]  ->  false\n[]                         ->  true\n```\n\n## Signature\n\n```java\npublic boolean isBalanced(TreeNode root)\n```\n\n## Target complexity\n\nO(n). The top-down version that recomputes heights is O(n log n) on balanced trees and\ncan degrade towards O(n\u00b2) on deep skewed ones. The judge's generated trees are never deep\nchains, so timing won't expose that case; aim for the single pass anyway."
-    },
     {
       "slug": "p-grid-bfs-shortest",
       "difficulty": "Drill",
