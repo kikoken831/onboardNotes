@@ -1,21 +1,9 @@
 {
-  "generated": 1796563183.3377411,
-  "generated_iso": "2026-12-06T21:19:43.337741",
+  "generated": 1796563302.3855948,
+  "generated_iso": "2026-12-06T21:21:42.385595",
   "total_solved": 117,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-root-to-leaf",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Backtracking",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Collect root-to-leaf paths\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 257, 113, 112, 129\n\n## Brief\n\nReturn every root-to-leaf path as a `List<List<Integer>>`. A leaf is a node with no\nchildren. An empty tree returns an empty list.\n\nPaths must appear in **left-to-right order** \u2014 the leftmost leaf's path first.\n\n## Constraints\n\n- `0 <= node count <= 5000`\n\n## Examples\n\n```\n[1,2,3]        ->  [[1,2],[1,3]]\n[]             ->  []\n[1]            ->  [[1]]\n[1,2,null,3]   ->  [[1,2,3]]\n[1,null,2,null,3] -> [[1,2,3]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> rootToLeafPaths(TreeNode root)\n```\n\n## Target complexity\n\nO(n \u00b7 h) time \u2014 every node is visited once, and each of the up-to-n paths costs O(h)\nto copy."
-    },
     {
       "slug": "p-list-merge-sorted",
       "difficulty": "Drill",
