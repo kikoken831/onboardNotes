@@ -1,21 +1,10 @@
 {
-  "generated": 1796565145.166326,
-  "generated_iso": "2026-12-06T21:52:25.166326",
-  "total_solved": 117,
+  "generated": 1796567625.465336,
+  "generated_iso": "2026-12-06T22:33:45.465336",
+  "total_solved": 118,
   "total_implemented": 306,
   "due": [],
   "next_new": [
-    {
-      "slug": "transpose-matrix",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Matrix",
-        "Simulation"
-      ],
-      "statement": "# Transpose Matrix\n\nLeetCode 867 \u00b7 Easy \u00b7 https://leetcode.com/problems/transpose-matrix/\n\n## Brief\n\nReturn the transpose of an `m \u00d7 n` matrix: rows become columns, so the result is `n \u00d7 m`\nwith `t[j][i] = matrix[i][j]`.\n\n## Constraints\n\n- `1 <= m, n <= 1000`, `1 <= m \u00d7 n <= 10^5`\n\n## Examples\n\n```\n[[1,2,3],[4,5,6],[7,8,9]]  ->  [[1,4,7],[2,5,8],[3,6,9]]\n[[1,2,3],[4,5,6]]          ->  [[1,4],[2,5],[3,6]]\n```\n\n## Signature\n\n```java\npublic int[][] transpose(int[][] matrix)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
-    },
     {
       "slug": "reshape-the-matrix",
       "difficulty": "Easy",
@@ -36,6 +25,17 @@
         "Matrix"
       ],
       "statement": "# Richest Customer Wealth\n\nLeetCode 1672 \u00b7 Easy \u00b7 https://leetcode.com/problems/richest-customer-wealth/\n\n## Brief\n\n`accounts[i][j]` is what customer `i` holds in bank `j`. A customer's wealth is the sum of\ntheir row. Return the largest wealth.\n\n## Constraints\n\n- `1 <= m, n <= 50`\n- `1 <= accounts[i][j] <= 100`\n\n## Examples\n\n```\n[[1,2,3],[3,2,1]]    ->  6\n[[1,5],[7,3],[3,5]]  ->  10\n```\n\n## Signature\n\n```java\npublic int maximumWealth(int[][] accounts)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
+    },
+    {
+      "slug": "design-parking-system",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Design",
+        "Counting",
+        "Simulation"
+      ],
+      "statement": "# Design Parking System\n\nLeetCode 1603 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-parking-system/\n\n## Brief\n\nA car park has `big`, `medium` and `small` slots. `addCar(carType)` \u2014 `1` big, `2` medium,\n`3` small \u2014 parks the car in a slot **of its own size** if one is free and returns `true`,\nelse `false`. Cars never leave.\n\nDesign problem: implement `class ParkingSystem`.\n\n## Constraints\n\n- `0 <= big, medium, small <= 1000`\n- `carType` is 1, 2 or 3\n- at most 1000 calls\n\n## Examples\n\n```\n[\"ParkingSystem\",\"addCar\",\"addCar\",\"addCar\",\"addCar\"]\n[[1,1,0],[1],[2],[3],[1]]\n->  [null,true,true,false,false]\n```\n\n## Signature\n\n```java\nclass ParkingSystem {\n\n    public ParkingSystem(int big, int medium, int small) {\n\n    }\n\n    public boolean addCar(int carType) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) per call."
     }
   ]
 }
