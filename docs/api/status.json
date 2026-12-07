@@ -1,9 +1,89 @@
 {
-  "generated": 1796568159.464093,
-  "generated_iso": "2026-12-06T22:42:39.464093",
+  "generated": 1796658387.5509608,
+  "generated_iso": "2026-12-07T23:46:27.550961",
   "total_solved": 119,
   "total_implemented": 306,
-  "due": [],
+  "due": [
+    {
+      "slug": "p-tree-root-to-leaf",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Tree",
+        "Backtracking",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Collect root-to-leaf paths\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 257, 113, 112, 129\n\n## Brief\n\nReturn every root-to-leaf path as a `List<List<Integer>>`. A leaf is a node with no\nchildren. An empty tree returns an empty list.\n\nPaths must appear in **left-to-right order** \u2014 the leftmost leaf's path first.\n\n## Constraints\n\n- `0 <= node count <= 5000`\n\n## Examples\n\n```\n[1,2,3]        ->  [[1,2],[1,3]]\n[]             ->  []\n[1]            ->  [[1]]\n[1,2,null,3]   ->  [[1,2,3]]\n[1,null,2,null,3] -> [[1,2,3]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> rootToLeafPaths(TreeNode root)\n```\n\n## Target complexity\n\nO(n \u00b7 h) time \u2014 every node is visited once, and each of the up-to-n paths costs O(h)\nto copy."
+    },
+    {
+      "slug": "valid-perfect-square",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Valid Perfect Square\n\nLeetCode 367 \u00b7 Easy \u00b7 https://leetcode.com/problems/valid-perfect-square/\n\n## Brief\n\nReturn whether `num` is a perfect square, without `sqrt`.\n\n## Constraints\n\n- `1 <= num <= 2^31 - 1`\n\n## Examples\n\n```\n16  ->  true\n14  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPerfectSquare(int num)\n```\n\n## Target complexity\n\nO(log num)."
+    },
+    {
+      "slug": "transpose-matrix",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "overdue_days": 0,
+      "statement": "# Transpose Matrix\n\nLeetCode 867 \u00b7 Easy \u00b7 https://leetcode.com/problems/transpose-matrix/\n\n## Brief\n\nReturn the transpose of an `m \u00d7 n` matrix: rows become columns, so the result is `n \u00d7 m`\nwith `t[j][i] = matrix[i][j]`.\n\n## Constraints\n\n- `1 <= m, n <= 1000`, `1 <= m \u00d7 n <= 10^5`\n\n## Examples\n\n```\n[[1,2,3],[4,5,6],[7,8,9]]  ->  [[1,4,7],[2,5,8],[3,6,9]]\n[[1,2,3],[4,5,6]]          ->  [[1,4],[2,5],[3,6]]\n```\n\n## Signature\n\n```java\npublic int[][] transpose(int[][] matrix)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
+    },
+    {
+      "slug": "reshape-the-matrix",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Matrix",
+        "Simulation"
+      ],
+      "overdue_days": 0,
+      "statement": "# Reshape the Matrix\n\nLeetCode 566 \u00b7 Easy \u00b7 https://leetcode.com/problems/reshape-the-matrix/\n\n## Brief\n\nReshape an `m \u00d7 n` matrix into `r \u00d7 c`, filling row by row in the original row-traversal\norder. If the reshape is impossible, return the **original** matrix unchanged.\n\n## Constraints\n\n- `1 <= m, n <= 100`\n- `1 <= r, c <= 300`\n\n## Examples\n\n```\n[[1,2],[3,4]], r=1, c=4  ->  [[1,2,3,4]]\n[[1,2],[3,4]], r=2, c=4  ->  [[1,2],[3,4]]    2x2 has 4 cells, 2x4 needs 8\n```\n\n## Signature\n\n```java\npublic int[][] matrixReshape(int[][] mat, int r, int c)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
+    },
+    {
+      "slug": "guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "overdue_days": 0,
+      "statement": "# Guess Number Higher or Lower\n\nLeetCode 374 \u00b7 Easy \u00b7 https://leetcode.com/problems/guess-number-higher-or-lower/\n\n## Brief\n\nA number `pick` in `[1, n]` is hidden. Call the provided `guess(num)`:\n\n- `-1` \u2014 your guess is **higher** than the pick (`num > pick`)\n- `1` \u2014 your guess is **lower** than the pick (`num < pick`)\n- `0` \u2014 correct\n\nReturn the pick. This is **interactive**: your class `extends GuessGame`, which provides\n`guess`. The pick is never passed to you.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n- `1 <= pick <= n`\n\n## Examples\n\n```\nn=10, pick=6                    ->  6\nn=1, pick=1                     ->  1\nn=2126753390, pick=1702766719   ->  1702766719\n```\n\n## Signature\n\n```java\n/**\n * The guess API is defined in the parent class GuessGame.\n * @return -1 if num is higher than the picked number\n *          1 if num is lower than the picked number\n *          0 if num is equal to the picked number\n * int guess(int num);\n */\npublic class Solution extends GuessGame {\n    public int guessNumber(int n) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log n) calls to `guess`."
+    },
+    {
+      "slug": "p-bt-subset-sum",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Backtracking",
+        "Dynamic Programming"
+      ],
+      "overdue_days": 0,
+      "statement": "# Does any subset reach the target?\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 39, 416, 494, 698\n\n## Brief\n\nReturn `true` if some subset of `nums` sums exactly to `target`. The empty subset sums\nto 0. Values may be negative.\n\n## Constraints\n\n- `0 <= nums.length <= 18`\n- `-100 <= nums[i], target <= 100`\n\n## Examples\n\n```\n[2,4,8],   target = 10  ->  true    (2 + 8)\n[2,4,8],   target = 5   ->  false\n[],        target = 0   ->  true    (the empty subset)\n[],        target = 1   ->  false\n[1,-1],    target = 0   ->  true\n[5],       target = 5   ->  true\n```\n\n## Signature\n\n```java\npublic boolean subsetSum(int[] nums, int target)\n```\n\n## Target complexity\n\nO(2^n) worst case. Early exit as soon as an answer is found."
+    },
+    {
+      "slug": "p-bt-subset-no-adjacent",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Backtracking"
+      ],
+      "overdue_days": 0,
+      "statement": "# Subsets with no two adjacent elements\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 198, 213, 1043\n\n## Brief\n\nCount the subsets of `nums` (by **index**, so duplicate values are still distinct\nelements) in which no two chosen elements are adjacent in the array, and whose sum\nequals `target`.\n\nThe empty subset counts when `target` is 0.\n\n## Constraints\n\n- `0 <= nums.length <= 18`\n- `-50 <= nums[i], target <= 50`\n\n## Examples\n\n```\n[2,4,6],   target = 8   ->  1    ({2,6}; {2,4} and {4,6} are adjacent)\n[1,1,1],   target = 2   ->  1    (indices 0 and 2)\n[],        target = 0   ->  1    (the empty subset)\n[],        target = 1   ->  0\n[5],       target = 5   ->  1\n[3,3],     target = 3   ->  2    (either index, separately)\n```\n\n## Signature\n\n```java\npublic int countNonAdjacentSubsets(int[] nums, int target)\n```\n\n## Target complexity\n\nO(2^n) worst case."
+    }
+  ],
   "next_new": [
     {
       "slug": "richest-customer-wealth",
