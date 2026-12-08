@@ -1,21 +1,10 @@
 {
-  "generated": 1796721487.86145,
-  "generated_iso": "2026-12-08T17:18:07.861450",
-  "total_solved": 124,
+  "generated": 1796721681.9358,
+  "generated_iso": "2026-12-08T17:21:21.935800",
+  "total_solved": 125,
   "total_implemented": 306,
   "due": [],
   "next_new": [
-    {
-      "slug": "n-th-tribonacci-number",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Dynamic Programming",
-        "Memoization"
-      ],
-      "statement": "# N-th Tribonacci Number\n\nLeetCode 1137 \u00b7 Easy \u00b7 https://leetcode.com/problems/n-th-tribonacci-number/\n\n## Brief\n\n`T0 = 0`, `T1 = 1`, `T2 = 1`, and `T(n+3) = T(n) + T(n+1) + T(n+2)`. Return `Tn`.\n\n## Constraints\n\n- `0 <= n <= 37`\n- the answer fits in a 32-bit signed integer\n\n## Examples\n\n```\n4   ->  4        0, 1, 1, 2, 4\n25  ->  1389537\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "min-cost-climbing-stairs",
       "difficulty": "Easy",
@@ -36,6 +25,16 @@
         "Recursion"
       ],
       "statement": "# Power of Two\n\nLeetCode 231 \u00b7 Easy \u00b7 https://leetcode.com/problems/power-of-two/\n\n## Brief\n\nReturn whether `n == 2^x` for some integer `x >= 0`.\n\n## Constraints\n\n- `-2^31 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n1   ->  true     2^0\n16  ->  true\n3   ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPowerOfTwo(int n)\n```\n\n## Target complexity\n\nO(1)."
+    },
+    {
+      "slug": "two-sum",
+      "difficulty": "Easy",
+      "tier": 3,
+      "patterns": [
+        "Array",
+        "Hash Table"
+      ],
+      "statement": "# Two Sum\n\nLeetCode 1 \u00b7 Easy \u00b7 https://leetcode.com/problems/two-sum/\n\n## Brief\n\nFind the **indices** of the two different elements of `nums` whose values add up to `target`.\nEvery input has exactly one such pair, and an element may not be paired with itself. Return\nthe two indices in either order.\n\n## Constraints\n\n- `2 <= nums.length <= 10^4`\n- `-10^9 <= nums[i] <= 10^9`, `-10^9 <= target <= 10^9`\n- exactly one valid answer exists\n\n## Examples\n\n```\n[2,7,11,15], target=9        ->  [0,1]\n[3,2,4], target=6            ->  [1,2]\n[3,3], target=6              ->  [0,1]\n[-1,-2,-3,-4,-5], target=-8  ->  [2,4]\n```\n\n## Signature\n\n```java\npublic int[] twoSum(int[] nums, int target)\n```\n\n## Target complexity\n\nO(n) time, O(n) space \u2014 one pass."
     }
   ]
 }
