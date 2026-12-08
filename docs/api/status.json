@@ -1,19 +1,9 @@
 {
-  "generated": 1796717709.471476,
-  "generated_iso": "2026-12-08T16:15:09.471476",
+  "generated": 1796718043.583806,
+  "generated_iso": "2026-12-08T16:20:43.583806",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bt-subset-no-adjacent",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Backtracking"
-      ],
-      "overdue_days": 0,
-      "statement": "# Subsets with no two adjacent elements\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 198, 213, 1043\n\n## Brief\n\nCount the subsets of `nums` (by **index**, so duplicate values are still distinct\nelements) in which no two chosen elements are adjacent in the array, and whose sum\nequals `target`.\n\nThe empty subset counts when `target` is 0.\n\n## Constraints\n\n- `0 <= nums.length <= 18`\n- `-50 <= nums[i], target <= 50`\n\n## Examples\n\n```\n[2,4,6],   target = 8   ->  1    ({2,6}; {2,4} and {4,6} are adjacent)\n[1,1,1],   target = 2   ->  1    (indices 0 and 2)\n[],        target = 0   ->  1    (the empty subset)\n[],        target = 1   ->  0\n[5],       target = 5   ->  1\n[3,3],     target = 3   ->  2    (either index, separately)\n```\n\n## Signature\n\n```java\npublic int countNonAdjacentSubsets(int[] nums, int target)\n```\n\n## Target complexity\n\nO(2^n) worst case."
-    },
     {
       "slug": "p-bs-on-answer",
       "difficulty": "Drill",
