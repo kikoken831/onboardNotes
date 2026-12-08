@@ -1,21 +1,9 @@
 {
-  "generated": 1796714427.7493062,
-  "generated_iso": "2026-12-08T15:20:27.749306",
+  "generated": 1796714519.3481028,
+  "generated_iso": "2026-12-08T15:21:59.348103",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "reshape-the-matrix",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Matrix",
-        "Simulation"
-      ],
-      "overdue_days": 0,
-      "statement": "# Reshape the Matrix\n\nLeetCode 566 \u00b7 Easy \u00b7 https://leetcode.com/problems/reshape-the-matrix/\n\n## Brief\n\nReshape an `m \u00d7 n` matrix into `r \u00d7 c`, filling row by row in the original row-traversal\norder. If the reshape is impossible, return the **original** matrix unchanged.\n\n## Constraints\n\n- `1 <= m, n <= 100`\n- `1 <= r, c <= 300`\n\n## Examples\n\n```\n[[1,2],[3,4]], r=1, c=4  ->  [[1,2,3,4]]\n[[1,2],[3,4]], r=2, c=4  ->  [[1,2],[3,4]]    2x2 has 4 cells, 2x4 needs 8\n```\n\n## Signature\n\n```java\npublic int[][] matrixReshape(int[][] mat, int r, int c)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
-    },
     {
       "slug": "guess-number-higher-or-lower",
       "difficulty": "Easy",
