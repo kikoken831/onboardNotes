@@ -1,19 +1,9 @@
 {
-  "generated": 1796719806.1803038,
-  "generated_iso": "2026-12-08T16:50:06.180304",
+  "generated": 1796720046.8046489,
+  "generated_iso": "2026-12-08T16:54:06.804649",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-list-build-traverse",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Linked List"
-      ],
-      "overdue_days": 0,
-      "statement": "# Build a list, walk it, return the values\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks everything list-shaped\n\n## Brief\n\nGiven the head of a singly linked list, return its values as an `int[]` in order.\nAn empty list returns an empty array.\n\nThen, as the second half of the same drill, build a list from an array \u2014 but the judge\nonly checks the first direction, so the build is on your honour.\n\n## Constraints\n\n- `0 <= list length <= 10^4`\n\n## Examples\n\n```\n1 -> 2 -> 3     ->  [1,2,3]\n(empty)         ->  []\n7               ->  [7]\n```\n\n## Signature\n\n```java\npublic int[] listToArray(ListNode head)\n```\n\n`ListNode` is the standard LeetCode node and is already on the classpath \u2014 do not\ndeclare it yourself:\n\n```java\npublic class ListNode {\n    public int val;\n    public ListNode next;\n    public ListNode() {}\n    public ListNode(int val) { ... }\n    public ListNode(int val, ListNode next) { ... }\n}\n```\n\n## Target complexity\n\nO(n) time. O(n) for the output array, O(1) beyond that."
-    },
     {
       "slug": "kth-largest-element-in-a-stream",
       "difficulty": "Easy",
