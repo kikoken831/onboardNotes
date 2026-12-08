@@ -1,19 +1,9 @@
 {
-  "generated": 1796718043.583806,
-  "generated_iso": "2026-12-08T16:20:43.583806",
+  "generated": 1796718295.056315,
+  "generated_iso": "2026-12-08T16:24:55.056315",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bs-on-answer",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Binary Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Binary search the answer, not the array\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 875, 1011, 410, 1482\n\n## Brief\n\n`weights` is a list of package weights in the order they must ship. You have `days`\ndays. Each day you ship a contiguous prefix of the remaining packages, without exceeding\nthe ship's capacity.\n\nReturn the **minimum capacity** that lets you ship everything within `days` days.\n\n## Constraints\n\n- `1 <= weights.length <= 5 * 10^4`\n- `1 <= weights[i] <= 500`\n- `1 <= days <= weights.length`\n\n## Examples\n\n```\n[1,2,3,4,5,6,7,8,9,10], days = 5   ->  15\n[3,2,2,4,1,4],          days = 3   ->  6\n[1,2,3,1,1],            days = 4   ->  3\n[5],                    days = 1   ->  5\n```\n\n## Signature\n\n```java\npublic int bsOnAnswer(int[] weights, int days)\n```\n\n## Target complexity\n\nO(n log S) where S is the sum of the weights."
-    },
     {
       "slug": "p-mono-prev-smaller",
       "difficulty": "Drill",
