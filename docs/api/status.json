@@ -1,20 +1,9 @@
 {
-  "generated": 1796718909.903563,
-  "generated_iso": "2026-12-08T16:35:09.903563",
+  "generated": 1796719137.312621,
+  "generated_iso": "2026-12-08T16:38:57.312621",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-mono-prev-smaller",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Stack",
-        "Monotonic Stack"
-      ],
-      "overdue_days": 0,
-      "statement": "# Previous smaller element to the left\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 84, 42, 907\n\n## Brief\n\nFor each index `i`, return the index of the nearest `j < i` with `nums[j] < nums[i]`, or\n`-1` if there is none.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n\n## Examples\n\n```\n[2,1,5,6,2,3]  ->  [-1,-1,1,2,1,4]\n[1,2,3]        ->  [-1,0,1]\n[3,2,1]        ->  [-1,-1,-1]\n[]             ->  []\n[4,4,4]        ->  [-1,-1,-1]\n```\n\n## Signature\n\n```java\npublic int[] prevSmallerLeft(int[] nums)\n```\n\n## Target complexity\n\nO(n) time."
-    },
     {
       "slug": "p-bt-permutations-swap",
       "difficulty": "Drill",
