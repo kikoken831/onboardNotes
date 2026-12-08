@@ -1,21 +1,10 @@
 {
-  "generated": 1796720756.318588,
-  "generated_iso": "2026-12-08T17:05:56.318588",
-  "total_solved": 121,
+  "generated": 1796720901.854075,
+  "generated_iso": "2026-12-08T17:08:21.854075",
+  "total_solved": 122,
   "total_implemented": 306,
   "due": [],
   "next_new": [
-    {
-      "slug": "design-hashset",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Hash Table",
-        "Design"
-      ],
-      "statement": "# Design HashSet\n\nLeetCode 705 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-hashset/\n\n## Brief\n\nImplement a hash set of integers **without any built-in hash table** (`HashSet`, `HashMap`,\n\u2026): `add(key)`, `remove(key)` (a no-op if absent), `contains(key)`.\n\nDesign problem: implement `class MyHashSet`.\n\n## Constraints\n\n- `0 <= key <= 10^6`\n- at most `10^4` calls\n\n## Examples\n\n```\n[\"MyHashSet\",\"add\",\"add\",\"contains\",\"contains\",\"add\",\"contains\",\"remove\",\"contains\"]\n[[],[1],[2],[1],[3],[2],[2],[2],[2]]\n->  [null,null,null,true,false,null,true,null,false]\n```\n\n## Signature\n\n```java\nclass MyHashSet {\n\n    public MyHashSet() {\n\n    }\n\n    public void add(int key) {\n\n    }\n\n    public void remove(int key) {\n\n    }\n\n    public boolean contains(int key) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) average per call."
-    },
     {
       "slug": "design-hashmap",
       "difficulty": "Easy",
@@ -37,6 +26,17 @@
         "Memoization"
       ],
       "statement": "# Fibonacci Number\n\nLeetCode 509 \u00b7 Easy \u00b7 https://leetcode.com/problems/fibonacci-number/\n\n## Brief\n\n`F(0) = 0`, `F(1) = 1`, `F(n) = F(n-1) + F(n-2)`. Return `F(n)`.\n\n## Constraints\n\n- `0 <= n <= 30`\n\n## Examples\n\n```\n2  ->  1\n3  ->  2\n4  ->  3\n```\n\n## Signature\n\n```java\npublic int fib(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
+    },
+    {
+      "slug": "n-th-tribonacci-number",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Dynamic Programming",
+        "Memoization"
+      ],
+      "statement": "# N-th Tribonacci Number\n\nLeetCode 1137 \u00b7 Easy \u00b7 https://leetcode.com/problems/n-th-tribonacci-number/\n\n## Brief\n\n`T0 = 0`, `T1 = 1`, `T2 = 1`, and `T(n+3) = T(n) + T(n+1) + T(n+2)`. Return `Tn`.\n\n## Constraints\n\n- `0 <= n <= 37`\n- the answer fits in a 32-bit signed integer\n\n## Examples\n\n```\n4   ->  4        0, 1, 1, 2, 4\n25  ->  1389537\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     }
   ]
 }
