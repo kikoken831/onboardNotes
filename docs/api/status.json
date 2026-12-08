@@ -1,21 +1,9 @@
 {
-  "generated": 1796714365.587614,
-  "generated_iso": "2026-12-08T15:19:25.587614",
+  "generated": 1796714427.7493062,
+  "generated_iso": "2026-12-08T15:20:27.749306",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "transpose-matrix",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Matrix",
-        "Simulation"
-      ],
-      "overdue_days": 0,
-      "statement": "# Transpose Matrix\n\nLeetCode 867 \u00b7 Easy \u00b7 https://leetcode.com/problems/transpose-matrix/\n\n## Brief\n\nReturn the transpose of an `m \u00d7 n` matrix: rows become columns, so the result is `n \u00d7 m`\nwith `t[j][i] = matrix[i][j]`.\n\n## Constraints\n\n- `1 <= m, n <= 1000`, `1 <= m \u00d7 n <= 10^5`\n\n## Examples\n\n```\n[[1,2,3],[4,5,6],[7,8,9]]  ->  [[1,4,7],[2,5,8],[3,6,9]]\n[[1,2,3],[4,5,6]]          ->  [[1,4],[2,5],[3,6]]\n```\n\n## Signature\n\n```java\npublic int[][] transpose(int[][] matrix)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
-    },
     {
       "slug": "reshape-the-matrix",
       "difficulty": "Easy",
