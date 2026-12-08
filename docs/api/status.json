@@ -1,22 +1,9 @@
 {
-  "generated": 1796720046.8046489,
-  "generated_iso": "2026-12-08T16:54:06.804649",
+  "generated": 1796720254.47249,
+  "generated_iso": "2026-12-08T16:57:34.472490",
   "total_solved": 119,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "kth-largest-element-in-a-stream",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Design",
-        "Heap (Priority Queue)",
-        "Data Stream"
-      ],
-      "overdue_days": 0,
-      "statement": "# Kth Largest Element in a Stream\n\nLeetCode 703 \u00b7 Easy \u00b7 https://leetcode.com/problems/kth-largest-element-in-a-stream/\n\n## Brief\n\nConstruct with `k` and initial values `nums`. Each `add(val)` inserts `val` and returns the\n**k-th largest** value seen so far (counting duplicates). It is guaranteed there are at least\n`k` values whenever `add` returns.\n\nDesign problem: implement `class KthLargest`.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- `1 <= k <= nums.length + 1`\n- at most `10^4` calls to `add`\n\n## Examples\n\n```\n[\"KthLargest\",\"add\",\"add\",\"add\",\"add\",\"add\"]\n[[3,[4,5,8,2]],[3],[5],[10],[9],[4]]\n->  [null,4,5,5,8,8]\n```\n\n## Signature\n\n```java\nclass KthLargest {\n\n    public KthLargest(int k, int[] nums) {\n\n    }\n\n    public int add(int val) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log k) per `add`, O(k) space."
-    }
-  ],
+  "due": [],
   "next_new": [
     {
       "slug": "richest-customer-wealth",
