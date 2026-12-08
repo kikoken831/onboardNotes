@@ -1,20 +1,9 @@
 {
-  "generated": 1796715189.782902,
-  "generated_iso": "2026-12-08T15:33:09.782902",
+  "generated": 1796715193.5201,
+  "generated_iso": "2026-12-08T15:33:13.520100",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "guess-number-higher-or-lower",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Binary Search",
-        "Interactive"
-      ],
-      "overdue_days": 0,
-      "statement": "# Guess Number Higher or Lower\n\nLeetCode 374 \u00b7 Easy \u00b7 https://leetcode.com/problems/guess-number-higher-or-lower/\n\n## Brief\n\nA number `pick` in `[1, n]` is hidden. Call the provided `guess(num)`:\n\n- `-1` \u2014 your guess is **higher** than the pick (`num > pick`)\n- `1` \u2014 your guess is **lower** than the pick (`num < pick`)\n- `0` \u2014 correct\n\nReturn the pick. This is **interactive**: your class `extends GuessGame`, which provides\n`guess`. The pick is never passed to you.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n- `1 <= pick <= n`\n\n## Examples\n\n```\nn=10, pick=6                    ->  6\nn=1, pick=1                     ->  1\nn=2126753390, pick=1702766719   ->  1702766719\n```\n\n## Signature\n\n```java\n/**\n * The guess API is defined in the parent class GuessGame.\n * @return -1 if num is higher than the picked number\n *          1 if num is lower than the picked number\n *          0 if num is equal to the picked number\n * int guess(int num);\n */\npublic class Solution extends GuessGame {\n    public int guessNumber(int n) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log n) calls to `guess`."
-    },
     {
       "slug": "p-bt-subset-sum",
       "difficulty": "Drill",
