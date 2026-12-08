@@ -1,20 +1,9 @@
 {
-  "generated": 1796715365.066707,
-  "generated_iso": "2026-12-08T15:36:05.066707",
+  "generated": 1796717709.471476,
+  "generated_iso": "2026-12-08T16:15:09.471476",
   "total_solved": 119,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bt-subset-sum",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Backtracking",
-        "Dynamic Programming"
-      ],
-      "overdue_days": 0,
-      "statement": "# Does any subset reach the target?\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 39, 416, 494, 698\n\n## Brief\n\nReturn `true` if some subset of `nums` sums exactly to `target`. The empty subset sums\nto 0. Values may be negative.\n\n## Constraints\n\n- `0 <= nums.length <= 18`\n- `-100 <= nums[i], target <= 100`\n\n## Examples\n\n```\n[2,4,8],   target = 10  ->  true    (2 + 8)\n[2,4,8],   target = 5   ->  false\n[],        target = 0   ->  true    (the empty subset)\n[],        target = 1   ->  false\n[1,-1],    target = 0   ->  true\n[5],       target = 5   ->  true\n```\n\n## Signature\n\n```java\npublic boolean subsetSum(int[] nums, int target)\n```\n\n## Target complexity\n\nO(2^n) worst case. Early exit as soon as an answer is found."
-    },
     {
       "slug": "p-bt-subset-no-adjacent",
       "difficulty": "Drill",
