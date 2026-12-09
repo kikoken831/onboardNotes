@@ -1,21 +1,9 @@
 {
-  "generated": 1796832137.0006669,
-  "generated_iso": "2026-12-10T00:02:17.000667",
+  "generated": 1796832284.0896919,
+  "generated_iso": "2026-12-10T00:04:44.089692",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "design-parking-system",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Design",
-        "Counting",
-        "Simulation"
-      ],
-      "overdue_days": 0,
-      "statement": "# Design Parking System\n\nLeetCode 1603 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-parking-system/\n\n## Brief\n\nA car park has `big`, `medium` and `small` slots. `addCar(carType)` \u2014 `1` big, `2` medium,\n`3` small \u2014 parks the car in a slot **of its own size** if one is free and returns `true`,\nelse `false`. Cars never leave.\n\nDesign problem: implement `class ParkingSystem`.\n\n## Constraints\n\n- `0 <= big, medium, small <= 1000`\n- `carType` is 1, 2 or 3\n- at most 1000 calls\n\n## Examples\n\n```\n[\"ParkingSystem\",\"addCar\",\"addCar\",\"addCar\",\"addCar\"]\n[[1,1,0],[1],[2],[3],[1]]\n->  [null,true,true,false,false]\n```\n\n## Signature\n\n```java\nclass ParkingSystem {\n\n    public ParkingSystem(int big, int medium, int small) {\n\n    }\n\n    public boolean addCar(int carType) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) per call."
-    },
     {
       "slug": "design-hashset",
       "difficulty": "Easy",
