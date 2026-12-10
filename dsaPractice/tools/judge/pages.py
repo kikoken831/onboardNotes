@@ -824,6 +824,27 @@ def build_api():
         if len(next_new) >= 3:
             break
 
+    # upcoming by day (next 7 days)
+    upcoming_raw = progress.upcoming(state)
+    upcoming_by_day = {}
+    for due_epoch, slug in upcoming_raw:
+        days_until = max(1, int((due_epoch - now) / 86400 + 0.5))
+        if days_until > 7:
+            break
+        p = catalogue.by_slug(slug)
+        if not p:
+            continue
+        entry = {
+            "slug": slug,
+            "difficulty": p.get("difficulty", ""),
+            "tier": p["tier"],
+            "patterns": p.get("pattern", []),
+        }
+        stmt = _read_statement(slug)
+        if stmt:
+            entry["statement"] = stmt
+        upcoming_by_day.setdefault(days_until, []).append(entry)
+
     total_solved = sum(1 for e in state["problems"].values() if e.get("solved"))
     total_implemented = sum(1 for p in all_problems if catalogue.is_implemented(p))
 
@@ -833,5 +854,6 @@ def build_api():
         "total_solved": total_solved,
         "total_implemented": total_implemented,
         "due": due_list,
+        "upcoming": upcoming_by_day,
         "next_new": next_new,
     }, indent=2)
