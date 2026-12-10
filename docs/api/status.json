@@ -1,20 +1,9 @@
 {
-  "generated": 1796911592.6321611,
-  "generated_iso": "2026-12-10T22:06:32.632161",
+  "generated": 1796911740.660353,
+  "generated_iso": "2026-12-10T22:09:00.660353",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "min-cost-climbing-stairs",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Dynamic Programming"
-      ],
-      "overdue_days": 1,
-      "statement": "# Min Cost Climbing Stairs\n\nLeetCode 746 \u00b7 Easy \u00b7 https://leetcode.com/problems/min-cost-climbing-stairs/\n\n## Brief\n\n`cost[i]` is what you pay to step **off** stair `i`; you then climb 1 or 2 stairs. You may\nstart on stair 0 or 1. Return the minimum cost to reach the **top**, which is one past the\nlast stair.\n\n## Constraints\n\n- `2 <= cost.length <= 1000`\n- `0 <= cost[i] <= 999`\n\n## Examples\n\n```\n[10,15,20]                   ->  15   start at 1, pay 15, jump 2 to the top\n[1,100,1,1,1,100,1,1,100,1]  ->  6\n```\n\n## Signature\n\n```java\npublic int minCostClimbingStairs(int[] cost)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "power-of-two",
       "difficulty": "Easy",
