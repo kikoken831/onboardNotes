@@ -1,21 +1,9 @@
 {
-  "generated": 1796911519.239771,
-  "generated_iso": "2026-12-10T22:05:19.239771",
+  "generated": 1796911592.6321611,
+  "generated_iso": "2026-12-10T22:06:32.632161",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "n-th-tribonacci-number",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Dynamic Programming",
-        "Memoization"
-      ],
-      "overdue_days": 1,
-      "statement": "# N-th Tribonacci Number\n\nLeetCode 1137 \u00b7 Easy \u00b7 https://leetcode.com/problems/n-th-tribonacci-number/\n\n## Brief\n\n`T0 = 0`, `T1 = 1`, `T2 = 1`, and `T(n+3) = T(n) + T(n+1) + T(n+2)`. Return `Tn`.\n\n## Constraints\n\n- `0 <= n <= 37`\n- the answer fits in a 32-bit signed integer\n\n## Examples\n\n```\n4   ->  4        0, 1, 1, 2, 4\n25  ->  1389537\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "min-cost-climbing-stairs",
       "difficulty": "Easy",
