@@ -1,21 +1,9 @@
 {
-  "generated": 1796911740.660353,
-  "generated_iso": "2026-12-10T22:09:00.660353",
+  "generated": 1796911782.757183,
+  "generated_iso": "2026-12-10T22:09:42.757183",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "power-of-two",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Bit Manipulation",
-        "Recursion"
-      ],
-      "overdue_days": 1,
-      "statement": "# Power of Two\n\nLeetCode 231 \u00b7 Easy \u00b7 https://leetcode.com/problems/power-of-two/\n\n## Brief\n\nReturn whether `n == 2^x` for some integer `x >= 0`.\n\n## Constraints\n\n- `-2^31 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n1   ->  true     2^0\n16  ->  true\n3   ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPowerOfTwo(int n)\n```\n\n## Target complexity\n\nO(1)."
-    },
     {
       "slug": "search-in-a-binary-search-tree",
       "difficulty": "Easy",
