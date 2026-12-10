@@ -1,20 +1,9 @@
 {
-  "generated": 1796914010.8842938,
-  "generated_iso": "2026-12-10T22:46:50.884294",
+  "generated": 1796914014.779479,
+  "generated_iso": "2026-12-10T22:46:54.779479",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-trie-collect-prefix",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Trie",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Collect every word under a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 211, 212, 642, 720\n\n## Brief\n\nInsert every word in `words`, then return all distinct inserted words beginning with\n`prefix`, in **lexicographic order**. Return an empty list if there are none.\n\nDuplicates in the input appear once in the output.\n\n## Constraints\n\n- `0 <= words.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\",\"apply\",\"banana\"], prefix = \"app\"\n  ->  [\"app\",\"apple\",\"apply\"]\n\nwords = [\"b\",\"a\"],   prefix = \"\"    ->  [\"a\",\"b\"]\nwords = [\"abc\"],     prefix = \"x\"   ->  []\nwords = [\"a\",\"a\"],   prefix = \"a\"   ->  [\"a\"]\n```\n\n## Signature\n\n```java\npublic List<String> wordsWithPrefix(String[] words, String prefix)\n```\n\n## Target complexity\n\nO(prefix length + total characters in the output)."
-    },
     {
       "slug": "p-mono-prev-smaller",
       "difficulty": "Drill",
