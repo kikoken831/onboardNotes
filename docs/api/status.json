@@ -1,21 +1,9 @@
 {
-  "generated": 1796893969.179404,
-  "generated_iso": "2026-12-10T17:12:49.179404",
+  "generated": 1796911519.239771,
+  "generated_iso": "2026-12-10T22:05:19.239771",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "fibonacci-number",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Dynamic Programming",
-        "Memoization"
-      ],
-      "overdue_days": 0,
-      "statement": "# Fibonacci Number\n\nLeetCode 509 \u00b7 Easy \u00b7 https://leetcode.com/problems/fibonacci-number/\n\n## Brief\n\n`F(0) = 0`, `F(1) = 1`, `F(n) = F(n-1) + F(n-2)`. Return `F(n)`.\n\n## Constraints\n\n- `0 <= n <= 30`\n\n## Examples\n\n```\n2  ->  1\n3  ->  2\n4  ->  3\n```\n\n## Signature\n\n```java\npublic int fib(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "n-th-tribonacci-number",
       "difficulty": "Easy",
@@ -25,7 +13,7 @@
         "Dynamic Programming",
         "Memoization"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# N-th Tribonacci Number\n\nLeetCode 1137 \u00b7 Easy \u00b7 https://leetcode.com/problems/n-th-tribonacci-number/\n\n## Brief\n\n`T0 = 0`, `T1 = 1`, `T2 = 1`, and `T(n+3) = T(n) + T(n+1) + T(n+2)`. Return `Tn`.\n\n## Constraints\n\n- `0 <= n <= 37`\n- the answer fits in a 32-bit signed integer\n\n## Examples\n\n```\n4   ->  4        0, 1, 1, 2, 4\n25  ->  1389537\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     },
     {
@@ -36,7 +24,7 @@
         "Array",
         "Dynamic Programming"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Min Cost Climbing Stairs\n\nLeetCode 746 \u00b7 Easy \u00b7 https://leetcode.com/problems/min-cost-climbing-stairs/\n\n## Brief\n\n`cost[i]` is what you pay to step **off** stair `i`; you then climb 1 or 2 stairs. You may\nstart on stair 0 or 1. Return the minimum cost to reach the **top**, which is one past the\nlast stair.\n\n## Constraints\n\n- `2 <= cost.length <= 1000`\n- `0 <= cost[i] <= 999`\n\n## Examples\n\n```\n[10,15,20]                   ->  15   start at 1, pay 15, jump 2 to the top\n[1,100,1,1,1,100,1,1,100,1]  ->  6\n```\n\n## Signature\n\n```java\npublic int minCostClimbingStairs(int[] cost)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     },
     {
@@ -48,7 +36,7 @@
         "Bit Manipulation",
         "Recursion"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Power of Two\n\nLeetCode 231 \u00b7 Easy \u00b7 https://leetcode.com/problems/power-of-two/\n\n## Brief\n\nReturn whether `n == 2^x` for some integer `x >= 0`.\n\n## Constraints\n\n- `-2^31 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n1   ->  true     2^0\n16  ->  true\n3   ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPowerOfTwo(int n)\n```\n\n## Target complexity\n\nO(1)."
     },
     {
