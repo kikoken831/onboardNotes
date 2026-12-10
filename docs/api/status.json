@@ -1,21 +1,9 @@
 {
-  "generated": 1796912144.806418,
-  "generated_iso": "2026-12-10T22:15:44.806418",
+  "generated": 1796912373.641829,
+  "generated_iso": "2026-12-10T22:19:33.641829",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "island-perimeter",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Depth-First Search",
-        "Matrix"
-      ],
-      "overdue_days": 0,
-      "statement": "# Island Perimeter\n\nLeetCode 463 \u00b7 Easy \u00b7 https://leetcode.com/problems/island-perimeter/\n\n## Brief\n\n`grid` is land (`1`) and water (`0`). There is **exactly one** island (4-directionally\nconnected land) and it has **no lakes**. Each cell is a 1\u00d71 square. Return the island's\nperimeter.\n\n## Constraints\n\n- `1 <= rows, cols <= 100`\n- exactly one island, no lakes\n\n## Examples\n\n```\n[[0,1,0,0],\n [1,1,1,0],\n [0,1,0,0],\n [1,1,0,0]]   ->  16\n\n[[1]]         ->  4\n[[1,0]]       ->  4\n```\n\n## Signature\n\n```java\npublic int islandPerimeter(int[][] grid)\n```\n\n## Target complexity\n\nO(rows \u00d7 cols)."
-    },
     {
       "slug": "find-the-town-judge",
       "difficulty": "Easy",
