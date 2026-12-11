@@ -1,20 +1,9 @@
 {
-  "generated": 1796965153.087911,
-  "generated_iso": "2026-12-11T12:59:13.087911",
+  "generated": 1796965235.29591,
+  "generated_iso": "2026-12-11T13:00:35.295910",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-dp-knapsack-bool",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Dynamic Programming",
-        "0-1 Knapsack"
-      ],
-      "overdue_days": 0,
-      "statement": "# Reachable-sum knapsack table\n\nTier 1 drill \u00b7 dynamic-programming \u00b7 unlocks LC 416, 494, 698, 1049\n\n## Brief\n\nGiven non-negative `nums` and a `target`, return `true` if some subset sums exactly to\n`target`. The empty subset sums to 0.\n\nThis is the same question as the backtracking drill `p-bt-subset-sum`, but the inputs\nare large enough that O(2^n) will not finish. Values are non-negative here, which is\nwhat makes the DP possible.\n\n## Constraints\n\n- `1 <= nums.length <= 200`\n- `0 <= nums[i] <= 100`\n- `0 <= target <= 20000`\n\n## Examples\n\n```\n[1,5,11,5], target=11  ->  true\n[1,2,3,5],  target=5   ->  true\n[1,2,5],    target=4   ->  false\n[1],        target=0   ->  true\n[0],        target=0   ->  true\n[100],      target=100 ->  true\n```\n\n## Signature\n\n```java\npublic boolean knapsackReachable(int[] nums, int target)\n```\n\n## Target complexity\n\nO(n \u00b7 target) time, O(target) space."
-    },
     {
       "slug": "sqrtx",
       "difficulty": "Easy",
