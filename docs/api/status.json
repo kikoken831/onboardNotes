@@ -1,20 +1,9 @@
 {
-  "generated": 1796963830.75922,
-  "generated_iso": "2026-12-11T12:37:10.759220",
+  "generated": 1796963901.757751,
+  "generated_iso": "2026-12-11T12:38:21.757751",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "remove-duplicates-from-sorted-array",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Two Pointers"
-      ],
-      "overdue_days": 0,
-      "statement": "# Remove Duplicates from Sorted Array\n\nLeetCode 26 \u00b7 Easy \u00b7 https://leetcode.com/problems/remove-duplicates-from-sorted-array/\n\n## Brief\n\n`nums` is sorted non-decreasing. Remove duplicates **in place** so each value appears\nonce, keeping order. Return `k`, the number of unique values. Only the first `k` slots\nare judged; anything after them is ignored.\n\n## Constraints\n\n- `1 <= nums.length <= 3 * 10^4`\n- `-100 <= nums[i] <= 100`\n- sorted non-decreasing\n\n## Examples\n\n```\n[1,1,2]                ->  k=2, [1,2,_]\n[0,0,1,1,1,2,2,3,3,4]  ->  k=5, [0,1,2,3,4,_,_,_,_,_]\n```\n\n## Signature\n\n```java\npublic int removeDuplicates(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    },
     {
       "slug": "remove-element",
       "difficulty": "Easy",
