@@ -1,20 +1,9 @@
 {
-  "generated": 1796963901.757751,
-  "generated_iso": "2026-12-11T12:38:21.757751",
+  "generated": 1796963955.38002,
+  "generated_iso": "2026-12-11T12:39:15.380020",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "remove-element",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Two Pointers"
-      ],
-      "overdue_days": 0,
-      "statement": "# Remove Element\n\nLeetCode 27 \u00b7 Easy \u00b7 https://leetcode.com/problems/remove-element/\n\n## Brief\n\nRemove every occurrence of `val` from `nums` **in place** and return `k`, the number of\nelements that remain. The first `k` slots must hold the survivors **in any order**; slots\npast `k` are ignored.\n\n## Constraints\n\n- `0 <= nums.length <= 100`\n- `0 <= nums[i] <= 50`\n- `0 <= val <= 100`\n\n## Examples\n\n```\n[3,2,2,3], val=3          ->  k=2, [2,2,_,_]\n[0,1,2,2,3,0,4,2], val=2  ->  k=5, [0,1,4,0,3,_,_,_]   (any order of those five)\n```\n\n## Signature\n\n```java\npublic int removeElement(int[] nums, int val)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    },
     {
       "slug": "jewels-and-stones",
       "difficulty": "Easy",
