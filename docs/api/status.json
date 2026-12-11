@@ -1,20 +1,9 @@
 {
-  "generated": 1796965235.29591,
-  "generated_iso": "2026-12-11T13:00:35.295910",
+  "generated": 1796965310.1427221,
+  "generated_iso": "2026-12-11T13:01:50.142722",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "sqrtx",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Binary Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
-    },
     {
       "slug": "p-bt-permutations-swap",
       "difficulty": "Drill",
