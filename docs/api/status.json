@@ -1,21 +1,9 @@
 {
-  "generated": 1796965027.572383,
-  "generated_iso": "2026-12-11T12:57:07.572383",
+  "generated": 1796965153.087911,
+  "generated_iso": "2026-12-11T12:59:13.087911",
   "total_solved": 127,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "ransom-note",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Hash Table",
-        "String",
-        "Counting"
-      ],
-      "overdue_days": 0,
-      "statement": "# Ransom Note\n\nLeetCode 383 \u00b7 Easy \u00b7 https://leetcode.com/problems/ransom-note/\n\n## Brief\n\nCan `ransomNote` be built from the letters of `magazine`? Each magazine letter can be used\n**at most once**.\n\n## Constraints\n\n- `1 <= ransomNote.length, magazine.length <= 10^5`\n- lowercase English letters\n\n## Examples\n\n```\n\"a\",  \"b\"    ->  false\n\"aa\", \"ab\"   ->  false\n\"aa\", \"aab\"  ->  true\n```\n\n## Signature\n\n```java\npublic boolean canConstruct(String ransomNote, String magazine)\n```\n\n## Target complexity\n\nO(n + m) time, O(1) space (26 counters)."
-    },
     {
       "slug": "p-dp-knapsack-bool",
       "difficulty": "Drill",
