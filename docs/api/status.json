@@ -1,21 +1,9 @@
 {
-  "generated": 1797047389.369056,
-  "generated_iso": "2026-12-12T11:49:49.369056",
+  "generated": 1797047524.9713368,
+  "generated_iso": "2026-12-12T11:52:04.971337",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "merge-sorted-array",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Two Pointers",
-        "Sorting"
-      ],
-      "overdue_days": 0,
-      "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
-    },
     {
       "slug": "sort-array-by-parity",
       "difficulty": "Easy",
@@ -75,6 +63,17 @@
           "Recursion"
         ],
         "statement": "# Add Two Numbers\n\nLeetCode 2 \u00b7 Medium \u00b7 https://leetcode.com/problems/add-two-numbers/\n\n## Brief\n\nTwo non-negative integers are stored as linked lists of digits, **least significant digit\nfirst**. Return their sum in the same form. There are no leading zeros except the number 0.\nThe standard `ListNode` (`val`, `next`) is provided.\n\n## Constraints\n\n- each list has 1 to 100 nodes; digits 0\u20139\n\n## Examples\n\n```\n[2,4,3], [5,6,4]            ->  [7,0,8]            342 + 465 = 807\n[9,9,9,9,9,9,9], [9,9,9,9]  ->  [8,9,9,9,0,0,0,1]\n```\n\n## Signature\n\n```java\npublic ListNode addTwoNumbers(ListNode l1, ListNode l2)\n```\n\n## Target complexity\n\nO(max(m, n))."
+      },
+      {
+        "slug": "merge-sorted-array",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ],
+        "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
       },
       {
         "slug": "p-trie-prefix-count",
@@ -402,9 +401,7 @@
           "Hash Table"
         ],
         "statement": "# Count subarrays summing to k\n\nTier 1 drill \u00b7 prefix-sum \u00b7 unlocks LC 560, 437, 974, 523\n\n## Brief\n\nReturn the number of **contiguous** subarrays of `nums` whose sum equals `k`. Values may\nbe negative and subarrays may overlap; count every distinct `(start, end)` pair.\n\n## Constraints\n\n- `1 <= nums.length <= 2 * 10^4`\n- `-1000 <= nums[i], k <= 1000`\n\n## Examples\n\n```\n[1,1,1],     k=2   ->  2    ([0,1] and [1,2])\n[1,2,3],     k=3   ->  2    ([0,1] and [2,2])\n[1],         k=0   ->  0\n[0,0,0],     k=0   ->  6    (every one of the 6 subarrays)\n[1,-1,0],    k=0   ->  3\n[-1,-1,1],   k=0   ->  1\n```\n\n## Signature\n\n```java\npublic int countSubarraysSumK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(n) space."
-      }
-    ],
-    "6": [
+      },
       {
         "slug": "implement-queue-using-stacks",
         "difficulty": "Easy",
@@ -415,7 +412,9 @@
           "Queue"
         ],
         "statement": "# Implement Queue using Stacks\n\nLeetCode 232 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-queue-using-stacks/\n\n## Brief\n\nImplement a FIFO queue using **only two stacks** \u2014 only `push`-to-top, `peek`/`pop`-from-top,\n`size` and `isEmpty` are allowed. `pop` and `peek` are always called on a non-empty queue.\n\nThis is a **design** problem: implement `class MyQueue`, not `class Solution`. The judge\nreplays LeetCode-style call sequences and compares every return value.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls\n- every `pop` and `peek` is valid\n\n## Examples\n\n```\n[\"MyQueue\",\"push\",\"push\",\"peek\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,1,1,false]\n```\n\n## Signature\n\n```java\nclass MyQueue {\n\n    public MyQueue() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int peek() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nFollow-up: **amortised** O(1) per operation."
-      },
+      }
+    ],
+    "6": [
       {
         "slug": "p-bt-permutations-swap",
         "difficulty": "Drill",
