@@ -1,21 +1,9 @@
 {
-  "generated": 1797047599.696348,
-  "generated_iso": "2026-12-12T11:53:19.696348",
+  "generated": 1797047694.8045492,
+  "generated_iso": "2026-12-12T11:54:54.804549",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "first-unique-character-in-a-string",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Hash Table",
-        "String",
-        "Counting"
-      ],
-      "overdue_days": 0,
-      "statement": "# First Unique Character in a String\n\nLeetCode 387 \u00b7 Easy \u00b7 https://leetcode.com/problems/first-unique-character-in-a-string/\n\n## Brief\n\nReturn the **index** of the first character that appears exactly once in `s`, or `-1` if\nthere is none.\n\n## Constraints\n\n- `1 <= s.length <= 10^5`\n- lowercase English letters\n\n## Examples\n\n```\n\"leetcode\"      ->  0\n\"loveleetcode\"  ->  2\n\"aabb\"          ->  -1\n```\n\n## Signature\n\n```java\npublic int firstUniqChar(String s)\n```\n\n## Target complexity\n\nO(n) time, O(1) space \u2014 two passes over the string."
-    },
     {
       "slug": "find-pivot-index",
       "difficulty": "Easy",
