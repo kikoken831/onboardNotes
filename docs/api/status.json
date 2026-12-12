@@ -1,21 +1,9 @@
 {
-  "generated": 1797044770.065325,
-  "generated_iso": "2026-12-12T11:06:10.065325",
+  "generated": 1797045008.383174,
+  "generated_iso": "2026-12-12T11:10:08.383174",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "add-two-numbers",
-      "difficulty": "Medium",
-      "tier": 3,
-      "patterns": [
-        "Linked List",
-        "Math",
-        "Recursion"
-      ],
-      "overdue_days": 0,
-      "statement": "# Add Two Numbers\n\nLeetCode 2 \u00b7 Medium \u00b7 https://leetcode.com/problems/add-two-numbers/\n\n## Brief\n\nTwo non-negative integers are stored as linked lists of digits, **least significant digit\nfirst**. Return their sum in the same form. There are no leading zeros except the number 0.\nThe standard `ListNode` (`val`, `next`) is provided.\n\n## Constraints\n\n- each list has 1 to 100 nodes; digits 0\u20139\n\n## Examples\n\n```\n[2,4,3], [5,6,4]            ->  [7,0,8]            342 + 465 = 807\n[9,9,9,9,9,9,9], [9,9,9,9]  ->  [8,9,9,9,0,0,0,1]\n```\n\n## Signature\n\n```java\npublic ListNode addTwoNumbers(ListNode l1, ListNode l2)\n```\n\n## Target complexity\n\nO(max(m, n))."
-    },
     {
       "slug": "p-heap-k-smallest",
       "difficulty": "Drill",
@@ -97,6 +85,17 @@
   ],
   "upcoming": {
     "1": [
+      {
+        "slug": "add-two-numbers",
+        "difficulty": "Medium",
+        "tier": 3,
+        "patterns": [
+          "Linked List",
+          "Math",
+          "Recursion"
+        ],
+        "statement": "# Add Two Numbers\n\nLeetCode 2 \u00b7 Medium \u00b7 https://leetcode.com/problems/add-two-numbers/\n\n## Brief\n\nTwo non-negative integers are stored as linked lists of digits, **least significant digit\nfirst**. Return their sum in the same form. There are no leading zeros except the number 0.\nThe standard `ListNode` (`val`, `next`) is provided.\n\n## Constraints\n\n- each list has 1 to 100 nodes; digits 0\u20139\n\n## Examples\n\n```\n[2,4,3], [5,6,4]            ->  [7,0,8]            342 + 465 = 807\n[9,9,9,9,9,9,9], [9,9,9,9]  ->  [8,9,9,9,0,0,0,1]\n```\n\n## Signature\n\n```java\npublic ListNode addTwoNumbers(ListNode l1, ListNode l2)\n```\n\n## Target complexity\n\nO(max(m, n))."
+      },
       {
         "slug": "p-trie-prefix-count",
         "difficulty": "Drill",
