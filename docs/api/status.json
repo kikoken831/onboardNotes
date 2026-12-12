@@ -1,6 +1,6 @@
 {
-  "generated": 1797047253.608609,
-  "generated_iso": "2026-12-12T11:47:33.608609",
+  "generated": 1797047389.369056,
+  "generated_iso": "2026-12-12T11:49:49.369056",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
@@ -392,9 +392,7 @@
           "Simulation"
         ],
         "statement": "# Baseball Game\n\nLeetCode 682 \u00b7 Easy \u00b7 https://leetcode.com/problems/baseball-game/\n\n## Brief\n\nProcess a list of operations on a record of scores, then return the sum of the record:\n\n- an integer `x` \u2014 record a new score `x`\n- `\"+\"` \u2014 record the sum of the previous two scores\n- `\"D\"` \u2014 record double the previous score\n- `\"C\"` \u2014 invalidate (remove) the previous score\n\nEvery operation is guaranteed valid (there are always enough previous scores).\n\n## Constraints\n\n- `1 <= operations.length <= 1000`\n- integers in `[-3 * 10^4, 3 * 10^4]`\n\n## Examples\n\n```\n[\"5\",\"2\",\"C\",\"D\",\"+\"]              ->  30    record: 5, 10, 15\n[\"5\",\"-2\",\"4\",\"C\",\"D\",\"9\",\"+\",\"+\"] ->  27    record: 5, -2, -4, 9, 5, 14\n[\"1\",\"C\"]                          ->  0\n```\n\n## Signature\n\n```java\npublic int calPoints(String[] operations)\n```\n\n## Target complexity\n\nO(n)."
-      }
-    ],
-    "6": [
+      },
       {
         "slug": "p-prefix-count-target",
         "difficulty": "Drill",
@@ -404,7 +402,9 @@
           "Hash Table"
         ],
         "statement": "# Count subarrays summing to k\n\nTier 1 drill \u00b7 prefix-sum \u00b7 unlocks LC 560, 437, 974, 523\n\n## Brief\n\nReturn the number of **contiguous** subarrays of `nums` whose sum equals `k`. Values may\nbe negative and subarrays may overlap; count every distinct `(start, end)` pair.\n\n## Constraints\n\n- `1 <= nums.length <= 2 * 10^4`\n- `-1000 <= nums[i], k <= 1000`\n\n## Examples\n\n```\n[1,1,1],     k=2   ->  2    ([0,1] and [1,2])\n[1,2,3],     k=3   ->  2    ([0,1] and [2,2])\n[1],         k=0   ->  0\n[0,0,0],     k=0   ->  6    (every one of the 6 subarrays)\n[1,-1,0],    k=0   ->  3\n[-1,-1,1],   k=0   ->  1\n```\n\n## Signature\n\n```java\npublic int countSubarraysSumK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(n) space."
-      },
+      }
+    ],
+    "6": [
       {
         "slug": "implement-queue-using-stacks",
         "difficulty": "Easy",
