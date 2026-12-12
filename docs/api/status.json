@@ -1,19 +1,9 @@
 {
-  "generated": 1797045008.383174,
-  "generated_iso": "2026-12-12T11:10:08.383174",
+  "generated": 1797045224.0265331,
+  "generated_iso": "2026-12-12T11:13:44.026533",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-heap-k-smallest",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Heap (Priority Queue)"
-      ],
-      "overdue_days": 0,
-      "statement": "# K smallest with a bounded max-heap\n\nTier 1 drill \u00b7 heap \u00b7 unlocks LC 215, 973, 347, 703\n\n## Brief\n\nReturn the `k` smallest values of `nums`, sorted ascending. If `k >= nums.length`,\nreturn everything sorted. If `k <= 0`, return an empty array.\n\nDuplicates count separately: `[1,1,2]` with `k=2` gives `[1,1]`.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n- `-10^4 <= nums[i] <= 10^4`\n\n## Examples\n\n```\n[3,1,4,1,5], k=2  ->  [1,1]\n[3,1,4,1,5], k=0  ->  []\n[3,1,4], k=9      ->  [1,3,4]\n[], k=3           ->  []\n[5], k=1          ->  [5]\n```\n\n## Signature\n\n```java\npublic int[] kSmallest(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n log k) time, O(k) space. Sorting everything is O(n log n) and passes, but the\nbounded heap is what the drill is for."
-    },
     {
       "slug": "p-bt-combinations",
       "difficulty": "Drill",
