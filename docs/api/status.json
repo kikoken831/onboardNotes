@@ -1,20 +1,9 @@
 {
-  "generated": 1797047694.8045492,
-  "generated_iso": "2026-12-12T11:54:54.804549",
+  "generated": 1797047755.941799,
+  "generated_iso": "2026-12-12T11:55:55.941799",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "find-pivot-index",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "overdue_days": 0,
-      "statement": "# Find Pivot Index\n\nLeetCode 724 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-pivot-index/\n\n## Brief\n\nThe pivot index is where the sum of everything **strictly left** equals the sum of\neverything **strictly right**. Return the **leftmost** pivot, or `-1`. The sum of an empty\nside is 0.\n\n## Constraints\n\n- `1 <= nums.length <= 10^4`\n- `-1000 <= nums[i] <= 1000`\n\n## Examples\n\n```\n[1,7,3,6,5,6]  ->  3    left 1+7+3 = 11, right 5+6 = 11\n[1,2,3]        ->  -1\n[2,1,-1]       ->  0    left is empty (0), right 1 + -1 = 0\n```\n\n## Signature\n\n```java\npublic int pivotIndex(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "arranging-coins",
       "difficulty": "Easy",
