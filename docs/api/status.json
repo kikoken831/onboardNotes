@@ -1,7 +1,7 @@
 {
-  "generated": 1797136583.725518,
-  "generated_iso": "2026-12-13T12:36:23.725518",
-  "total_solved": 129,
+  "generated": 1797137059.7674098,
+  "generated_iso": "2026-12-13T12:44:19.767410",
+  "total_solved": 130,
   "total_implemented": 306,
   "due": [],
   "upcoming": {
@@ -27,6 +27,17 @@
           "Sorting"
         ],
         "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
+      },
+      {
+        "slug": "longest-substring-without-repeating-characters",
+        "difficulty": "Medium",
+        "tier": 3,
+        "patterns": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ],
+        "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
       },
       {
         "slug": "p-dutch-flag",
@@ -469,17 +480,6 @@
   },
   "next_new": [
     {
-      "slug": "longest-substring-without-repeating-characters",
-      "difficulty": "Medium",
-      "tier": 3,
-      "patterns": [
-        "Hash Table",
-        "String",
-        "Sliding Window"
-      ],
-      "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
-    },
-    {
       "slug": "median-of-two-sorted-arrays",
       "difficulty": "Hard",
       "tier": 3,
@@ -501,6 +501,17 @@
         "Manacher"
       ],
       "statement": "# Longest Palindromic Substring\n\nLeetCode 5 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-palindromic-substring/\n\n## Brief\n\nReturn a longest substring of `s` that is a palindrome. If several share the maximum length,\n**any** of them is accepted.\n\n## Constraints\n\n- `1 <= s.length <= 1000`; letters and digits\n\n## Examples\n\n```\n\"babad\"  ->  \"bab\"    (\"aba\" is also correct)\n\"cbbd\"   ->  \"bb\"\n```\n\n## Signature\n\n```java\npublic String longestPalindrome(String s)\n```\n\n## Target complexity\n\nO(n\u00b2) time, O(1) space by expanding around centres. (Manacher's is O(n); not expected.)"
+    },
+    {
+      "slug": "container-with-most-water",
+      "difficulty": "Medium",
+      "tier": 3,
+      "patterns": [
+        "Array",
+        "Two Pointers",
+        "Greedy"
+      ],
+      "statement": "# Container With Most Water\n\nLeetCode 11 \u00b7 Medium \u00b7 https://leetcode.com/problems/container-with-most-water/\n\n## Brief\n\n`height[i]` is a vertical line at `x = i`. Choose two lines that, with the x-axis, hold the\nmost water. Return that area: `min(height[i], height[j]) * (j - i)`.\n\n## Constraints\n\n- `2 <= n <= 10^5`\n- `0 <= height[i] <= 10^4`\n\n## Examples\n\n```\n[1,8,6,2,5,4,8,3,7]  ->  49    lines at 1 and 8, height 7, width 7\n[1,1]                ->  1\n```\n\n## Signature\n\n```java\npublic int maxArea(int[] height)\n```\n\n## Target complexity\n\nO(n)."
     }
   ]
 }
