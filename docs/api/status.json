@@ -1,22 +1,9 @@
 {
-  "generated": 1797136371.187538,
-  "generated_iso": "2026-12-13T12:32:51.187538",
+  "generated": 1797136583.725518,
+  "generated_iso": "2026-12-13T12:36:23.725518",
   "total_solved": 129,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "longest-palindrome",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Hash Table",
-        "String",
-        "Greedy"
-      ],
-      "overdue_days": 0,
-      "statement": "# Longest Palindrome\n\nLeetCode 409 \u00b7 Easy \u00b7 https://leetcode.com/problems/longest-palindrome/\n\n## Brief\n\nUsing the letters of `s` (each at most once, any order), how long is the longest\npalindrome you can **build**? Case-sensitive: `\"Aa\"` is not a palindrome.\n\n## Constraints\n\n- `1 <= s.length <= 2000`\n- upper- and lowercase English letters\n\n## Examples\n\n```\n\"abccccdd\"  ->  7    e.g. \"dccaccd\"\n\"a\"         ->  1\n```\n\n## Signature\n\n```java\npublic int longestPalindrome(String s)\n```\n\n## Target complexity\n\nO(n)."
-    }
-  ],
+  "due": [],
   "upcoming": {
     "1": [
       {
