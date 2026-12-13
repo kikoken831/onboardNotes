@@ -1,9 +1,44 @@
 {
-  "generated": 1797047835.4912739,
-  "generated_iso": "2026-12-12T11:57:15.491274",
+  "generated": 1797135894.8685272,
+  "generated_iso": "2026-12-13T12:24:54.868527",
   "total_solved": 129,
   "total_implemented": 306,
-  "due": [],
+  "due": [
+    {
+      "slug": "merge-sorted-array",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
+      ],
+      "overdue_days": 0,
+      "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
+    },
+    {
+      "slug": "p-trie-prefix-count",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Trie"
+      ],
+      "overdue_days": 0,
+      "statement": "# Count words sharing a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 1268, 720\n\n## Brief\n\nInsert every word in `words`, then for each query return how many inserted words start\nwith that query. Duplicated words count once each \u2014 inserting `\"ab\"` twice means two\nwords start with `\"a\"`.\n\nReturn the counts as an `int[]`, one per query.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"apple\",\"app\",\"ape\"], queries = [\"app\",\"ap\",\"b\",\"\"]  ->  [2,3,0,3]\nwords = [\"a\",\"a\"],             queries = [\"a\"]                ->  [2]\nwords = [],                    queries = [\"x\"]                ->  [0]\nwords = [\"abc\"],               queries = [\"abcd\"]             ->  [0]\n```\n\n## Signature\n\n```java\npublic int[] prefixCounts(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, **O(query length)** per query."
+    },
+    {
+      "slug": "longest-palindrome",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Hash Table",
+        "String",
+        "Greedy"
+      ],
+      "overdue_days": 0,
+      "statement": "# Longest Palindrome\n\nLeetCode 409 \u00b7 Easy \u00b7 https://leetcode.com/problems/longest-palindrome/\n\n## Brief\n\nUsing the letters of `s` (each at most once, any order), how long is the longest\npalindrome you can **build**? Case-sensitive: `\"Aa\"` is not a palindrome.\n\n## Constraints\n\n- `1 <= s.length <= 2000`\n- upper- and lowercase English letters\n\n## Examples\n\n```\n\"abccccdd\"  ->  7    e.g. \"dccaccd\"\n\"a\"         ->  1\n```\n\n## Signature\n\n```java\npublic int longestPalindrome(String s)\n```\n\n## Target complexity\n\nO(n)."
+    }
+  ],
   "upcoming": {
     "1": [
       {
@@ -17,39 +52,6 @@
         ],
         "statement": "# Add Two Numbers\n\nLeetCode 2 \u00b7 Medium \u00b7 https://leetcode.com/problems/add-two-numbers/\n\n## Brief\n\nTwo non-negative integers are stored as linked lists of digits, **least significant digit\nfirst**. Return their sum in the same form. There are no leading zeros except the number 0.\nThe standard `ListNode` (`val`, `next`) is provided.\n\n## Constraints\n\n- each list has 1 to 100 nodes; digits 0\u20139\n\n## Examples\n\n```\n[2,4,3], [5,6,4]            ->  [7,0,8]            342 + 465 = 807\n[9,9,9,9,9,9,9], [9,9,9,9]  ->  [8,9,9,9,0,0,0,1]\n```\n\n## Signature\n\n```java\npublic ListNode addTwoNumbers(ListNode l1, ListNode l2)\n```\n\n## Target complexity\n\nO(max(m, n))."
       },
-      {
-        "slug": "merge-sorted-array",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ],
-        "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
-      },
-      {
-        "slug": "p-trie-prefix-count",
-        "difficulty": "Drill",
-        "tier": 1,
-        "patterns": [
-          "Trie"
-        ],
-        "statement": "# Count words sharing a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 1268, 720\n\n## Brief\n\nInsert every word in `words`, then for each query return how many inserted words start\nwith that query. Duplicated words count once each \u2014 inserting `\"ab\"` twice means two\nwords start with `\"a\"`.\n\nReturn the counts as an `int[]`, one per query.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"apple\",\"app\",\"ape\"], queries = [\"app\",\"ap\",\"b\",\"\"]  ->  [2,3,0,3]\nwords = [\"a\",\"a\"],             queries = [\"a\"]                ->  [2]\nwords = [],                    queries = [\"x\"]                ->  [0]\nwords = [\"abc\"],               queries = [\"abcd\"]             ->  [0]\n```\n\n## Signature\n\n```java\npublic int[] prefixCounts(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, **O(query length)** per query."
-      },
-      {
-        "slug": "longest-palindrome",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Hash Table",
-          "String",
-          "Greedy"
-        ],
-        "statement": "# Longest Palindrome\n\nLeetCode 409 \u00b7 Easy \u00b7 https://leetcode.com/problems/longest-palindrome/\n\n## Brief\n\nUsing the letters of `s` (each at most once, any order), how long is the longest\npalindrome you can **build**? Case-sensitive: `\"Aa\"` is not a palindrome.\n\n## Constraints\n\n- `1 <= s.length <= 2000`\n- upper- and lowercase English letters\n\n## Examples\n\n```\n\"abccccdd\"  ->  7    e.g. \"dccaccd\"\n\"a\"         ->  1\n```\n\n## Signature\n\n```java\npublic int longestPalindrome(String s)\n```\n\n## Target complexity\n\nO(n)."
-      }
-    ],
-    "2": [
       {
         "slug": "p-dutch-flag",
         "difficulty": "Drill",
@@ -122,9 +124,7 @@
           "Matrix"
         ],
         "statement": "# Flood fill from a starting cell\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 733, 200, 1034\n\n## Brief\n\nRecolour the connected region of same-coloured cells containing `(sr, sc)` to `newColor`.\nConnected means 4-directional and same original colour. Return the modified grid.\n\nIf the starting cell already holds `newColor`, change nothing.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- `0 <= colours <= 2^16`\n\n## Examples\n\n```\n[[1,1,1],[1,1,0],[1,0,1]], sr=1, sc=1, newColor=2  ->  [[2,2,2],[2,2,0],[2,0,1]]\n[[0,0,0],[0,0,0]],         sr=0, sc=0, newColor=0  ->  [[0,0,0],[0,0,0]]   (no change)\n[[1]],                     sr=0, sc=0, newColor=5  ->  [[5]]\n```\n\n## Signature\n\n```java\npublic int[][] floodFill(int[][] image, int sr, int sc, int newColor)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols)."
-      }
-    ],
-    "3": [
+      },
       {
         "slug": "p-list-reverse-sublist",
         "difficulty": "Drill",
@@ -152,7 +152,9 @@
           "Linked List"
         ],
         "statement": "# Delete by value with a dummy head\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 203, 83, 82, 19\n\n## Brief\n\nRemove every node whose value equals `val` and return the head of the resulting list.\nRemoving the current head must work, including when *every* node is removed.\n\n## Constraints\n\n- `0 <= list length <= 10^4`\n\n## Examples\n\n```\n[1,2,6,3,4,5,6], val = 6  ->  [1,2,3,4,5]\n[], val = 1               ->  []\n[7,7,7], val = 7          ->  []\n[7,7,7], val = 3          ->  [7,7,7]\n[1], val = 1              ->  []\n```\n\n## Signature\n\n```java\npublic ListNode deleteByValue(ListNode head, int val)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-      },
+      }
+    ],
+    "2": [
       {
         "slug": "goal-parser-interpretation",
         "difficulty": "Easy",
@@ -173,9 +175,7 @@
           "Depth-First Search"
         ],
         "statement": "# Collect root-to-leaf paths\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 257, 113, 112, 129\n\n## Brief\n\nReturn every root-to-leaf path as a `List<List<Integer>>`. A leaf is a node with no\nchildren. An empty tree returns an empty list.\n\nPaths must appear in **left-to-right order** \u2014 the leftmost leaf's path first.\n\n## Constraints\n\n- `0 <= node count <= 5000`\n\n## Examples\n\n```\n[1,2,3]        ->  [[1,2],[1,3]]\n[]             ->  []\n[1]            ->  [[1]]\n[1,2,null,3]   ->  [[1,2,3]]\n[1,null,2,null,3] -> [[1,2,3]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> rootToLeafPaths(TreeNode root)\n```\n\n## Target complexity\n\nO(n \u00b7 h) time \u2014 every node is visited once, and each of the up-to-n paths costs O(h)\nto copy."
-      }
-    ],
-    "4": [
+      },
       {
         "slug": "p-heap-merge-k",
         "difficulty": "Drill",
@@ -206,7 +206,9 @@
           "Simulation"
         ],
         "statement": "# Design Parking System\n\nLeetCode 1603 \u00b7 Easy \u00b7 https://leetcode.com/problems/design-parking-system/\n\n## Brief\n\nA car park has `big`, `medium` and `small` slots. `addCar(carType)` \u2014 `1` big, `2` medium,\n`3` small \u2014 parks the car in a slot **of its own size** if one is free and returns `true`,\nelse `false`. Cars never leave.\n\nDesign problem: implement `class ParkingSystem`.\n\n## Constraints\n\n- `0 <= big, medium, small <= 1000`\n- `carType` is 1, 2 or 3\n- at most 1000 calls\n\n## Examples\n\n```\n[\"ParkingSystem\",\"addCar\",\"addCar\",\"addCar\",\"addCar\"]\n[[1,1,0],[1],[2],[3],[1]]\n->  [null,true,true,false,false]\n```\n\n## Signature\n\n```java\nclass ParkingSystem {\n\n    public ParkingSystem(int big, int medium, int small) {\n\n    }\n\n    public boolean addCar(int carType) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(1) per call."
-      },
+      }
+    ],
+    "3": [
       {
         "slug": "merge-strings-alternately",
         "difficulty": "Easy",
@@ -333,7 +335,7 @@
         "statement": "# Previous smaller element to the left\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 84, 42, 907\n\n## Brief\n\nFor each index `i`, return the index of the nearest `j < i` with `nums[j] < nums[i]`, or\n`-1` if there is none.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n\n## Examples\n\n```\n[2,1,5,6,2,3]  ->  [-1,-1,1,2,1,4]\n[1,2,3]        ->  [-1,0,1]\n[3,2,1]        ->  [-1,-1,-1]\n[]             ->  []\n[4,4,4]        ->  [-1,-1,-1]\n```\n\n## Signature\n\n```java\npublic int[] prevSmallerLeft(int[] nums)\n```\n\n## Target complexity\n\nO(n) time."
       }
     ],
-    "5": [
+    "4": [
       {
         "slug": "baseball-game",
         "difficulty": "Easy",
@@ -367,7 +369,7 @@
         "statement": "# Implement Queue using Stacks\n\nLeetCode 232 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-queue-using-stacks/\n\n## Brief\n\nImplement a FIFO queue using **only two stacks** \u2014 only `push`-to-top, `peek`/`pop`-from-top,\n`size` and `isEmpty` are allowed. `pop` and `peek` are always called on a non-empty queue.\n\nThis is a **design** problem: implement `class MyQueue`, not `class Solution`. The judge\nreplays LeetCode-style call sequences and compares every return value.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls\n- every `pop` and `peek` is valid\n\n## Examples\n\n```\n[\"MyQueue\",\"push\",\"push\",\"peek\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,1,1,false]\n```\n\n## Signature\n\n```java\nclass MyQueue {\n\n    public MyQueue() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int peek() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nFollow-up: **amortised** O(1) per operation."
       }
     ],
-    "6": [
+    "5": [
       {
         "slug": "p-bt-permutations-swap",
         "difficulty": "Drill",
@@ -398,7 +400,7 @@
         "statement": "# Stable partition around a value\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 86, 328, 725\n\n## Brief\n\nReorder the list so every node with value `< x` comes before every node with value\n`>= x`. **Preserve the relative order** within each group. Return the new head.\n\n## Constraints\n\n- `0 <= list length <= 200`\n- `-100 <= node values, x <= 100`\n\n## Examples\n\n```\n[1,4,3,2,5,2], x = 3  ->  [1,2,2,4,3,5]\n[2,1],         x = 2  ->  [1,2]\n[],            x = 1  ->  []\n[1,2,3],       x = 0  ->  [1,2,3]\n[1,2,3],       x = 9  ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic ListNode partitionList(ListNode head, int x)\n```\n\n## Target complexity\n\nO(n) time, one pass, O(1) extra space."
       }
     ],
-    "7": [
+    "6": [
       {
         "slug": "implement-stack-using-queues",
         "difficulty": "Easy",
@@ -451,6 +453,41 @@
           "Depth-First Search"
         ],
         "statement": "# Binary Tree Postorder Traversal\n\nLeetCode 145 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-postorder-traversal/\n\n## Brief\n\nReturn the node values in **postorder**: left subtree, right subtree, node.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [3,2,1]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,6,7,5,2,9,8,3,1]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+      }
+    ],
+    "7": [
+      {
+        "slug": "symmetric-tree",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search"
+        ],
+        "statement": "# Symmetric Tree\n\nLeetCode 101 \u00b7 Easy \u00b7 https://leetcode.com/problems/symmetric-tree/\n\n## Brief\n\nReturn whether the tree is a mirror of itself around its centre.\n\n## Constraints\n\n- `1 <= number of nodes <= 1000`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,2,2,3,4,4,3]        ->  true\n[1,2,2,null,3,null,3]  ->  false\n```\n\n## Signature\n\n```java\npublic boolean isSymmetric(TreeNode root)\n```\n\n## Target complexity\n\nO(n)."
+      },
+      {
+        "slug": "binary-tree-inorder-traversal",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Stack",
+          "Tree",
+          "Depth-First Search"
+        ],
+        "statement": "# Binary Tree Inorder Traversal\n\nLeetCode 94 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-inorder-traversal/\n\n## Brief\n\nReturn the node values in **inorder**: left subtree, node, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                     ->  [1,3,2]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,2,6,5,7,1,3,9,8]\n[]                               ->  []\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+      },
+      {
+        "slug": "binary-tree-preorder-traversal",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Stack",
+          "Tree",
+          "Depth-First Search"
+        ],
+        "statement": "# Binary Tree Preorder Traversal\n\nLeetCode 144 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-preorder-traversal/\n\n## Brief\n\nReturn the node values in **preorder**: node, left subtree, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [1,2,3]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [1,2,4,5,6,7,3,8,9]\n```\n\n## Signature\n\n```java\npublic List<Integer> preorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
       }
     ]
   },
