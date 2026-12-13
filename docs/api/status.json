@@ -1,19 +1,9 @@
 {
-  "generated": 1797136026.242281,
-  "generated_iso": "2026-12-13T12:27:06.242281",
+  "generated": 1797136371.187538,
+  "generated_iso": "2026-12-13T12:32:51.187538",
   "total_solved": 129,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-trie-prefix-count",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Trie"
-      ],
-      "overdue_days": 0,
-      "statement": "# Count words sharing a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 1268, 720\n\n## Brief\n\nInsert every word in `words`, then for each query return how many inserted words start\nwith that query. Duplicated words count once each \u2014 inserting `\"ab\"` twice means two\nwords start with `\"a\"`.\n\nReturn the counts as an `int[]`, one per query.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"apple\",\"app\",\"ape\"], queries = [\"app\",\"ap\",\"b\",\"\"]  ->  [2,3,0,3]\nwords = [\"a\",\"a\"],             queries = [\"a\"]                ->  [2]\nwords = [],                    queries = [\"x\"]                ->  [0]\nwords = [\"abc\"],               queries = [\"abcd\"]             ->  [0]\n```\n\n## Signature\n\n```java\npublic int[] prefixCounts(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, **O(query length)** per query."
-    },
     {
       "slug": "longest-palindrome",
       "difficulty": "Easy",
