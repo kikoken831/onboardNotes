@@ -1,20 +1,9 @@
 {
-  "generated": 1797258482.4465,
-  "generated_iso": "2026-12-14T22:28:02.446500",
+  "generated": 1797258716.196504,
+  "generated_iso": "2026-12-14T22:31:56.196504",
   "total_solved": 130,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-dp-fib-memo-then-table",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Dynamic Programming",
-        "Memoization"
-      ],
-      "overdue_days": 0,
-      "statement": "# Memoise, then tabulate\n\nTier 1 drill \u00b7 dynamic-programming \u00b7 unlocks LC 509, 70, 1137, 198\n\n## Brief\n\nReturn the `n`-th Tribonacci number: `T(0)=0`, `T(1)=1`, `T(2)=1`, and\n`T(n) = T(n-1) + T(n-2) + T(n-3)`.\n\n## Constraints\n\n- `0 <= n <= 37` (T(37) is the largest that fits in an `int`)\n\n## Examples\n\n```\nn=0   ->  0\nn=1   ->  1\nn=2   ->  1\nn=4   ->  4\nn=25  ->  1389537\nn=37  ->  2082876103\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space for the final version."
-    },
     {
       "slug": "p-grid-flood-fill",
       "difficulty": "Drill",
