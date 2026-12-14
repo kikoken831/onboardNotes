@@ -1,21 +1,9 @@
 {
-  "generated": 1797258716.196504,
-  "generated_iso": "2026-12-14T22:31:56.196504",
+  "generated": 1797259183.552759,
+  "generated_iso": "2026-12-14T22:39:43.552759",
   "total_solved": 130,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "p-grid-flood-fill",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Depth-First Search",
-        "Matrix"
-      ],
-      "overdue_days": 0,
-      "statement": "# Flood fill from a starting cell\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 733, 200, 1034\n\n## Brief\n\nRecolour the connected region of same-coloured cells containing `(sr, sc)` to `newColor`.\nConnected means 4-directional and same original colour. Return the modified grid.\n\nIf the starting cell already holds `newColor`, change nothing.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- `0 <= colours <= 2^16`\n\n## Examples\n\n```\n[[1,1,1],[1,1,0],[1,0,1]], sr=1, sc=1, newColor=2  ->  [[2,2,2],[2,2,0],[2,0,1]]\n[[0,0,0],[0,0,0]],         sr=0, sc=0, newColor=0  ->  [[0,0,0],[0,0,0]]   (no change)\n[[1]],                     sr=0, sc=0, newColor=5  ->  [[5]]\n```\n\n## Signature\n\n```java\npublic int[][] floodFill(int[][] image, int sr, int sc, int newColor)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols)."
-    }
-  ],
+  "due": [],
   "upcoming": {
     "1": [
       {
