@@ -1,20 +1,9 @@
 {
-  "generated": 1797256752.372732,
-  "generated_iso": "2026-12-14T21:59:12.372732",
+  "generated": 1797256763.607043,
+  "generated_iso": "2026-12-14T21:59:23.607043",
   "total_solved": 130,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-both-directions",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Carry context down, return a result up\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 98, 124, 437, 1372\n\n## Brief\n\nReturn the number of **\"good\" nodes**: nodes whose value is greater than or equal to\nevery value on the path from the root to that node. The root is always good.\n\n## Constraints\n\n- `1 <= node count <= 10^5`\n- `-10^4 <= node values <= 10^4`\n\n## Examples\n\n```\n[3,1,4,3,null,1,5]  ->  4    (3, 3, 4, 5)\n[3,3,null,4,2]      ->  3    (3, 3, 4)\n[1]                 ->  1\n[2,null,1]          ->  1    (only the root; 1 < 2)\n```\n\n## Signature\n\n```java\npublic int countGoodNodes(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
-    },
     {
       "slug": "valid-perfect-square",
       "difficulty": "Easy",
