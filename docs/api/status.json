@@ -1,21 +1,9 @@
 {
-  "generated": 1797256284.710324,
-  "generated_iso": "2026-12-14T21:51:24.710324",
+  "generated": 1797256523.453026,
+  "generated_iso": "2026-12-14T21:55:23.453026",
   "total_solved": 130,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-dutch-flag",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Array",
-        "Two Pointers",
-        "Sorting"
-      ],
-      "overdue_days": 0,
-      "statement": "# Three-way partition (Dutch national flag)\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 75\n\n## Brief\n\n`nums` contains only the values `0`, `1` and `2`. Sort it **in place** in a single pass,\nwithout counting occurrences and without calling a library sort.\n\n## Constraints\n\n- `1 <= nums.length <= 300`\n- `nums[i]` is `0`, `1` or `2`\n\n## Examples\n\n```\n[2,0,2,1,1,0]  ->  [0,0,1,1,2,2]\n[2,0,1]        ->  [0,1,2]\n[0]            ->  [0]\n[2,2,2]        ->  [2,2,2]\n[1,1,1]        ->  [1,1,1]\n```\n\n## Signature\n\n```java\npublic void dutchFlag(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space, **one pass**. Counting sort is two passes and is\nexplicitly not what this drill is for."
-    },
     {
       "slug": "p-tree-both-directions",
       "difficulty": "Drill",
