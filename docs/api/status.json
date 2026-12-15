@@ -1,19 +1,9 @@
 {
-  "generated": 1797335793.566293,
-  "generated_iso": "2026-12-15T19:56:33.566293",
+  "generated": 1797335809.9661582,
+  "generated_iso": "2026-12-15T19:56:49.966158",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-list-delete-value",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Linked List"
-      ],
-      "overdue_days": 0,
-      "statement": "# Delete by value with a dummy head\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 203, 83, 82, 19\n\n## Brief\n\nRemove every node whose value equals `val` and return the head of the resulting list.\nRemoving the current head must work, including when *every* node is removed.\n\n## Constraints\n\n- `0 <= list length <= 10^4`\n\n## Examples\n\n```\n[1,2,6,3,4,5,6], val = 6  ->  [1,2,3,4,5]\n[], val = 1               ->  []\n[7,7,7], val = 7          ->  []\n[7,7,7], val = 3          ->  [7,7,7]\n[1], val = 1              ->  []\n```\n\n## Signature\n\n```java\npublic ListNode deleteByValue(ListNode head, int val)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "goal-parser-interpretation",
       "difficulty": "Easy",
