@@ -1,20 +1,9 @@
 {
-  "generated": 1797335809.9661582,
-  "generated_iso": "2026-12-15T19:56:49.966158",
+  "generated": 1797337857.7806752,
+  "generated_iso": "2026-12-15T20:30:57.780675",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "goal-parser-interpretation",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "String",
-        "Simulation"
-      ],
-      "overdue_days": 0,
-      "statement": "# Goal Parser Interpretation\n\nLeetCode 1678 \u00b7 Easy \u00b7 https://leetcode.com/problems/goal-parser-interpretation/\n\n## Brief\n\n`command` is made only of the tokens `\"G\"`, `\"()\"` and `\"(al)\"`. Translate them to `\"G\"`,\n`\"o\"` and `\"al\"` respectively, in order.\n\n## Constraints\n\n- `1 <= command.length <= 100`\n- only the three tokens above\n\n## Examples\n\n```\n\"G()(al)\"         ->  \"Goal\"\n\"G()()()()(al)\"   ->  \"Gooooal\"\n\"(al)G(al)()()G\"  ->  \"alGalooG\"\n```\n\n## Signature\n\n```java\npublic String interpret(String command)\n```\n\n## Target complexity\n\nO(n)."
-    },
     {
       "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
