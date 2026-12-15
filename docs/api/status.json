@@ -1,20 +1,9 @@
 {
-  "generated": 1797335578.9240751,
-  "generated_iso": "2026-12-15T19:52:58.924075",
+  "generated": 1797335636.688864,
+  "generated_iso": "2026-12-15T19:53:56.688864",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-dedupe-sorted",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Array",
-        "Two Pointers"
-      ],
-      "overdue_days": 0,
-      "statement": "# De-duplicate a sorted array in place\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 26, 80, 83\n\n## Brief\n\n`nums` is sorted in non-decreasing order. Remove the duplicates **in place** so each\ndistinct value appears once, and return the number of distinct values `k`. The first\n`k` slots must hold those distinct values in sorted order. Anything past index `k - 1`\nis ignored.\n\n## Constraints\n\n- `0 <= nums.length <= 3 * 10^4`\n- `-100 <= nums[i] <= 100`, sorted non-decreasing\n\n## Examples\n\n```\n[1,1,2]           ->  k = 2, nums starts [1,2]\n[0,0,1,1,1,2,2,3,3,4] -> k = 5, nums starts [0,1,2,3,4]\n[]                ->  k = 0\n[7]               ->  k = 1, nums starts [7]\n[5,5,5,5]         ->  k = 1, nums starts [5]\n```\n\n## Signature\n\n```java\npublic int dedupeSorted(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    },
     {
       "slug": "p-list-delete-value",
       "difficulty": "Drill",
