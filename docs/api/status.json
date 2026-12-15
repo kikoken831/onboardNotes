@@ -1,19 +1,9 @@
 {
-  "generated": 1797335409.126139,
-  "generated_iso": "2026-12-15T19:50:09.126139",
+  "generated": 1797335578.9240751,
+  "generated_iso": "2026-12-15T19:52:58.924075",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-list-reverse-sublist",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Linked List"
-      ],
-      "overdue_days": 0,
-      "statement": "# Reverse only positions m..n\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 92, 25\n\n## Brief\n\nReverse the nodes from position `m` to position `n` inclusive (1-indexed) and return\nthe head. Everything outside that range keeps its order. `1 <= m <= n <= length`.\n\nOne pass, in place.\n\n## Constraints\n\n- `1 <= list length <= 500`\n- `1 <= m <= n <= list length`\n\n## Examples\n\n```\n[1,2,3,4,5], m=2, n=4  ->  [1,4,3,2,5]\n[1,2,3,4,5], m=1, n=5  ->  [5,4,3,2,1]\n[5],         m=1, n=1  ->  [5]\n[1,2],       m=1, n=2  ->  [2,1]\n[1,2,3],     m=2, n=2  ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic ListNode reverseSublist(ListNode head, int m, int n)\n```\n\n## Target complexity\n\nO(n) time, one pass, O(1) space."
-    },
     {
       "slug": "p-dedupe-sorted",
       "difficulty": "Drill",
