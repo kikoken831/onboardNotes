@@ -1,20 +1,9 @@
 {
-  "generated": 1797515333.6044438,
-  "generated_iso": "2026-12-17T21:48:53.604444",
+  "generated": 1797515451.668928,
+  "generated_iso": "2026-12-17T21:50:51.668928",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "richest-customer-wealth",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Matrix"
-      ],
-      "overdue_days": 1,
-      "statement": "# Richest Customer Wealth\n\nLeetCode 1672 \u00b7 Easy \u00b7 https://leetcode.com/problems/richest-customer-wealth/\n\n## Brief\n\n`accounts[i][j]` is what customer `i` holds in bank `j`. A customer's wealth is the sum of\ntheir row. Return the largest wealth.\n\n## Constraints\n\n- `1 <= m, n <= 50`\n- `1 <= accounts[i][j] <= 100`\n\n## Examples\n\n```\n[[1,2,3],[3,2,1]]    ->  6\n[[1,5],[7,3],[3,5]]  ->  10\n```\n\n## Signature\n\n```java\npublic int maximumWealth(int[][] accounts)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
-    },
     {
       "slug": "design-parking-system",
       "difficulty": "Easy",
