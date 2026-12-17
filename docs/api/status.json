@@ -1,20 +1,9 @@
 {
-  "generated": 1797515934.833228,
-  "generated_iso": "2026-12-17T21:58:54.833228",
+  "generated": 1797515969.7520661,
+  "generated_iso": "2026-12-17T21:59:29.752066",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "running-sum-of-1d-array",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Prefix Sum"
-      ],
-      "overdue_days": 1,
-      "statement": "# Running Sum of 1d Array\n\nLeetCode 1480 \u00b7 Easy \u00b7 https://leetcode.com/problems/running-sum-of-1d-array/\n\n## Brief\n\nReturn `out` where `out[i] = nums[0] + ... + nums[i]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `-10^6 <= nums[i] <= 10^6`\n\n## Examples\n\n```\n[1,2,3,4]     ->  [1,3,6,10]\n[1,1,1,1,1]   ->  [1,2,3,4,5]\n[3,1,2,10,1]  ->  [3,4,6,16,17]\n```\n\n## Signature\n\n```java\npublic int[] runningSum(int[] nums)\n```\n\n## Target complexity\n\nO(n)."
-    },
     {
       "slug": "search-insert-position",
       "difficulty": "Easy",
