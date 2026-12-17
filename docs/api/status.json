@@ -1,21 +1,9 @@
 {
-  "generated": 1797518138.0125551,
-  "generated_iso": "2026-12-17T22:35:38.012555",
+  "generated": 1797518220.005623,
+  "generated_iso": "2026-12-17T22:37:00.005623",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "fibonacci-number",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Math",
-        "Dynamic Programming",
-        "Memoization"
-      ],
-      "overdue_days": 1,
-      "statement": "# Fibonacci Number\n\nLeetCode 509 \u00b7 Easy \u00b7 https://leetcode.com/problems/fibonacci-number/\n\n## Brief\n\n`F(0) = 0`, `F(1) = 1`, `F(n) = F(n-1) + F(n-2)`. Return `F(n)`.\n\n## Constraints\n\n- `0 <= n <= 30`\n\n## Examples\n\n```\n2  ->  1\n3  ->  2\n4  ->  3\n```\n\n## Signature\n\n```java\npublic int fib(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "n-th-tribonacci-number",
       "difficulty": "Easy",
