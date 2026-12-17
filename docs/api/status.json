@@ -1,20 +1,9 @@
 {
-  "generated": 1797516508.776993,
-  "generated_iso": "2026-12-17T22:08:28.776993",
+  "generated": 1797516561.614744,
+  "generated_iso": "2026-12-17T22:09:21.614744",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-prefix-2d",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Prefix Sum",
-        "Matrix"
-      ],
-      "overdue_days": 1,
-      "statement": "# Two-dimensional prefix sums\n\nTier 1 drill \u00b7 prefix-sum \u00b7 unlocks LC 304, 1314\n\n## Brief\n\nGiven a `matrix` and a list of `queries`, each `{r1, c1, r2, c2}` describing an\ninclusive rectangle, return the sum inside each rectangle as an `int[]`.\n\n## Constraints\n\n- `1 <= rows, cols <= 200`\n- `0 <= r1 <= r2 < rows`, `0 <= c1 <= c2 < cols`\n\n## Examples\n\n```\nmatrix = [[1,2],[3,4]], queries = [[0,0,1,1],[0,0,0,0],[1,0,1,1]]  ->  [10,1,7]\nmatrix = [[5]],         queries = [[0,0,0,0]]                       ->  [5]\nmatrix = [[1,2],[3,4]], queries = []                                ->  []\n```\n\n## Signature\n\n```java\npublic int[] rectangleSums(int[][] matrix, int[][] queries)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) to build, **O(1) per query**."
-    },
     {
       "slug": "design-hashset",
       "difficulty": "Easy",
@@ -95,7 +84,7 @@
         "Array",
         "Dynamic Programming"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Min Cost Climbing Stairs\n\nLeetCode 746 \u00b7 Easy \u00b7 https://leetcode.com/problems/min-cost-climbing-stairs/\n\n## Brief\n\n`cost[i]` is what you pay to step **off** stair `i`; you then climb 1 or 2 stairs. You may\nstart on stair 0 or 1. Return the minimum cost to reach the **top**, which is one past the\nlast stair.\n\n## Constraints\n\n- `2 <= cost.length <= 1000`\n- `0 <= cost[i] <= 999`\n\n## Examples\n\n```\n[10,15,20]                   ->  15   start at 1, pay 15, jump 2 to the top\n[1,100,1,1,1,100,1,1,100,1]  ->  6\n```\n\n## Signature\n\n```java\npublic int minCostClimbingStairs(int[] cost)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     },
     {
