@@ -1,6 +1,6 @@
 {
-  "generated": 1797516244.527533,
-  "generated_iso": "2026-12-17T22:04:04.527533",
+  "generated": 1797516508.776993,
+  "generated_iso": "2026-12-17T22:08:28.776993",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
@@ -72,7 +72,7 @@
         "Dynamic Programming",
         "Memoization"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Fibonacci Number\n\nLeetCode 509 \u00b7 Easy \u00b7 https://leetcode.com/problems/fibonacci-number/\n\n## Brief\n\n`F(0) = 0`, `F(1) = 1`, `F(n) = F(n-1) + F(n-2)`. Return `F(n)`.\n\n## Constraints\n\n- `0 <= n <= 30`\n\n## Examples\n\n```\n2  ->  1\n3  ->  2\n4  ->  3\n```\n\n## Signature\n\n```java\npublic int fib(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     },
     {
@@ -84,7 +84,7 @@
         "Dynamic Programming",
         "Memoization"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# N-th Tribonacci Number\n\nLeetCode 1137 \u00b7 Easy \u00b7 https://leetcode.com/problems/n-th-tribonacci-number/\n\n## Brief\n\n`T0 = 0`, `T1 = 1`, `T2 = 1`, and `T(n+3) = T(n) + T(n+1) + T(n+2)`. Return `Tn`.\n\n## Constraints\n\n- `0 <= n <= 37`\n- the answer fits in a 32-bit signed integer\n\n## Examples\n\n```\n4   ->  4        0, 1, 1, 2, 4\n25  ->  1389537\n```\n\n## Signature\n\n```java\npublic int tribonacci(int n)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
     },
     {
