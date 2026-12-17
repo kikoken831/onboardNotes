@@ -1,20 +1,9 @@
 {
-  "generated": 1797515632.658644,
-  "generated_iso": "2026-12-17T21:53:52.658644",
+  "generated": 1797515828.447741,
+  "generated_iso": "2026-12-17T21:57:08.447741",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "merge-strings-alternately",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Two Pointers",
-        "String"
-      ],
-      "overdue_days": 1,
-      "statement": "# Merge Strings Alternately\n\nLeetCode 1768 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-strings-alternately/\n\n## Brief\n\nInterleave the two words letter by letter, starting with `word1`. When one runs out,\nappend the rest of the other.\n\n## Constraints\n\n- `1 <= word1.length, word2.length <= 100`\n- lowercase English letters\n\n## Examples\n\n```\n\"abc\",  \"pqr\"   ->  \"apbqcr\"\n\"ab\",   \"pqrs\"  ->  \"apbqrs\"\n\"abcd\", \"pq\"    ->  \"apbqcd\"\n```\n\n## Signature\n\n```java\npublic String mergeAlternately(String word1, String word2)\n```\n\n## Target complexity\n\nO(n + m)."
-    },
     {
       "slug": "maximum-number-of-words-found-in-sentences",
       "difficulty": "Easy",
