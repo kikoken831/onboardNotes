@@ -1,6 +1,6 @@
 {
-  "generated": 1797607182.428704,
-  "generated_iso": "2026-12-18T23:19:42.428704",
+  "generated": 1797607185.948647,
+  "generated_iso": "2026-12-18T23:19:45.948647",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
@@ -35,17 +35,6 @@
       ],
       "overdue_days": 0,
       "statement": "# Stable partition around a value\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 86, 328, 725\n\n## Brief\n\nReorder the list so every node with value `< x` comes before every node with value\n`>= x`. **Preserve the relative order** within each group. Return the new head.\n\n## Constraints\n\n- `0 <= list length <= 200`\n- `-100 <= node values, x <= 100`\n\n## Examples\n\n```\n[1,4,3,2,5,2], x = 3  ->  [1,2,2,4,3,5]\n[2,1],         x = 2  ->  [1,2]\n[],            x = 1  ->  []\n[1,2,3],       x = 0  ->  [1,2,3]\n[1,2,3],       x = 9  ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic ListNode partitionList(ListNode head, int x)\n```\n\n## Target complexity\n\nO(n) time, one pass, O(1) extra space."
-    },
-    {
-      "slug": "search-insert-position",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Binary Search"
-      ],
-      "overdue_days": 0,
-      "statement": "# Search Insert Position\n\nLeetCode 35 \u00b7 Easy \u00b7 https://leetcode.com/problems/search-insert-position/\n\n## Brief\n\n`nums` is sorted with **distinct** values. Return the index of `target` if present;\notherwise the index where it would be inserted to keep the array sorted.\n\n## Constraints\n\n- `1 <= nums.length <= 10^4`\n- strictly increasing\n- `-10^4 <= target <= 10^4`\n\n## Examples\n\n```\n[1,3,5,6], 5  ->  2\n[1,3,5,6], 2  ->  1\n[1,3,5,6], 7  ->  4     (past the end is a valid answer)\n```\n\n## Signature\n\n```java\npublic int searchInsert(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n)."
     },
     {
       "slug": "median-of-two-sorted-arrays",
@@ -114,6 +103,16 @@
           "Depth-First Search"
         ],
         "statement": "# Binary Tree Postorder Traversal\n\nLeetCode 145 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-postorder-traversal/\n\n## Brief\n\nReturn the node values in **postorder**: left subtree, right subtree, node.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [3,2,1]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,6,7,5,2,9,8,3,1]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+      },
+      {
+        "slug": "search-insert-position",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Binary Search"
+        ],
+        "statement": "# Search Insert Position\n\nLeetCode 35 \u00b7 Easy \u00b7 https://leetcode.com/problems/search-insert-position/\n\n## Brief\n\n`nums` is sorted with **distinct** values. Return the index of `target` if present;\notherwise the index where it would be inserted to keep the array sorted.\n\n## Constraints\n\n- `1 <= nums.length <= 10^4`\n- strictly increasing\n- `-10^4 <= target <= 10^4`\n\n## Examples\n\n```\n[1,3,5,6], 5  ->  2\n[1,3,5,6], 2  ->  1\n[1,3,5,6], 7  ->  4     (past the end is a valid answer)\n```\n\n## Signature\n\n```java\npublic int searchInsert(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n)."
       }
     ],
     "2": [
