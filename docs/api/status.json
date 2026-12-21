@@ -1,21 +1,9 @@
 {
-  "generated": 1797865061.458188,
-  "generated_iso": "2026-12-21T22:57:41.458188",
+  "generated": 1797865618.960364,
+  "generated_iso": "2026-12-21T23:06:58.960364",
   "total_solved": 131,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "p-rotate-left-k",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Array",
-        "Math"
-      ],
-      "overdue_days": 0,
-      "statement": "# Rotate left by k using three reversals\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 189, 61\n\n## Brief\n\nRotate `nums` left by `k` positions, **in place**. The element at index `k` ends up at\nindex 0. `k` may be zero, may exceed the array length, and the array may be empty.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n- `0 <= k <= 10^9`\n\n## Examples\n\n```\n[1,2,3,4,5], k = 2  ->  [3,4,5,1,2]\n[1,2,3],     k = 0  ->  [1,2,3]\n[1,2,3],     k = 3  ->  [1,2,3]\n[1,2,3],     k = 4  ->  [2,3,1]\n[],          k = 5  ->  []\n```\n\nNote this drill rotates **left**. LeetCode 189 rotates right \u2014 deliberately different,\nso you have to think rather than recall.\n\n## Constraints on approach\n\nO(1) extra space. Do not allocate a copy.\n\n## Signature\n\n```java\npublic void rotateLeftK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-    }
-  ],
+  "due": [],
   "upcoming": {
     "1": [
       {
