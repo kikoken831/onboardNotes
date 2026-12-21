@@ -1,6 +1,6 @@
 {
-  "generated": 1797765188.9255989,
-  "generated_iso": "2026-12-20T19:13:08.925599",
+  "generated": 1797861783.11472,
+  "generated_iso": "2026-12-21T22:03:03.114720",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
@@ -12,7 +12,7 @@
         "Linked List",
         "Two Pointers"
       ],
-      "overdue_days": 2,
+      "overdue_days": 3,
       "statement": "# Stable partition around a value\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 86, 328, 725\n\n## Brief\n\nReorder the list so every node with value `< x` comes before every node with value\n`>= x`. **Preserve the relative order** within each group. Return the new head.\n\n## Constraints\n\n- `0 <= list length <= 200`\n- `-100 <= node values, x <= 100`\n\n## Examples\n\n```\n[1,4,3,2,5,2], x = 3  ->  [1,2,2,4,3,5]\n[2,1],         x = 2  ->  [1,2]\n[],            x = 1  ->  []\n[1,2,3],       x = 0  ->  [1,2,3]\n[1,2,3],       x = 9  ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic ListNode partitionList(ListNode head, int x)\n```\n\n## Target complexity\n\nO(n) time, one pass, O(1) extra space."
     },
     {
@@ -24,7 +24,7 @@
         "Binary Search",
         "Divide and Conquer"
       ],
-      "overdue_days": 1,
+      "overdue_days": 2,
       "statement": "# Median of Two Sorted Arrays\n\nLeetCode 4 \u00b7 Hard \u00b7 https://leetcode.com/problems/median-of-two-sorted-arrays/\n\n## Brief\n\nReturn the median of the two sorted arrays combined. Either may be empty (not both).\nAnswers within `10^-5` are accepted.\n\n## Constraints\n\n- `0 <= m, n <= 1000`, `1 <= m + n <= 2000`\n\n## Examples\n\n```\n[1,3], [2]    ->  2.0\n[1,2], [3,4]  ->  2.5\n```\n\n## Signature\n\n```java\npublic double findMedianSortedArrays(int[] nums1, int[] nums2)\n```\n\n## Target complexity\n\n**O(log(min(m, n)))** \u2014 the stated requirement."
     },
     {
@@ -36,7 +36,7 @@
         "Design",
         "Queue"
       ],
-      "overdue_days": 0,
+      "overdue_days": 2,
       "statement": "# Implement Stack using Queues\n\nLeetCode 225 \u00b7 Easy \u00b7 https://leetcode.com/problems/implement-stack-using-queues/\n\n## Brief\n\nImplement a LIFO stack using **only queues** \u2014 only `add` to the back, `peek`/`poll` from the\nfront, `size` and `isEmpty`. `pop` and `top` are always called on a non-empty stack.\n\nDesign problem: implement `class MyStack`.\n\n## Constraints\n\n- `1 <= x <= 9`\n- at most 100 calls, all valid\n\n## Examples\n\n```\n[\"MyStack\",\"push\",\"push\",\"top\",\"pop\",\"empty\"]\n[[],[1],[2],[],[],[]]\n->  [null,null,null,2,2,false]\n```\n\n## Signature\n\n```java\nclass MyStack {\n\n    public MyStack() {\n\n    }\n\n    public void push(int x) {\n\n    }\n\n    public int pop() {\n\n    }\n\n    public int top() {\n\n    }\n\n    public boolean empty() {\n\n    }\n}\n```\n\n## Target complexity\n\nOne operation O(n), the others O(1). The follow-up asks for a **single** queue."
     },
     {
@@ -47,7 +47,7 @@
         "Stack",
         "Monotonic Stack"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Flush a monotonic stack with a sentinel\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 84, 42, 654\n\n## Brief\n\nGiven bar `heights`, return the area of the largest rectangle that fits entirely under\nthe histogram. Bars have width 1.\n\n## Constraints\n\n- `0 <= heights.length <= 10^5`\n- `0 <= heights[i] <= 10^4`\n\n## Examples\n\n```\n[2,1,5,6,2,3]  ->  10   (bars 5 and 6, height 5, width 2)\n[2,4]          ->  4\n[]             ->  0\n[5]            ->  5\n[3,3,3]        ->  9\n[0]            ->  0\n```\n\n## Signature\n\n```java\npublic int largestRectangle(int[] heights)\n```\n\n## Target complexity\n\nO(n) time."
     },
     {
@@ -59,7 +59,7 @@
         "Queue",
         "Data Stream"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Number of Recent Calls\n\nLeetCode 933 \u00b7 Easy \u00b7 https://leetcode.com/problems/number-of-recent-calls/\n\n## Brief\n\n`ping(t)` records a request at time `t` (milliseconds) and returns how many requests\nhappened in the **inclusive** window `[t - 3000, t]`, including this one. Every call uses a\nstrictly larger `t` than the previous.\n\nDesign problem: implement `class RecentCounter`.\n\n## Constraints\n\n- `1 <= t <= 10^9`, strictly increasing\n- at most `10^4` calls\n\n## Examples\n\n```\n[\"RecentCounter\",\"ping\",\"ping\",\"ping\",\"ping\"]\n[[],[1],[100],[3001],[3002]]\n->  [null,1,2,3,3]\n```\n\n## Signature\n\n```java\nclass RecentCounter {\n\n    public RecentCounter() {\n\n    }\n\n    public int ping(int t) {\n\n    }\n}\n```\n\n## Target complexity\n\nAmortised O(1) per call."
     },
     {
@@ -71,7 +71,7 @@
         "Tree",
         "Depth-First Search"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Binary Tree Postorder Traversal\n\nLeetCode 145 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-postorder-traversal/\n\n## Brief\n\nReturn the node values in **postorder**: left subtree, right subtree, node.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [3,2,1]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,6,7,5,2,9,8,3,1]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
     },
     {
@@ -82,7 +82,7 @@
         "Array",
         "Binary Search"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Search Insert Position\n\nLeetCode 35 \u00b7 Easy \u00b7 https://leetcode.com/problems/search-insert-position/\n\n## Brief\n\n`nums` is sorted with **distinct** values. Return the index of `target` if present;\notherwise the index where it would be inserted to keep the array sorted.\n\n## Constraints\n\n- `1 <= nums.length <= 10^4`\n- strictly increasing\n- `-10^4 <= target <= 10^4`\n\n## Examples\n\n```\n[1,3,5,6], 5  ->  2\n[1,3,5,6], 2  ->  1\n[1,3,5,6], 7  ->  4     (past the end is a valid answer)\n```\n\n## Signature\n\n```java\npublic int searchInsert(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n)."
     },
     {
@@ -94,7 +94,7 @@
         "Math",
         "Recursion"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Add Two Numbers\n\nLeetCode 2 \u00b7 Medium \u00b7 https://leetcode.com/problems/add-two-numbers/\n\n## Brief\n\nTwo non-negative integers are stored as linked lists of digits, **least significant digit\nfirst**. Return their sum in the same form. There are no leading zeros except the number 0.\nThe standard `ListNode` (`val`, `next`) is provided.\n\n## Constraints\n\n- each list has 1 to 100 nodes; digits 0\u20139\n\n## Examples\n\n```\n[2,4,3], [5,6,4]            ->  [7,0,8]            342 + 465 = 807\n[9,9,9,9,9,9,9], [9,9,9,9]  ->  [8,9,9,9,0,0,0,1]\n```\n\n## Signature\n\n```java\npublic ListNode addTwoNumbers(ListNode l1, ListNode l2)\n```\n\n## Target complexity\n\nO(max(m, n))."
     },
     {
@@ -106,7 +106,7 @@
         "Two Pointers",
         "Sorting"
       ],
-      "overdue_days": 0,
+      "overdue_days": 1,
       "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
     },
     {
@@ -144,43 +144,44 @@
       ],
       "overdue_days": 0,
       "statement": "# Binary Tree Preorder Traversal\n\nLeetCode 144 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-preorder-traversal/\n\n## Brief\n\nReturn the node values in **preorder**: node, left subtree, right subtree.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [1,2,3]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [1,2,4,5,6,7,3,8,9]\n```\n\n## Signature\n\n```java\npublic List<Integer> preorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+    },
+    {
+      "slug": "sqrtx",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Math",
+        "Binary Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
+    },
+    {
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Hash Table",
+        "Counting"
+      ],
+      "overdue_days": 0,
+      "statement": "# How Many Numbers Are Smaller Than the Current Number\n\nLeetCode 1365 \u00b7 Easy \u00b7 https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/\n\n## Brief\n\nFor each `nums[i]`, count how many values in the array are **strictly smaller** than it.\n\n## Constraints\n\n- `2 <= nums.length <= 500`\n- `0 <= nums[i] <= 100`\n\n## Examples\n\n```\n[8,1,2,2,3]  ->  [4,0,1,1,3]\n[6,5,4,8]    ->  [2,1,0,3]\n[7,7,7,7]    ->  [0,0,0,0]\n```\n\n## Signature\n\n```java\npublic int[] smallerNumbersThanCurrent(int[] nums)\n```\n\n## Target complexity\n\nO(n + V) with counting (`V = 101`). O(n\u00b2) and O(n log n) sort-based both pass."
+    },
+    {
+      "slug": "p-rotate-left-k",
+      "difficulty": "Drill",
+      "tier": 1,
+      "patterns": [
+        "Array",
+        "Math"
+      ],
+      "overdue_days": 0,
+      "statement": "# Rotate left by k using three reversals\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 189, 61\n\n## Brief\n\nRotate `nums` left by `k` positions, **in place**. The element at index `k` ends up at\nindex 0. `k` may be zero, may exceed the array length, and the array may be empty.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n- `0 <= k <= 10^9`\n\n## Examples\n\n```\n[1,2,3,4,5], k = 2  ->  [3,4,5,1,2]\n[1,2,3],     k = 0  ->  [1,2,3]\n[1,2,3],     k = 3  ->  [1,2,3]\n[1,2,3],     k = 4  ->  [2,3,1]\n[],          k = 5  ->  []\n```\n\nNote this drill rotates **left**. LeetCode 189 rotates right \u2014 deliberately different,\nso you have to think rather than recall.\n\n## Constraints on approach\n\nO(1) extra space. Do not allocate a copy.\n\n## Signature\n\n```java\npublic void rotateLeftK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
     }
   ],
   "upcoming": {
     "1": [
-      {
-        "slug": "sqrtx",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Math",
-          "Binary Search"
-        ],
-        "statement": "# Sqrt(x)\n\nLeetCode 69 \u00b7 Easy \u00b7 https://leetcode.com/problems/sqrtx/\n\n## Brief\n\nReturn `floor(sqrt(x))` **without** `Math.sqrt` or `pow`.\n\n## Constraints\n\n- `0 <= x <= 2^31 - 1`\n\n## Examples\n\n```\n4  ->  2\n8  ->  2    sqrt(8) = 2.828...\n```\n\n## Signature\n\n```java\npublic int mySqrt(int x)\n```\n\n## Target complexity\n\nO(log x)."
-      },
-      {
-        "slug": "how-many-numbers-are-smaller-than-the-current-number",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Hash Table",
-          "Counting"
-        ],
-        "statement": "# How Many Numbers Are Smaller Than the Current Number\n\nLeetCode 1365 \u00b7 Easy \u00b7 https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/\n\n## Brief\n\nFor each `nums[i]`, count how many values in the array are **strictly smaller** than it.\n\n## Constraints\n\n- `2 <= nums.length <= 500`\n- `0 <= nums[i] <= 100`\n\n## Examples\n\n```\n[8,1,2,2,3]  ->  [4,0,1,1,3]\n[6,5,4,8]    ->  [2,1,0,3]\n[7,7,7,7]    ->  [0,0,0,0]\n```\n\n## Signature\n\n```java\npublic int[] smallerNumbersThanCurrent(int[] nums)\n```\n\n## Target complexity\n\nO(n + V) with counting (`V = 101`). O(n\u00b2) and O(n log n) sort-based both pass."
-      },
-      {
-        "slug": "p-rotate-left-k",
-        "difficulty": "Drill",
-        "tier": 1,
-        "patterns": [
-          "Array",
-          "Math"
-        ],
-        "statement": "# Rotate left by k using three reversals\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 189, 61\n\n## Brief\n\nRotate `nums` left by `k` positions, **in place**. The element at index `k` ends up at\nindex 0. `k` may be zero, may exceed the array length, and the array may be empty.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n- `0 <= k <= 10^9`\n\n## Examples\n\n```\n[1,2,3,4,5], k = 2  ->  [3,4,5,1,2]\n[1,2,3],     k = 0  ->  [1,2,3]\n[1,2,3],     k = 3  ->  [1,2,3]\n[1,2,3],     k = 4  ->  [2,3,1]\n[],          k = 5  ->  []\n```\n\nNote this drill rotates **left**. LeetCode 189 rotates right \u2014 deliberately different,\nso you have to think rather than recall.\n\n## Constraints on approach\n\nO(1) extra space. Do not allocate a copy.\n\n## Signature\n\n```java\npublic void rotateLeftK(int[] nums, int k)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space."
-      }
-    ],
-    "2": [
       {
         "slug": "arranging-coins",
         "difficulty": "Easy",
@@ -222,7 +223,7 @@
         "statement": "# Last Stone Weight\n\nLeetCode 1046 \u00b7 Easy \u00b7 https://leetcode.com/problems/last-stone-weight/\n\n## Brief\n\nRepeatedly smash the two **heaviest** stones `y >= x`: if equal both vanish, otherwise one\nstone of weight `y - x` remains. Return the weight of the last stone, or `0` if none.\n\n## Constraints\n\n- `1 <= stones.length <= 30`\n- `1 <= stones[i] <= 1000`\n\n## Examples\n\n```\n[2,7,4,1,8,1]  ->  1\n[1]            ->  1\n```\n\n## Signature\n\n```java\npublic int lastStoneWeight(int[] stones)\n```\n\n## Target complexity\n\nO(n log n) with a max-heap."
       }
     ],
-    "3": [
+    "2": [
       {
         "slug": "diameter-of-binary-tree",
         "difficulty": "Easy",
@@ -301,7 +302,7 @@
         "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
       }
     ],
-    "4": [
+    "3": [
       {
         "slug": "kth-largest-element-in-a-stream",
         "difficulty": "Easy",
@@ -365,7 +366,7 @@
         "statement": "# Reverse a list iteratively\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 206, 92, 25, 234, 143\n\n## Brief\n\nReverse a singly linked list and return the new head.\n\nDo it **iteratively**, in one pass, with O(1) extra space. The recursive version is\nalso worth writing afterwards, but the iterative one is the drill.\n\n## Constraints\n\n- `0 <= list length <= 5000`\n\n## Examples\n\n```\n1 -> 2 -> 3 -> 4 -> 5   ->   5 -> 4 -> 3 -> 2 -> 1\n1 -> 2                  ->   2 -> 1\n(empty)                 ->   (empty)\n7                       ->   7\n```\n\n## Signature\n\n```java\npublic ListNode reverseList(ListNode head)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
       }
     ],
-    "5": [
+    "4": [
       {
         "slug": "p-tree-root-to-leaf",
         "difficulty": "Drill",
@@ -398,7 +399,7 @@
         "statement": "# Insert and search with a 26-child trie\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 211, 212, 720\n\n## Brief\n\nGiven a list of `words` to insert and a list of `queries`, return a `List<String>` with\none entry per query: `\"word\"` if the query was inserted as a complete word,\n`\"prefix\"` if it is a strict prefix of some inserted word but not itself a word, and\n`\"none\"` otherwise.\n\nBuild an actual trie. A `HashSet` would pass the word check but not the prefix check in\nthe right complexity, and the trie is the point.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters only, `0 <= word length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\"], queries = [\"app\",\"appl\",\"apple\",\"b\",\"\"]\n  ->  [\"word\",\"prefix\",\"word\",\"none\",\"prefix\"]\n\nwords = [], queries = [\"a\"]        ->  [\"none\"]\nwords = [\"a\"], queries = [\"\"]      ->  [\"prefix\"]\nwords = [\"\"], queries = [\"\"]       ->  [\"word\"]\n```\n\nNote `\"\"` is a prefix of everything, so with any non-empty word inserted, querying `\"\"`\ngives `\"prefix\"`.\n\n## Signature\n\n```java\npublic List<String> trieQueries(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, O(query length) per query."
       }
     ],
-    "6": [
+    "5": [
       {
         "slug": "p-dsu-optimised",
         "difficulty": "Drill",
@@ -477,7 +478,7 @@
         "statement": "# Level order with a size snapshot\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 102, 103, 107, 199, 637, 662\n\n## Brief\n\nReturn the level-order traversal as a `List<List<Integer>>` \u2014 one inner list per level,\ntop to bottom, left to right within a level.\n\n## Constraints\n\n- `0 <= node count <= 2000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]  ->  [[3],[9,20],[15,7]]\n[]                       ->  []\n[1]                      ->  [[1]]\n[1,2,3,4]                ->  [[1],[2,3],[4]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> levelOrder(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(w) space where w is the maximum level width."
       }
     ],
-    "7": [
+    "6": [
       {
         "slug": "p-bt-binary-strings",
         "difficulty": "Drill",
@@ -517,6 +518,95 @@
           "Stack"
         ],
         "statement": "# Inorder without recursion (left spine)\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 94, 230, 98, 173\n\n## Brief\n\nReturn the inorder traversal (left, root, right) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [1,3,2]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,1,3]\n[3,1,2]       ->  [1,3,2]\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
+      }
+    ],
+    "7": [
+      {
+        "slug": "p-dp-knapsack-bool",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Dynamic Programming",
+          "0-1 Knapsack"
+        ],
+        "statement": "# Reachable-sum knapsack table\n\nTier 1 drill \u00b7 dynamic-programming \u00b7 unlocks LC 416, 494, 698, 1049\n\n## Brief\n\nGiven non-negative `nums` and a `target`, return `true` if some subset sums exactly to\n`target`. The empty subset sums to 0.\n\nThis is the same question as the backtracking drill `p-bt-subset-sum`, but the inputs\nare large enough that O(2^n) will not finish. Values are non-negative here, which is\nwhat makes the DP possible.\n\n## Constraints\n\n- `1 <= nums.length <= 200`\n- `0 <= nums[i] <= 100`\n- `0 <= target <= 20000`\n\n## Examples\n\n```\n[1,5,11,5], target=11  ->  true\n[1,2,3,5],  target=5   ->  true\n[1,2,5],    target=4   ->  false\n[1],        target=0   ->  true\n[0],        target=0   ->  true\n[100],      target=100 ->  true\n```\n\n## Signature\n\n```java\npublic boolean knapsackReachable(int[] nums, int target)\n```\n\n## Target complexity\n\nO(n \u00b7 target) time, O(target) space."
+      },
+      {
+        "slug": "p-partition-even-odd",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Array",
+          "Two Pointers"
+        ],
+        "statement": "# Partition into evens then odds\n\nTier 1 drill \u00b7 write-index \u00b7 unlocks LC 905, 75\n\n## Brief\n\nRearrange `nums` **in place** so every even number comes before every odd number.\nThe order *within* each group does not matter \u2014 any valid arrangement is accepted.\n\n## Constraints\n\n- `1 <= nums.length <= 5000`\n- `0 <= nums[i] <= 5000`\n\n## Examples\n\n```\n[3,1,2,4]  ->  [2,4,3,1] or [4,2,1,3] or any evens-then-odds arrangement\n[0]        ->  [0]\n[1,3,5]    ->  [1,3,5]      (no evens; still valid)\n```\n\n## Signature\n\n```java\npublic void partitionEvenOdd(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) extra space, single pass."
+      },
+      {
+        "slug": "p-bs-exact",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Binary Search"
+        ],
+        "statement": "# Binary search, exact match\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 704, 33, 81\n\n## Brief\n\n`nums` is sorted ascending with **distinct** values. Return the index of `target`, or\n`-1` if it is not present.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- `-10^4 <= nums[i], target <= 10^4`\n- sorted ascending, all distinct\n\n## Examples\n\n```\n[-1,0,3,5,9,12], 9   ->  4\n[-1,0,3,5,9,12], 2   -> -1\n[],              1   -> -1\n[5],             5   ->  0\n[5],             -5  -> -1\n```\n\n## Signature\n\n```java\npublic int bsExact(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space. Iterative."
+      },
+      {
+        "slug": "p-two-sum-seen-map",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Hash Table",
+          "Array"
+        ],
+        "statement": "# Complement lookup in one pass\n\nTier 1 drill \u00b7 hash-counting \u00b7 unlocks LC 1, 167, 653\n\n## Brief\n\nGiven `nums` and a `target`, return the indices `[i, j]` of the two elements that sum\nto `target`, with `i < j`. Exactly one such pair exists. Return them in increasing\nindex order.\n\nSolve it in **one pass**.\n\n## Constraints\n\n- `2 <= nums.length <= 10^4`\n- `-10^9 <= nums[i], target <= 10^9`\n- exactly one valid answer exists\n\n## Examples\n\n```\n[2,7,11,15], 9  ->  [0,1]\n[3,2,4],     6  ->  [1,2]\n[3,3],       6  ->  [0,1]\n[0,4,3,0],   0  ->  [0,3]\n```\n\n## Signature\n\n```java\npublic int[] twoSumSeenMap(int[] nums, int target)\n```\n\n## Target complexity\n\nO(n) time, O(n) space, one pass."
+      },
+      {
+        "slug": "p-bs-first-gt",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Binary Search"
+        ],
+        "statement": "# First index with value > x  (upper bound)\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 744, 34\n\n## Brief\n\n`nums` is sorted ascending and may contain duplicates. Return the smallest index `i`\nsuch that `nums[i] > x`, strictly greater. Return `nums.length` if there is none.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- sorted ascending, duplicates allowed\n\n## Examples\n\n```\n[1,3,5,6],  5  ->  3\n[1,3,5,6],  2  ->  1\n[1,3,5,6],  6  ->  4\n[2,2,2],    2  ->  3   (past the whole equal run)\n[2,2,2],    1  ->  0\n[],         1  ->  0\n```\n\n## Signature\n\n```java\npublic int bsFirstGT(int[] nums, int x)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
+      },
+      {
+        "slug": "p-bs-predicate-flip",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Binary Search"
+        ],
+        "statement": "# First index where a predicate flips\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 278, 162, 852\n\n## Brief\n\nYou are given a boolean array `flags` that is **monotone**: it is a run of `false`\nfollowed by a run of `true`, and either run may be empty. Return the index of the first\n`true`, or `flags.length` if there is none.\n\nYou must not scan linearly, and you should touch as few elements as possible.\n\n## Constraints\n\n- `0 <= flags.length <= 10^4`\n- `flags` is monotone: once it becomes true it stays true\n\n## Examples\n\n```\n[false,false,true,true]  ->  2\n[true,true]              ->  0\n[false,false]            ->  2   (no true; past the end)\n[]                       ->  0\n[false,true]             ->  1\n```\n\n## Signature\n\n```java\npublic int bsPredicateFlip(boolean[] flags)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
+      },
+      {
+        "slug": "p-trie-collect-prefix",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Trie",
+          "Depth-First Search"
+        ],
+        "statement": "# Collect every word under a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 211, 212, 642, 720\n\n## Brief\n\nInsert every word in `words`, then return all distinct inserted words beginning with\n`prefix`, in **lexicographic order**. Return an empty list if there are none.\n\nDuplicates in the input appear once in the output.\n\n## Constraints\n\n- `0 <= words.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\",\"apply\",\"banana\"], prefix = \"app\"\n  ->  [\"app\",\"apple\",\"apply\"]\n\nwords = [\"b\",\"a\"],   prefix = \"\"    ->  [\"a\",\"b\"]\nwords = [\"abc\"],     prefix = \"x\"   ->  []\nwords = [\"a\",\"a\"],   prefix = \"a\"   ->  [\"a\"]\n```\n\n## Signature\n\n```java\npublic List<String> wordsWithPrefix(String[] words, String prefix)\n```\n\n## Target complexity\n\nO(prefix length + total characters in the output)."
+      },
+      {
+        "slug": "build-array-from-permutation",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Simulation"
+        ],
+        "statement": "# Build Array from Permutation\n\nLeetCode 1920 \u00b7 Easy \u00b7 https://leetcode.com/problems/build-array-from-permutation/\n\n## Brief\n\n`nums` is a permutation of `0..n-1`. Return `ans` where `ans[i] = nums[nums[i]]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `0 <= nums[i] < nums.length`, all distinct\n\n## Examples\n\n```\n[0,2,1,5,3,4]  ->  [0,1,2,4,5,3]\n[5,0,1,2,3,4]  ->  [4,5,0,1,2,3]\n```\n\n## Signature\n\n```java\npublic int[] buildArray(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The follow-up asks for O(1) extra space."
+      },
+      {
+        "slug": "p-grid-dfs-region",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Depth-First Search",
+          "Matrix"
+        ],
+        "statement": "# Size of one connected region\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 695, 733, 1254\n\n## Brief\n\nGiven a grid of `0` and `1`, return the size of the connected region of `1`s containing\ncell `(r, c)`. Connected means orthogonally adjacent \u2014 up, down, left, right, **not**\ndiagonal. If `(r, c)` is a `0`, return 0.\n\nYou may modify the grid.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- cells are `0` or `1`\n- `(r, c)` is inside the grid\n\n## Examples\n\n```\n[[1,1,0],[0,1,0],[0,0,1]], r=0, c=0  ->  3\n[[1,1,0],[0,1,0],[0,0,1]], r=2, c=2  ->  1\n[[0]],                     r=0, c=0  ->  0\n[[1,1],[1,1]],             r=0, c=0  ->  4\n```\n\n## Signature\n\n```java\npublic int regionSize(int[][] grid, int r, int c)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time."
       }
     ]
   },
