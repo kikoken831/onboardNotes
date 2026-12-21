@@ -1,20 +1,9 @@
 {
-  "generated": 1797861783.11472,
-  "generated_iso": "2026-12-21T22:03:03.114720",
+  "generated": 1797861791.131657,
+  "generated_iso": "2026-12-21T22:03:11.131657",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-list-partition",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Linked List",
-        "Two Pointers"
-      ],
-      "overdue_days": 3,
-      "statement": "# Stable partition around a value\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 86, 328, 725\n\n## Brief\n\nReorder the list so every node with value `< x` comes before every node with value\n`>= x`. **Preserve the relative order** within each group. Return the new head.\n\n## Constraints\n\n- `0 <= list length <= 200`\n- `-100 <= node values, x <= 100`\n\n## Examples\n\n```\n[1,4,3,2,5,2], x = 3  ->  [1,2,2,4,3,5]\n[2,1],         x = 2  ->  [1,2]\n[],            x = 1  ->  []\n[1,2,3],       x = 0  ->  [1,2,3]\n[1,2,3],       x = 9  ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic ListNode partitionList(ListNode head, int x)\n```\n\n## Target complexity\n\nO(n) time, one pass, O(1) extra space."
-    },
     {
       "slug": "median-of-two-sorted-arrays",
       "difficulty": "Hard",
