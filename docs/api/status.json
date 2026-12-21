@@ -1,21 +1,9 @@
 {
-  "generated": 1797863697.928818,
-  "generated_iso": "2026-12-21T22:34:57.928818",
+  "generated": 1797863939.952733,
+  "generated_iso": "2026-12-21T22:38:59.952733",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "binary-tree-postorder-traversal",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Stack",
-        "Tree",
-        "Depth-First Search"
-      ],
-      "overdue_days": 1,
-      "statement": "# Binary Tree Postorder Traversal\n\nLeetCode 145 \u00b7 Easy \u00b7 https://leetcode.com/problems/binary-tree-postorder-traversal/\n\n## Brief\n\nReturn the node values in **postorder**: left subtree, right subtree, node.\n\n## Constraints\n\n- `0 <= number of nodes <= 100`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,null,2,3]                        ->  [3,2,1]\n[1,2,3,4,5,null,8,null,null,6,7,9]  ->  [4,6,7,5,2,9,8,3,1]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderTraversal(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
-    },
     {
       "slug": "search-insert-position",
       "difficulty": "Easy",
