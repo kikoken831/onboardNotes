@@ -1,64 +1,57 @@
 {
-  "generated": 1797865618.960364,
-  "generated_iso": "2026-12-21T23:06:58.960364",
+  "generated": 1797950514.531453,
+  "generated_iso": "2026-12-22T22:41:54.531453",
   "total_solved": 131,
   "total_implemented": 306,
-  "due": [],
+  "due": [
+    {
+      "slug": "guess-number-higher-or-lower",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Binary Search",
+        "Interactive"
+      ],
+      "overdue_days": 0,
+      "statement": "# Guess Number Higher or Lower\n\nLeetCode 374 \u00b7 Easy \u00b7 https://leetcode.com/problems/guess-number-higher-or-lower/\n\n## Brief\n\nA number `pick` in `[1, n]` is hidden. Call the provided `guess(num)`:\n\n- `-1` \u2014 your guess is **higher** than the pick (`num > pick`)\n- `1` \u2014 your guess is **lower** than the pick (`num < pick`)\n- `0` \u2014 correct\n\nReturn the pick. This is **interactive**: your class `extends GuessGame`, which provides\n`guess`. The pick is never passed to you.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n- `1 <= pick <= n`\n\n## Examples\n\n```\nn=10, pick=6                    ->  6\nn=1, pick=1                     ->  1\nn=2126753390, pick=1702766719   ->  1702766719\n```\n\n## Signature\n\n```java\n/**\n * The guess API is defined in the parent class GuessGame.\n * @return -1 if num is higher than the picked number\n *          1 if num is lower than the picked number\n *          0 if num is equal to the picked number\n * int guess(int num);\n */\npublic class Solution extends GuessGame {\n    public int guessNumber(int n) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log n) calls to `guess`."
+    },
+    {
+      "slug": "balanced-binary-tree",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Tree",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Balanced Binary Tree\n\nLeetCode 110 \u00b7 Easy \u00b7 https://leetcode.com/problems/balanced-binary-tree/\n\n## Brief\n\nA tree is height-balanced when, **at every node**, the heights of the left and right\nsubtrees differ by at most one. Return whether `root` is balanced. The empty tree is.\n\n## Constraints\n\n- `0 <= number of nodes <= 5000`\n- `-10^4 <= Node.val <= 10^4`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]    ->  true\n[1,2,2,3,3,null,null,4,4]  ->  false\n[]                         ->  true\n```\n\n## Signature\n\n```java\npublic boolean isBalanced(TreeNode root)\n```\n\n## Target complexity\n\nO(n). The top-down version that recomputes heights is O(n log n) on balanced trees and\ncan degrade towards O(n\u00b2) on deep skewed ones. The judge's generated trees are never deep\nchains, so timing won't expose that case; aim for the single pass anyway."
+    },
+    {
+      "slug": "last-stone-weight",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Heap (Priority Queue)"
+      ],
+      "overdue_days": 0,
+      "statement": "# Last Stone Weight\n\nLeetCode 1046 \u00b7 Easy \u00b7 https://leetcode.com/problems/last-stone-weight/\n\n## Brief\n\nRepeatedly smash the two **heaviest** stones `y >= x`: if equal both vanish, otherwise one\nstone of weight `y - x` remains. Return the weight of the last stone, or `0` if none.\n\n## Constraints\n\n- `1 <= stones.length <= 30`\n- `1 <= stones[i] <= 1000`\n\n## Examples\n\n```\n[2,7,4,1,8,1]  ->  1\n[1]            ->  1\n```\n\n## Signature\n\n```java\npublic int lastStoneWeight(int[] stones)\n```\n\n## Target complexity\n\nO(n log n) with a max-heap."
+    },
+    {
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "tier": 3,
+      "patterns": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ],
+      "overdue_days": 0,
+      "statement": "# Median of Two Sorted Arrays\n\nLeetCode 4 \u00b7 Hard \u00b7 https://leetcode.com/problems/median-of-two-sorted-arrays/\n\n## Brief\n\nReturn the median of the two sorted arrays combined. Either may be empty (not both).\nAnswers within `10^-5` are accepted.\n\n## Constraints\n\n- `0 <= m, n <= 1000`, `1 <= m + n <= 2000`\n\n## Examples\n\n```\n[1,3], [2]    ->  2.0\n[1,2], [3,4]  ->  2.5\n```\n\n## Signature\n\n```java\npublic double findMedianSortedArrays(int[] nums1, int[] nums2)\n```\n\n## Target complexity\n\n**O(log(min(m, n)))** \u2014 the stated requirement."
+    }
+  ],
   "upcoming": {
     "1": [
-      {
-        "slug": "arranging-coins",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Math",
-          "Binary Search"
-        ],
-        "statement": "# Arranging Coins\n\nLeetCode 441 \u00b7 Easy \u00b7 https://leetcode.com/problems/arranging-coins/\n\n## Brief\n\nYou build a staircase with `n` coins: row `i` needs exactly `i` coins. Return how many\nrows are **complete**.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n5  ->  2    rows of 1, 2, then 2 of the 3 needed\n8  ->  3\n```\n\n## Signature\n\n```java\npublic int arrangeCoins(int n)\n```\n\n## Target complexity\n\nO(log n) by binary search, or O(1) with the quadratic formula."
-      },
-      {
-        "slug": "guess-number-higher-or-lower",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Binary Search",
-          "Interactive"
-        ],
-        "statement": "# Guess Number Higher or Lower\n\nLeetCode 374 \u00b7 Easy \u00b7 https://leetcode.com/problems/guess-number-higher-or-lower/\n\n## Brief\n\nA number `pick` in `[1, n]` is hidden. Call the provided `guess(num)`:\n\n- `-1` \u2014 your guess is **higher** than the pick (`num > pick`)\n- `1` \u2014 your guess is **lower** than the pick (`num < pick`)\n- `0` \u2014 correct\n\nReturn the pick. This is **interactive**: your class `extends GuessGame`, which provides\n`guess`. The pick is never passed to you.\n\n## Constraints\n\n- `1 <= n <= 2^31 - 1`\n- `1 <= pick <= n`\n\n## Examples\n\n```\nn=10, pick=6                    ->  6\nn=1, pick=1                     ->  1\nn=2126753390, pick=1702766719   ->  1702766719\n```\n\n## Signature\n\n```java\n/**\n * The guess API is defined in the parent class GuessGame.\n * @return -1 if num is higher than the picked number\n *          1 if num is lower than the picked number\n *          0 if num is equal to the picked number\n * int guess(int num);\n */\npublic class Solution extends GuessGame {\n    public int guessNumber(int n) {\n\n    }\n}\n```\n\n## Target complexity\n\nO(log n) calls to `guess`."
-      },
-      {
-        "slug": "balanced-binary-tree",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Tree",
-          "Depth-First Search"
-        ],
-        "statement": "# Balanced Binary Tree\n\nLeetCode 110 \u00b7 Easy \u00b7 https://leetcode.com/problems/balanced-binary-tree/\n\n## Brief\n\nA tree is height-balanced when, **at every node**, the heights of the left and right\nsubtrees differ by at most one. Return whether `root` is balanced. The empty tree is.\n\n## Constraints\n\n- `0 <= number of nodes <= 5000`\n- `-10^4 <= Node.val <= 10^4`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]    ->  true\n[1,2,2,3,3,null,null,4,4]  ->  false\n[]                         ->  true\n```\n\n## Signature\n\n```java\npublic boolean isBalanced(TreeNode root)\n```\n\n## Target complexity\n\nO(n). The top-down version that recomputes heights is O(n log n) on balanced trees and\ncan degrade towards O(n\u00b2) on deep skewed ones. The judge's generated trees are never deep\nchains, so timing won't expose that case; aim for the single pass anyway."
-      },
-      {
-        "slug": "last-stone-weight",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Heap (Priority Queue)"
-        ],
-        "statement": "# Last Stone Weight\n\nLeetCode 1046 \u00b7 Easy \u00b7 https://leetcode.com/problems/last-stone-weight/\n\n## Brief\n\nRepeatedly smash the two **heaviest** stones `y >= x`: if equal both vanish, otherwise one\nstone of weight `y - x` remains. Return the weight of the last stone, or `0` if none.\n\n## Constraints\n\n- `1 <= stones.length <= 30`\n- `1 <= stones[i] <= 1000`\n\n## Examples\n\n```\n[2,7,4,1,8,1]  ->  1\n[1]            ->  1\n```\n\n## Signature\n\n```java\npublic int lastStoneWeight(int[] stones)\n```\n\n## Target complexity\n\nO(n log n) with a max-heap."
-      },
-      {
-        "slug": "median-of-two-sorted-arrays",
-        "difficulty": "Hard",
-        "tier": 3,
-        "patterns": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer"
-        ],
-        "statement": "# Median of Two Sorted Arrays\n\nLeetCode 4 \u00b7 Hard \u00b7 https://leetcode.com/problems/median-of-two-sorted-arrays/\n\n## Brief\n\nReturn the median of the two sorted arrays combined. Either may be empty (not both).\nAnswers within `10^-5` are accepted.\n\n## Constraints\n\n- `0 <= m, n <= 1000`, `1 <= m + n <= 2000`\n\n## Examples\n\n```\n[1,3], [2]    ->  2.0\n[1,2], [3,4]  ->  2.5\n```\n\n## Signature\n\n```java\npublic double findMedianSortedArrays(int[] nums1, int[] nums2)\n```\n\n## Target complexity\n\n**O(log(min(m, n)))** \u2014 the stated requirement."
-      }
-    ],
-    "2": [
       {
         "slug": "diameter-of-binary-tree",
         "difficulty": "Easy",
@@ -137,7 +130,7 @@
         "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
       }
     ],
-    "3": [
+    "2": [
       {
         "slug": "kth-largest-element-in-a-stream",
         "difficulty": "Easy",
@@ -201,7 +194,7 @@
         "statement": "# Reverse a list iteratively\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 206, 92, 25, 234, 143\n\n## Brief\n\nReverse a singly linked list and return the new head.\n\nDo it **iteratively**, in one pass, with O(1) extra space. The recursive version is\nalso worth writing afterwards, but the iterative one is the drill.\n\n## Constraints\n\n- `0 <= list length <= 5000`\n\n## Examples\n\n```\n1 -> 2 -> 3 -> 4 -> 5   ->   5 -> 4 -> 3 -> 2 -> 1\n1 -> 2                  ->   2 -> 1\n(empty)                 ->   (empty)\n7                       ->   7\n```\n\n## Signature\n\n```java\npublic ListNode reverseList(ListNode head)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
       }
     ],
-    "4": [
+    "3": [
       {
         "slug": "p-tree-root-to-leaf",
         "difficulty": "Drill",
@@ -234,7 +227,7 @@
         "statement": "# Insert and search with a 26-child trie\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 211, 212, 720\n\n## Brief\n\nGiven a list of `words` to insert and a list of `queries`, return a `List<String>` with\none entry per query: `\"word\"` if the query was inserted as a complete word,\n`\"prefix\"` if it is a strict prefix of some inserted word but not itself a word, and\n`\"none\"` otherwise.\n\nBuild an actual trie. A `HashSet` would pass the word check but not the prefix check in\nthe right complexity, and the trie is the point.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters only, `0 <= word length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\"], queries = [\"app\",\"appl\",\"apple\",\"b\",\"\"]\n  ->  [\"word\",\"prefix\",\"word\",\"none\",\"prefix\"]\n\nwords = [], queries = [\"a\"]        ->  [\"none\"]\nwords = [\"a\"], queries = [\"\"]      ->  [\"prefix\"]\nwords = [\"\"], queries = [\"\"]       ->  [\"word\"]\n```\n\nNote `\"\"` is a prefix of everything, so with any non-empty word inserted, querying `\"\"`\ngives `\"prefix\"`.\n\n## Signature\n\n```java\npublic List<String> trieQueries(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, O(query length) per query."
       }
     ],
-    "5": [
+    "4": [
       {
         "slug": "p-dsu-optimised",
         "difficulty": "Drill",
@@ -313,7 +306,7 @@
         "statement": "# Level order with a size snapshot\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 102, 103, 107, 199, 637, 662\n\n## Brief\n\nReturn the level-order traversal as a `List<List<Integer>>` \u2014 one inner list per level,\ntop to bottom, left to right within a level.\n\n## Constraints\n\n- `0 <= node count <= 2000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]  ->  [[3],[9,20],[15,7]]\n[]                       ->  []\n[1]                      ->  [[1]]\n[1,2,3,4]                ->  [[1],[2,3],[4]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> levelOrder(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(w) space where w is the maximum level width."
       }
     ],
-    "6": [
+    "5": [
       {
         "slug": "p-bt-binary-strings",
         "difficulty": "Drill",
@@ -365,7 +358,7 @@
         "statement": "# Inorder without recursion (left spine)\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 94, 230, 98, 173\n\n## Brief\n\nReturn the inorder traversal (left, root, right) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [1,3,2]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,1,3]\n[3,1,2]       ->  [1,3,2]\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
       }
     ],
-    "7": [
+    "6": [
       {
         "slug": "p-dp-knapsack-bool",
         "difficulty": "Drill",
