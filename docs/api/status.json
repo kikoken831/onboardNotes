@@ -1,101 +1,108 @@
 {
-  "generated": 1797952314.9182541,
-  "generated_iso": "2026-12-22T23:11:54.918254",
+  "generated": 1798022862.1813262,
+  "generated_iso": "2026-12-23T18:47:42.181326",
   "total_solved": 131,
   "total_implemented": 306,
-  "due": [],
+  "due": [
+    {
+      "slug": "diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Tree",
+        "Depth-First Search"
+      ],
+      "overdue_days": 0,
+      "statement": "# Diameter of Binary Tree\n\nLeetCode 543 \u00b7 Easy \u00b7 https://leetcode.com/problems/diameter-of-binary-tree/\n\n## Brief\n\nThe diameter is the number of **edges** on the longest path between any two nodes. The\npath **need not pass through the root**.\n\n## Constraints\n\n- `1 <= number of nodes <= 10^4`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,2,3,4,5]  ->  3    path 4-2-1-3 or 5-2-1-3\n[1,2]        ->  1\n```\n\n## Signature\n\n```java\npublic int diameterOfBinaryTree(TreeNode root)\n```\n\n## Target complexity\n\nO(n) \u2014 one post-order pass."
+    },
+    {
+      "slug": "range-sum-of-bst",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Tree",
+        "Depth-First Search",
+        "Binary Search Tree"
+      ],
+      "overdue_days": 0,
+      "statement": "# Range Sum of BST\n\nLeetCode 938 \u00b7 Easy \u00b7 https://leetcode.com/problems/range-sum-of-bst/\n\n## Brief\n\nReturn the sum of every node value in the **inclusive** range `[low, high]`.\n\n## Constraints\n\n- `1 <= number of nodes <= 2 * 10^4`\n- a valid BST with distinct values\n- `1 <= low <= high <= 10^5`\n\n## Examples\n\n```\n[10,5,15,3,7,null,18], low=7, high=15        ->  32    7 + 10 + 15\n[10,5,15,3,7,13,18,1,null,6], low=6, high=10 ->  23    6 + 7 + 10\n```\n\n## Signature\n\n```java\npublic int rangeSumBST(TreeNode root, int low, int high)\n```\n\n## Target complexity\n\nO(n) worst case; prune with the BST property to visit only what can matter."
+    },
+    {
+      "slug": "flood-fill",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Matrix"
+      ],
+      "overdue_days": 0,
+      "statement": "# Flood Fill\n\nLeetCode 733 \u00b7 Easy \u00b7 https://leetcode.com/problems/flood-fill/\n\n## Brief\n\nStarting at pixel `(sr, sc)`, recolour it and every pixel 4-directionally connected to it\n**that has the same original colour** to `color`. Return the image.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- `0 <= image[i][j], color < 2^16`\n\n## Examples\n\n```\n[[1,1,1],[1,1,0],[1,0,1]], sr=1, sc=1, color=2  ->  [[2,2,2],[2,2,0],[2,0,1]]\n[[0,0,0],[0,0,0]],         sr=0, sc=0, color=0  ->  [[0,0,0],[0,0,0]]\n```\n\n## Signature\n\n```java\npublic int[][] floodFill(int[][] image, int sr, int sc, int color)\n```\n\n## Target complexity\n\nO(rows \u00d7 cols)."
+    },
+    {
+      "slug": "find-if-path-exists-in-graph",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find",
+        "Graph Theory"
+      ],
+      "overdue_days": 0,
+      "statement": "# Find if Path Exists in Graph\n\nLeetCode 1971 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-if-path-exists-in-graph/\n\n## Brief\n\nAn **undirected** graph has `n` vertices `0..n-1` and the given edges (no self-loops, no\nduplicates). Return whether there is a path from `source` to `destination`.\n\n## Constraints\n\n- `1 <= n <= 2 * 10^5`\n- `0 <= edges.length <= 2 * 10^5`\n- `source` may equal `destination`\n\n## Examples\n\n```\nn=3, [[0,1],[1,2],[2,0]], 0 -> 2                ->  true\nn=6, [[0,1],[0,2],[3,5],[5,4],[4,3]], 0 -> 5    ->  false\n```\n\n## Signature\n\n```java\npublic boolean validPath(int n, int[][] edges, int source, int destination)\n```\n\n## Target complexity\n\nO(n + E)."
+    },
+    {
+      "slug": "assign-cookies",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Greedy",
+        "Sorting"
+      ],
+      "overdue_days": 0,
+      "statement": "# Assign Cookies\n\nLeetCode 455 \u00b7 Easy \u00b7 https://leetcode.com/problems/assign-cookies/\n\n## Brief\n\nChild `i` is content with a cookie of size `>= g[i]`. Each child gets at most one cookie\nand each cookie goes to at most one child. Return the maximum number of content children.\n\n## Constraints\n\n- `1 <= g.length <= 3 * 10^4`, `0 <= s.length <= 3 * 10^4`\n- `1 <= g[i], s[j] <= 2^31 - 1`\n\n## Examples\n\n```\ng=[1,2,3], s=[1,1]    ->  1\ng=[1,2],   s=[1,2,3]  ->  2\n```\n\n## Signature\n\n```java\npublic int findContentChildren(int[] g, int[] s)\n```\n\n## Target complexity\n\nO(n log n + m log m)."
+    },
+    {
+      "slug": "lemonade-change",
+      "difficulty": "Easy",
+      "tier": 2,
+      "patterns": [
+        "Array",
+        "Greedy"
+      ],
+      "overdue_days": 0,
+      "statement": "# Lemonade Change\n\nLeetCode 860 \u00b7 Easy \u00b7 https://leetcode.com/problems/lemonade-change/\n\n## Brief\n\nLemonade costs $5. Customers pay in order with a $5, $10 or $20 bill, and you start with no\nchange. Return whether you can give every customer correct change.\n\n## Constraints\n\n- `1 <= bills.length <= 10^5`\n- `bills[i]` is 5, 10 or 20\n\n## Examples\n\n```\n[5,5,5,10,20]   ->  true\n[5,5,10,10,20]  ->  false   the last customer needs $15; you hold two $10s\n```\n\n## Signature\n\n```java\npublic boolean lemonadeChange(int[] bills)\n```\n\n## Target complexity\n\nO(n), O(1) space."
+    },
+    {
+      "slug": "longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "tier": 3,
+      "patterns": [
+        "Hash Table",
+        "String",
+        "Sliding Window"
+      ],
+      "overdue_days": 0,
+      "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
+    },
+    {
+      "slug": "median-of-two-sorted-arrays",
+      "difficulty": "Hard",
+      "tier": 3,
+      "patterns": [
+        "Array",
+        "Binary Search",
+        "Divide and Conquer"
+      ],
+      "overdue_days": 0,
+      "statement": "# Median of Two Sorted Arrays\n\nLeetCode 4 \u00b7 Hard \u00b7 https://leetcode.com/problems/median-of-two-sorted-arrays/\n\n## Brief\n\nReturn the median of the two sorted arrays combined. Either may be empty (not both).\nAnswers within `10^-5` are accepted.\n\n## Constraints\n\n- `0 <= m, n <= 1000`, `1 <= m + n <= 2000`\n\n## Examples\n\n```\n[1,3], [2]    ->  2.0\n[1,2], [3,4]  ->  2.5\n```\n\n## Signature\n\n```java\npublic double findMedianSortedArrays(int[] nums1, int[] nums2)\n```\n\n## Target complexity\n\n**O(log(min(m, n)))** \u2014 the stated requirement."
+    }
+  ],
   "upcoming": {
     "1": [
-      {
-        "slug": "diameter-of-binary-tree",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Tree",
-          "Depth-First Search"
-        ],
-        "statement": "# Diameter of Binary Tree\n\nLeetCode 543 \u00b7 Easy \u00b7 https://leetcode.com/problems/diameter-of-binary-tree/\n\n## Brief\n\nThe diameter is the number of **edges** on the longest path between any two nodes. The\npath **need not pass through the root**.\n\n## Constraints\n\n- `1 <= number of nodes <= 10^4`\n- `-100 <= Node.val <= 100`\n\n## Examples\n\n```\n[1,2,3,4,5]  ->  3    path 4-2-1-3 or 5-2-1-3\n[1,2]        ->  1\n```\n\n## Signature\n\n```java\npublic int diameterOfBinaryTree(TreeNode root)\n```\n\n## Target complexity\n\nO(n) \u2014 one post-order pass."
-      },
-      {
-        "slug": "range-sum-of-bst",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Search Tree"
-        ],
-        "statement": "# Range Sum of BST\n\nLeetCode 938 \u00b7 Easy \u00b7 https://leetcode.com/problems/range-sum-of-bst/\n\n## Brief\n\nReturn the sum of every node value in the **inclusive** range `[low, high]`.\n\n## Constraints\n\n- `1 <= number of nodes <= 2 * 10^4`\n- a valid BST with distinct values\n- `1 <= low <= high <= 10^5`\n\n## Examples\n\n```\n[10,5,15,3,7,null,18], low=7, high=15        ->  32    7 + 10 + 15\n[10,5,15,3,7,13,18,1,null,6], low=6, high=10 ->  23    6 + 7 + 10\n```\n\n## Signature\n\n```java\npublic int rangeSumBST(TreeNode root, int low, int high)\n```\n\n## Target complexity\n\nO(n) worst case; prune with the BST property to visit only what can matter."
-      },
-      {
-        "slug": "flood-fill",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ],
-        "statement": "# Flood Fill\n\nLeetCode 733 \u00b7 Easy \u00b7 https://leetcode.com/problems/flood-fill/\n\n## Brief\n\nStarting at pixel `(sr, sc)`, recolour it and every pixel 4-directionally connected to it\n**that has the same original colour** to `color`. Return the image.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- `0 <= image[i][j], color < 2^16`\n\n## Examples\n\n```\n[[1,1,1],[1,1,0],[1,0,1]], sr=1, sc=1, color=2  ->  [[2,2,2],[2,2,0],[2,0,1]]\n[[0,0,0],[0,0,0]],         sr=0, sc=0, color=0  ->  [[0,0,0],[0,0,0]]\n```\n\n## Signature\n\n```java\npublic int[][] floodFill(int[][] image, int sr, int sc, int color)\n```\n\n## Target complexity\n\nO(rows \u00d7 cols)."
-      },
-      {
-        "slug": "find-if-path-exists-in-graph",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory"
-        ],
-        "statement": "# Find if Path Exists in Graph\n\nLeetCode 1971 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-if-path-exists-in-graph/\n\n## Brief\n\nAn **undirected** graph has `n` vertices `0..n-1` and the given edges (no self-loops, no\nduplicates). Return whether there is a path from `source` to `destination`.\n\n## Constraints\n\n- `1 <= n <= 2 * 10^5`\n- `0 <= edges.length <= 2 * 10^5`\n- `source` may equal `destination`\n\n## Examples\n\n```\nn=3, [[0,1],[1,2],[2,0]], 0 -> 2                ->  true\nn=6, [[0,1],[0,2],[3,5],[5,4],[4,3]], 0 -> 5    ->  false\n```\n\n## Signature\n\n```java\npublic boolean validPath(int n, int[][] edges, int source, int destination)\n```\n\n## Target complexity\n\nO(n + E)."
-      },
-      {
-        "slug": "assign-cookies",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Greedy",
-          "Sorting"
-        ],
-        "statement": "# Assign Cookies\n\nLeetCode 455 \u00b7 Easy \u00b7 https://leetcode.com/problems/assign-cookies/\n\n## Brief\n\nChild `i` is content with a cookie of size `>= g[i]`. Each child gets at most one cookie\nand each cookie goes to at most one child. Return the maximum number of content children.\n\n## Constraints\n\n- `1 <= g.length <= 3 * 10^4`, `0 <= s.length <= 3 * 10^4`\n- `1 <= g[i], s[j] <= 2^31 - 1`\n\n## Examples\n\n```\ng=[1,2,3], s=[1,1]    ->  1\ng=[1,2],   s=[1,2,3]  ->  2\n```\n\n## Signature\n\n```java\npublic int findContentChildren(int[] g, int[] s)\n```\n\n## Target complexity\n\nO(n log n + m log m)."
-      },
-      {
-        "slug": "lemonade-change",
-        "difficulty": "Easy",
-        "tier": 2,
-        "patterns": [
-          "Array",
-          "Greedy"
-        ],
-        "statement": "# Lemonade Change\n\nLeetCode 860 \u00b7 Easy \u00b7 https://leetcode.com/problems/lemonade-change/\n\n## Brief\n\nLemonade costs $5. Customers pay in order with a $5, $10 or $20 bill, and you start with no\nchange. Return whether you can give every customer correct change.\n\n## Constraints\n\n- `1 <= bills.length <= 10^5`\n- `bills[i]` is 5, 10 or 20\n\n## Examples\n\n```\n[5,5,5,10,20]   ->  true\n[5,5,10,10,20]  ->  false   the last customer needs $15; you hold two $10s\n```\n\n## Signature\n\n```java\npublic boolean lemonadeChange(int[] bills)\n```\n\n## Target complexity\n\nO(n), O(1) space."
-      },
-      {
-        "slug": "longest-substring-without-repeating-characters",
-        "difficulty": "Medium",
-        "tier": 3,
-        "patterns": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ],
-        "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
-      },
-      {
-        "slug": "median-of-two-sorted-arrays",
-        "difficulty": "Hard",
-        "tier": 3,
-        "patterns": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer"
-        ],
-        "statement": "# Median of Two Sorted Arrays\n\nLeetCode 4 \u00b7 Hard \u00b7 https://leetcode.com/problems/median-of-two-sorted-arrays/\n\n## Brief\n\nReturn the median of the two sorted arrays combined. Either may be empty (not both).\nAnswers within `10^-5` are accepted.\n\n## Constraints\n\n- `0 <= m, n <= 1000`, `1 <= m + n <= 2000`\n\n## Examples\n\n```\n[1,3], [2]    ->  2.0\n[1,2], [3,4]  ->  2.5\n```\n\n## Signature\n\n```java\npublic double findMedianSortedArrays(int[] nums1, int[] nums2)\n```\n\n## Target complexity\n\n**O(log(min(m, n)))** \u2014 the stated requirement."
-      }
-    ],
-    "2": [
       {
         "slug": "kth-largest-element-in-a-stream",
         "difficulty": "Easy",
@@ -159,7 +166,7 @@
         "statement": "# Reverse a list iteratively\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 206, 92, 25, 234, 143\n\n## Brief\n\nReverse a singly linked list and return the new head.\n\nDo it **iteratively**, in one pass, with O(1) extra space. The recursive version is\nalso worth writing afterwards, but the iterative one is the drill.\n\n## Constraints\n\n- `0 <= list length <= 5000`\n\n## Examples\n\n```\n1 -> 2 -> 3 -> 4 -> 5   ->   5 -> 4 -> 3 -> 2 -> 1\n1 -> 2                  ->   2 -> 1\n(empty)                 ->   (empty)\n7                       ->   7\n```\n\n## Signature\n\n```java\npublic ListNode reverseList(ListNode head)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
       }
     ],
-    "3": [
+    "2": [
       {
         "slug": "p-tree-root-to-leaf",
         "difficulty": "Drill",
@@ -192,7 +199,7 @@
         "statement": "# Insert and search with a 26-child trie\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 211, 212, 720\n\n## Brief\n\nGiven a list of `words` to insert and a list of `queries`, return a `List<String>` with\none entry per query: `\"word\"` if the query was inserted as a complete word,\n`\"prefix\"` if it is a strict prefix of some inserted word but not itself a word, and\n`\"none\"` otherwise.\n\nBuild an actual trie. A `HashSet` would pass the word check but not the prefix check in\nthe right complexity, and the trie is the point.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters only, `0 <= word length <= 20`\n\n## Examples\n\n```\nwords = [\"app\",\"apple\"], queries = [\"app\",\"appl\",\"apple\",\"b\",\"\"]\n  ->  [\"word\",\"prefix\",\"word\",\"none\",\"prefix\"]\n\nwords = [], queries = [\"a\"]        ->  [\"none\"]\nwords = [\"a\"], queries = [\"\"]      ->  [\"prefix\"]\nwords = [\"\"], queries = [\"\"]       ->  [\"word\"]\n```\n\nNote `\"\"` is a prefix of everything, so with any non-empty word inserted, querying `\"\"`\ngives `\"prefix\"`.\n\n## Signature\n\n```java\npublic List<String> trieQueries(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, O(query length) per query."
       }
     ],
-    "4": [
+    "3": [
       {
         "slug": "p-dsu-optimised",
         "difficulty": "Drill",
@@ -271,7 +278,7 @@
         "statement": "# Level order with a size snapshot\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 102, 103, 107, 199, 637, 662\n\n## Brief\n\nReturn the level-order traversal as a `List<List<Integer>>` \u2014 one inner list per level,\ntop to bottom, left to right within a level.\n\n## Constraints\n\n- `0 <= node count <= 2000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]  ->  [[3],[9,20],[15,7]]\n[]                       ->  []\n[1]                      ->  [[1]]\n[1,2,3,4]                ->  [[1],[2,3],[4]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> levelOrder(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(w) space where w is the maximum level width."
       }
     ],
-    "5": [
+    "4": [
       {
         "slug": "p-bt-binary-strings",
         "difficulty": "Drill",
@@ -323,7 +330,7 @@
         "statement": "# Inorder without recursion (left spine)\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 94, 230, 98, 173\n\n## Brief\n\nReturn the inorder traversal (left, root, right) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [1,3,2]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,1,3]\n[3,1,2]       ->  [1,3,2]\n```\n\n## Signature\n\n```java\npublic List<Integer> inorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
       }
     ],
-    "6": [
+    "5": [
       {
         "slug": "p-dp-knapsack-bool",
         "difficulty": "Drill",
@@ -410,6 +417,59 @@
           "Matrix"
         ],
         "statement": "# Size of one connected region\n\nTier 1 drill \u00b7 grid-search \u00b7 unlocks LC 200, 695, 733, 1254\n\n## Brief\n\nGiven a grid of `0` and `1`, return the size of the connected region of `1`s containing\ncell `(r, c)`. Connected means orthogonally adjacent \u2014 up, down, left, right, **not**\ndiagonal. If `(r, c)` is a `0`, return 0.\n\nYou may modify the grid.\n\n## Constraints\n\n- `1 <= rows, cols <= 50`\n- cells are `0` or `1`\n- `(r, c)` is inside the grid\n\n## Examples\n\n```\n[[1,1,0],[0,1,0],[0,0,1]], r=0, c=0  ->  3\n[[1,1,0],[0,1,0],[0,0,1]], r=2, c=2  ->  1\n[[0]],                     r=0, c=0  ->  0\n[[1,1],[1,1]],             r=0, c=0  ->  4\n```\n\n## Signature\n\n```java\npublic int regionSize(int[][] grid, int r, int c)\n```\n\n## Target complexity\n\nO(rows \u00b7 cols) time."
+      }
+    ],
+    "7": [
+      {
+        "slug": "find-pivot-index",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Prefix Sum"
+        ],
+        "statement": "# Find Pivot Index\n\nLeetCode 724 \u00b7 Easy \u00b7 https://leetcode.com/problems/find-pivot-index/\n\n## Brief\n\nThe pivot index is where the sum of everything **strictly left** equals the sum of\neverything **strictly right**. Return the **leftmost** pivot, or `-1`. The sum of an empty\nside is 0.\n\n## Constraints\n\n- `1 <= nums.length <= 10^4`\n- `-1000 <= nums[i] <= 1000`\n\n## Examples\n\n```\n[1,7,3,6,5,6]  ->  3    left 1+7+3 = 11, right 5+6 = 11\n[1,2,3]        ->  -1\n[2,1,-1]       ->  0    left is empty (0), right 1 + -1 = 0\n```\n\n## Signature\n\n```java\npublic int pivotIndex(int[] nums)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
+      },
+      {
+        "slug": "p-bt-permutations-swap",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Backtracking"
+        ],
+        "statement": "# Permutations by swapping in place\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 46, 47, 31\n\n## Brief\n\nReturn every permutation of `nums`, which has **distinct** values. Any order of the\npermutations is accepted; the contents of each permutation obviously matter.\n\n## Constraints\n\n- `0 <= nums.length <= 7`\n- values are distinct\n\n## Examples\n\n```\n[1,2,3]  ->  [[1,2,3],[1,3,2],[2,1,3],[2,3,1],[3,1,2],[3,2,1]]   (any order)\n[]       ->  [[]]\n[1]      ->  [[1]]\n[1,2]    ->  [[1,2],[2,1]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> permutations(int[] nums)\n```\n\n## Target complexity\n\nO(n \u00b7 n!)."
+      },
+      {
+        "slug": "p-tree-height",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Tree",
+          "Depth-First Search"
+        ],
+        "statement": "# Height of a binary tree\n\nTier 1 drill \u00b7 recursion-shape \u00b7 unlocks LC 104, 110, 543, 111\n\n## Brief\n\nReturn the height of a binary tree: the number of nodes on the longest root-to-leaf\npath. An empty tree has height 0; a single node has height 1.\n\n## Constraints\n\n- `0 <= node count <= 10^4`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]  ->  3\n[]                       ->  0\n[1]                      ->  1\n[1,2,null,3,null,4]      ->  4   (a left-leaning chain)\n```\n\n## Signature\n\n```java\npublic int treeHeight(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) stack."
+      },
+      {
+        "slug": "transpose-matrix",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ],
+        "statement": "# Transpose Matrix\n\nLeetCode 867 \u00b7 Easy \u00b7 https://leetcode.com/problems/transpose-matrix/\n\n## Brief\n\nReturn the transpose of an `m \u00d7 n` matrix: rows become columns, so the result is `n \u00d7 m`\nwith `t[j][i] = matrix[i][j]`.\n\n## Constraints\n\n- `1 <= m, n <= 1000`, `1 <= m \u00d7 n <= 10^5`\n\n## Examples\n\n```\n[[1,2,3],[4,5,6],[7,8,9]]  ->  [[1,4,7],[2,5,8],[3,6,9]]\n[[1,2,3],[4,5,6]]          ->  [[1,4],[2,5],[3,6]]\n```\n\n## Signature\n\n```java\npublic int[][] transpose(int[][] matrix)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
+      },
+      {
+        "slug": "reshape-the-matrix",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ],
+        "statement": "# Reshape the Matrix\n\nLeetCode 566 \u00b7 Easy \u00b7 https://leetcode.com/problems/reshape-the-matrix/\n\n## Brief\n\nReshape an `m \u00d7 n` matrix into `r \u00d7 c`, filling row by row in the original row-traversal\norder. If the reshape is impossible, return the **original** matrix unchanged.\n\n## Constraints\n\n- `1 <= m, n <= 100`\n- `1 <= r, c <= 300`\n\n## Examples\n\n```\n[[1,2],[3,4]], r=1, c=4  ->  [[1,2,3,4]]\n[[1,2],[3,4]], r=2, c=4  ->  [[1,2],[3,4]]    2x2 has 4 cells, 2x4 needs 8\n```\n\n## Signature\n\n```java\npublic int[][] matrixReshape(int[][] mat, int r, int c)\n```\n\n## Target complexity\n\nO(m \u00d7 n)."
       }
     ]
   },
