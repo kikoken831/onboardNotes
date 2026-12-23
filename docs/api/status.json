@@ -1,20 +1,9 @@
 {
-  "generated": 1798023814.695063,
-  "generated_iso": "2026-12-23T19:03:34.695063",
+  "generated": 1798024035.000285,
+  "generated_iso": "2026-12-23T19:07:15.000285",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "lemonade-change",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Greedy"
-      ],
-      "overdue_days": 0,
-      "statement": "# Lemonade Change\n\nLeetCode 860 \u00b7 Easy \u00b7 https://leetcode.com/problems/lemonade-change/\n\n## Brief\n\nLemonade costs $5. Customers pay in order with a $5, $10 or $20 bill, and you start with no\nchange. Return whether you can give every customer correct change.\n\n## Constraints\n\n- `1 <= bills.length <= 10^5`\n- `bills[i]` is 5, 10 or 20\n\n## Examples\n\n```\n[5,5,5,10,20]   ->  true\n[5,5,10,10,20]  ->  false   the last customer needs $15; you hold two $10s\n```\n\n## Signature\n\n```java\npublic boolean lemonadeChange(int[] bills)\n```\n\n## Target complexity\n\nO(n), O(1) space."
-    },
     {
       "slug": "longest-substring-without-repeating-characters",
       "difficulty": "Medium",
