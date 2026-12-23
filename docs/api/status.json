@@ -1,21 +1,9 @@
 {
-  "generated": 1798024035.000285,
-  "generated_iso": "2026-12-23T19:07:15.000285",
+  "generated": 1798024619.521055,
+  "generated_iso": "2026-12-23T19:16:59.521055",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "longest-substring-without-repeating-characters",
-      "difficulty": "Medium",
-      "tier": 3,
-      "patterns": [
-        "Hash Table",
-        "String",
-        "Sliding Window"
-      ],
-      "overdue_days": 0,
-      "statement": "# Longest Substring Without Repeating Characters\n\nLeetCode 3 \u00b7 Medium \u00b7 https://leetcode.com/problems/longest-substring-without-repeating-characters/\n\n## Brief\n\nReturn the length of the longest **substring** (contiguous) with no repeated character.\n\n## Constraints\n\n- `0 <= s.length <= 5 * 10^4`; letters, digits, symbols and spaces\n\n## Examples\n\n```\n\"abcabcbb\"  ->  3    \"abc\"\n\"bbbbb\"     ->  1\n\"pwwkew\"    ->  3    \"wke\" \u2014 \"pwke\" is a subsequence, not a substring\n```\n\n## Signature\n\n```java\npublic int lengthOfLongestSubstring(String s)\n```\n\n## Target complexity\n\nO(n)."
-    },
     {
       "slug": "median-of-two-sorted-arrays",
       "difficulty": "Hard",
