@@ -1,20 +1,9 @@
 {
-  "generated": 1798125524.09998,
-  "generated_iso": "2026-12-24T22:18:44.099980",
+  "generated": 1798125587.693839,
+  "generated_iso": "2026-12-24T22:19:47.693839",
   "total_solved": 131,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "p-list-reverse",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Linked List"
-      ],
-      "overdue_days": 0,
-      "statement": "# Reverse a list iteratively\n\nTier 1 drill \u00b7 linked-list \u00b7 unlocks LC 206, 92, 25, 234, 143\n\n## Brief\n\nReverse a singly linked list and return the new head.\n\nDo it **iteratively**, in one pass, with O(1) extra space. The recursive version is\nalso worth writing afterwards, but the iterative one is the drill.\n\n## Constraints\n\n- `0 <= list length <= 5000`\n\n## Examples\n\n```\n1 -> 2 -> 3 -> 4 -> 5   ->   5 -> 4 -> 3 -> 2 -> 1\n1 -> 2                  ->   2 -> 1\n(empty)                 ->   (empty)\n7                       ->   7\n```\n\n## Signature\n\n```java\npublic ListNode reverseList(ListNode head)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    }
-  ],
+  "due": [],
   "upcoming": {
     "1": [
       {
