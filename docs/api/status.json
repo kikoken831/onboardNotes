@@ -1,19 +1,9 @@
 {
-  "generated": 1798300063.755119,
-  "generated_iso": "2026-12-26T22:47:43.755119",
+  "generated": 1798300178.873573,
+  "generated_iso": "2026-12-26T22:49:38.873573",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-dp-climb-cost",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Dynamic Programming"
-      ],
-      "overdue_days": 0,
-      "statement": "# Minimum cost to climb\n\nTier 1 drill \u00b7 dynamic-programming \u00b7 unlocks LC 746, 70, 198, 213\n\n## Brief\n\n`cost[i]` is the price of stepping off stair `i`. From a stair you may climb one or two\nsteps. You may start at index 0 or index 1. Return the minimum total cost to get past\nthe top \u2014 i.e. to reach index `cost.length`.\n\n## Constraints\n\n- `2 <= cost.length <= 1000`\n- `0 <= cost[i] <= 999`\n\n## Examples\n\n```\n[10,15,20]              ->  15   (start at 1, pay 15, step two)\n[1,100,1,1,1,100,1,1,100,1]  ->  6\n[0,0]                   ->  0\n[5,5]                   ->  5\n[1,2]                   ->  1\n```\n\n## Signature\n\n```java\npublic int minCostClimb(int[] cost)\n```\n\n## Target complexity\n\nO(n) time, O(1) space."
-    },
     {
       "slug": "p-tree-postorder-iter",
       "difficulty": "Drill",
