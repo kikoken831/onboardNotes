@@ -135,7 +135,7 @@ def cmd_open(args):
     if not os.path.exists(p["solution"]):
         os.makedirs(p["solution_dir"], exist_ok=True)
         with open(p["solution"], "w") as f:
-            f.write(_stub(problem))
+            f.write(_stub(problem, blind=getattr(args, 'blind', False)))
 
     progress.mark_opened(problem["slug"])
 
@@ -148,7 +148,7 @@ def cmd_open(args):
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
-def _stub(problem):
+def _stub(problem, blind=False):
     """Generate Solution.java with a compact header. Full text lives in statement.md."""
     p = catalogue.paths(problem)
     header, signature = _statement_parts(p["statement"])
@@ -168,7 +168,8 @@ def _stub(problem):
     for line in header:
         lines.append((" * " + line).rstrip())
     lines.append(" *")
-    lines.append(" * Patterns: %s" % ", ".join(problem.get("pattern", [])))
+    if not blind:
+        lines.append(" * Patterns: %s" % ", ".join(problem.get("pattern", [])))
     lines.append(" * Full statement and hints:  judge show %s" % problem["slug"])
     lines.append(" */")
     lines.append("")
@@ -421,7 +422,8 @@ def _offer_next(just_solved_slug):
         return
 
     if ans in ("", "y", "yes"):
-        main(["open", slug] + (["--reset"] if label == "re-solve due" else []))
+        blind = ["--blind"] if nxt.get("tier", 0) >= 3 else []
+        main(["open", slug] + (["--reset"] if label == "re-solve due" else []) + blind)
 
 
 # ----------------------------------------------------------------------- time
@@ -588,7 +590,8 @@ def cmd_next(args):
 def _print_pick(problem, is_due=False):
     print("  %s  %s" % (bold(problem["slug"]),
                         dim(problem.get("difficulty", "") + " · tier %d" % problem["tier"])))
-    print(dim("  %s" % ", ".join(problem.get("pattern", []))))
+    if problem.get("tier", 0) < 3:
+        print(dim("  %s" % ", ".join(problem.get("pattern", []))))
     print()
     try:
         ans = input("  open it? [Y/n] ").strip().lower()
@@ -596,7 +599,8 @@ def _print_pick(problem, is_due=False):
         print()
         return
     if ans in ("", "y", "yes"):
-        main(["open", problem["slug"]] + (["--reset"] if is_due else []))
+        blind = ["--blind"] if problem.get("tier", 0) >= 3 else []
+        main(["open", problem["slug"]] + (["--reset"] if is_due else []) + blind)
 
 
 # ---------------------------------------------------------------------- due
@@ -840,6 +844,7 @@ def main(argv=None):
     p = sub.add_parser("open", help="create your Solution.java")
     p.add_argument("slug")
     p.add_argument("--reset", action="store_true", help="archive current attempt, start blank")
+    p.add_argument("--blind", action="store_true", help="omit pattern tags to train recognition")
     p.set_defaults(func=cmd_open)
 
     p = sub.add_parser("show", help="print the full statement")
