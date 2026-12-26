@@ -1,20 +1,9 @@
 {
-  "generated": 1798299347.78176,
-  "generated_iso": "2026-12-26T22:35:47.781760",
+  "generated": 1798299582.891923,
+  "generated_iso": "2026-12-26T22:39:42.891923",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-mono-next-greater",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Stack",
-        "Monotonic Stack"
-      ],
-      "overdue_days": 0,
-      "statement": "# Next greater element to the right\n\nTier 1 drill \u00b7 monotonic-stack \u00b7 unlocks LC 496, 739, 503\n\n## Brief\n\nFor each index `i`, find the first index `j > i` with `nums[j] > nums[i]`, and return\n`j - i` \u2014 the *distance* to that element. If no such element exists, return 0 for that\nindex.\n\nReturn an `int[]` the same length as the input.\n\n## Constraints\n\n- `0 <= nums.length <= 10^5`\n\n## Examples\n\n```\n[73,74,75,71,69,72,76,73]  ->  [1,1,4,2,1,1,0,0]\n[30,40,50]                 ->  [1,1,0]\n[50,40,30]                 ->  [0,0,0]\n[]                         ->  []\n[5]                        ->  [0]\n[2,2,2]                    ->  [0,0,0]   (strictly greater, so ties do not count)\n```\n\n## Signature\n\n```java\npublic int[] nextGreaterRight(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The obvious nested loop is O(n\u00b2) and the growth curve will show it."
-    },
     {
       "slug": "p-bs-first-ge",
       "difficulty": "Drill",
