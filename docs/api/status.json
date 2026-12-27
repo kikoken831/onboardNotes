@@ -1,20 +1,9 @@
 {
-  "generated": 1798386353.4079459,
-  "generated_iso": "2026-12-27T22:45:53.407946",
+  "generated": 1798386472.6018078,
+  "generated_iso": "2026-12-27T22:47:52.601808",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-postorder-iter",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Stack"
-      ],
-      "overdue_days": 1,
-      "statement": "# Postorder without recursion\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 145, 590\n\n## Brief\n\nReturn the postorder traversal (left, right, root) as a `List<Integer>`, **iteratively**\nwith an explicit stack.\n\n## Constraints\n\n- `0 <= node count <= 100`\n\n## Examples\n\n```\n[1,null,2,3]  ->  [3,2,1]\n[]            ->  []\n[1]           ->  [1]\n[1,2,3]       ->  [2,3,1]\n[3,1,2]       ->  [1,2,3]\n```\n\n## Signature\n\n```java\npublic List<Integer> postorderIterative(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(h) space."
-    },
     {
       "slug": "p-topo-dfs-cycle",
       "difficulty": "Drill",
