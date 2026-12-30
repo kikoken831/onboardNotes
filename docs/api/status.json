@@ -1,19 +1,9 @@
 {
-  "generated": 1798648369.7792609,
-  "generated_iso": "2026-12-31T00:32:49.779261",
+  "generated": 1798648430.711832,
+  "generated_iso": "2026-12-31T00:33:50.711832",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bs-predicate-flip",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Binary Search"
-      ],
-      "overdue_days": 2,
-      "statement": "# First index where a predicate flips\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 278, 162, 852\n\n## Brief\n\nYou are given a boolean array `flags` that is **monotone**: it is a run of `false`\nfollowed by a run of `true`, and either run may be empty. Return the index of the first\n`true`, or `flags.length` if there is none.\n\nYou must not scan linearly, and you should touch as few elements as possible.\n\n## Constraints\n\n- `0 <= flags.length <= 10^4`\n- `flags` is monotone: once it becomes true it stays true\n\n## Examples\n\n```\n[false,false,true,true]  ->  2\n[true,true]              ->  0\n[false,false]            ->  2   (no true; past the end)\n[]                       ->  0\n[false,true]             ->  1\n```\n\n## Signature\n\n```java\npublic int bsPredicateFlip(boolean[] flags)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
-    },
     {
       "slug": "p-trie-collect-prefix",
       "difficulty": "Drill",
@@ -360,9 +350,7 @@
           "Sorting"
         ],
         "statement": "# Merge Sorted Array\n\nLeetCode 88 \u00b7 Easy \u00b7 https://leetcode.com/problems/merge-sorted-array/\n\n## Brief\n\n`nums1` has length `m + n`: its first `m` slots are sorted values and the last `n` are\nzeros (placeholders). `nums2` holds `n` sorted values. Merge `nums2` into `nums1` **in\nplace** so that `nums1` ends up fully sorted. Return nothing.\n\n## Constraints\n\n- `nums1.length == m + n`, `nums2.length == n`\n- `0 <= m, n <= 200`, `1 <= m + n <= 200`\n- both inputs sorted non-decreasing\n\n## Examples\n\n```\n[1,2,3,0,0,0], m=3, [2,5,6], n=3  ->  [1,2,2,3,5,6]\n[1], m=1, [], n=0                 ->  [1]\n[0], m=0, [1], n=1                ->  [1]\n```\n\n## Signature\n\n```java\npublic void merge(int[] nums1, int m, int[] nums2, int n)\n```\n\n## Target complexity\n\nO(m + n) time, O(1) extra space."
-      }
-    ],
-    "7": [
+      },
       {
         "slug": "p-trie-prefix-count",
         "difficulty": "Drill",
@@ -371,7 +359,9 @@
           "Trie"
         ],
         "statement": "# Count words sharing a prefix\n\nTier 1 drill \u00b7 trie \u00b7 unlocks LC 208, 1268, 720\n\n## Brief\n\nInsert every word in `words`, then for each query return how many inserted words start\nwith that query. Duplicated words count once each \u2014 inserting `\"ab\"` twice means two\nwords start with `\"a\"`.\n\nReturn the counts as an `int[]`, one per query.\n\n## Constraints\n\n- `0 <= words.length, queries.length <= 1000`\n- lowercase English letters, `0 <= length <= 20`\n\n## Examples\n\n```\nwords = [\"apple\",\"app\",\"ape\"], queries = [\"app\",\"ap\",\"b\",\"\"]  ->  [2,3,0,3]\nwords = [\"a\",\"a\"],             queries = [\"a\"]                ->  [2]\nwords = [],                    queries = [\"x\"]                ->  [0]\nwords = [\"abc\"],               queries = [\"abcd\"]             ->  [0]\n```\n\n## Signature\n\n```java\npublic int[] prefixCounts(String[] words, String[] queries)\n```\n\n## Target complexity\n\nO(total characters) to build, **O(query length)** per query."
-      },
+      }
+    ],
+    "7": [
       {
         "slug": "longest-substring-without-repeating-characters",
         "difficulty": "Medium",
