@@ -1,20 +1,9 @@
 {
-  "generated": 1798648451.1398542,
-  "generated_iso": "2026-12-31T00:34:11.139854",
+  "generated": 1798648641.233289,
+  "generated_iso": "2026-12-31T00:37:21.233289",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "build-array-from-permutation",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Simulation"
-      ],
-      "overdue_days": 2,
-      "statement": "# Build Array from Permutation\n\nLeetCode 1920 \u00b7 Easy \u00b7 https://leetcode.com/problems/build-array-from-permutation/\n\n## Brief\n\n`nums` is a permutation of `0..n-1`. Return `ans` where `ans[i] = nums[nums[i]]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `0 <= nums[i] < nums.length`, all distinct\n\n## Examples\n\n```\n[0,2,1,5,3,4]  ->  [0,1,2,4,5,3]\n[5,0,1,2,3,4]  ->  [4,5,0,1,2,3]\n```\n\n## Signature\n\n```java\npublic int[] buildArray(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The follow-up asks for O(1) extra space."
-    },
     {
       "slug": "p-grid-dfs-region",
       "difficulty": "Drill",
@@ -107,6 +96,16 @@
   ],
   "upcoming": {
     "1": [
+      {
+        "slug": "build-array-from-permutation",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Simulation"
+        ],
+        "statement": "# Build Array from Permutation\n\nLeetCode 1920 \u00b7 Easy \u00b7 https://leetcode.com/problems/build-array-from-permutation/\n\n## Brief\n\n`nums` is a permutation of `0..n-1`. Return `ans` where `ans[i] = nums[nums[i]]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `0 <= nums[i] < nums.length`, all distinct\n\n## Examples\n\n```\n[0,2,1,5,3,4]  ->  [0,1,2,4,5,3]\n[5,0,1,2,3,4]  ->  [4,5,0,1,2,3]\n```\n\n## Signature\n\n```java\npublic int[] buildArray(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The follow-up asks for O(1) extra space."
+      },
       {
         "slug": "p-heap-comparator",
         "difficulty": "Drill",
