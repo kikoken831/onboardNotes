@@ -1,20 +1,9 @@
 {
-  "generated": 1798648063.8741078,
-  "generated_iso": "2026-12-31T00:27:43.874108",
+  "generated": 1798648269.622216,
+  "generated_iso": "2026-12-31T00:31:09.622216",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-two-sum-seen-map",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Hash Table",
-        "Array"
-      ],
-      "overdue_days": 2,
-      "statement": "# Complement lookup in one pass\n\nTier 1 drill \u00b7 hash-counting \u00b7 unlocks LC 1, 167, 653\n\n## Brief\n\nGiven `nums` and a `target`, return the indices `[i, j]` of the two elements that sum\nto `target`, with `i < j`. Exactly one such pair exists. Return them in increasing\nindex order.\n\nSolve it in **one pass**.\n\n## Constraints\n\n- `2 <= nums.length <= 10^4`\n- `-10^9 <= nums[i], target <= 10^9`\n- exactly one valid answer exists\n\n## Examples\n\n```\n[2,7,11,15], 9  ->  [0,1]\n[3,2,4],     6  ->  [1,2]\n[3,3],       6  ->  [0,1]\n[0,4,3,0],   0  ->  [0,3]\n```\n\n## Signature\n\n```java\npublic int[] twoSumSeenMap(int[] nums, int target)\n```\n\n## Target complexity\n\nO(n) time, O(n) space, one pass."
-    },
     {
       "slug": "p-bs-first-gt",
       "difficulty": "Drill",
