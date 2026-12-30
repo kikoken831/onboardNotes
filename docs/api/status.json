@@ -1,19 +1,9 @@
 {
-  "generated": 1798646904.072695,
-  "generated_iso": "2026-12-31T00:08:24.072695",
+  "generated": 1798646994.7824042,
+  "generated_iso": "2026-12-31T00:09:54.782404",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bt-binary-strings",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Backtracking"
-      ],
-      "overdue_days": 3,
-      "statement": "# Generate every binary string of length n\n\nTier 1 drill \u00b7 backtracking \u00b7 unlocks LC 78, 22, 46\n\n## Brief\n\nReturn every binary string of length `n`, in **lexicographic order** (\"0\" before \"1\" at\nevery position). For `n = 0` return a list containing the single empty string.\n\n## Constraints\n\n- `0 <= n <= 14`\n\n## Examples\n\n```\nn = 2  ->  [\"00\",\"01\",\"10\",\"11\"]\nn = 0  ->  [\"\"]\nn = 1  ->  [\"0\",\"1\"]\nn = 3  ->  [\"000\",\"001\",\"010\",\"011\",\"100\",\"101\",\"110\",\"111\"]\n```\n\n## Signature\n\n```java\npublic List<String> binaryStrings(int n)\n```\n\n## Target complexity\n\nO(n \u00b7 2^n) \u2014 there are 2^n answers, each of length n."
-    },
     {
       "slug": "flipping-an-image",
       "difficulty": "Easy",
