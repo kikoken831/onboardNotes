@@ -1,20 +1,9 @@
 {
-  "generated": 1798637954.5401878,
-  "generated_iso": "2026-12-30T21:39:14.540188",
+  "generated": 1798637968.442063,
+  "generated_iso": "2026-12-30T21:39:28.442063",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-tree-level-order",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Tree",
-        "Breadth-First Search"
-      ],
-      "overdue_days": 3,
-      "statement": "# Level order with a size snapshot\n\nTier 1 drill \u00b7 iterative-traversal \u00b7 unlocks LC 102, 103, 107, 199, 637, 662\n\n## Brief\n\nReturn the level-order traversal as a `List<List<Integer>>` \u2014 one inner list per level,\ntop to bottom, left to right within a level.\n\n## Constraints\n\n- `0 <= node count <= 2000`\n\n## Examples\n\n```\n[3,9,20,null,null,15,7]  ->  [[3],[9,20],[15,7]]\n[]                       ->  []\n[1]                      ->  [[1]]\n[1,2,3,4]                ->  [[1],[2,3],[4]]\n```\n\n## Signature\n\n```java\npublic List<List<Integer>> levelOrder(TreeNode root)\n```\n\n## Target complexity\n\nO(n) time, O(w) space where w is the maximum level width."
-    },
     {
       "slug": "p-bt-binary-strings",
       "difficulty": "Drill",
