@@ -1,19 +1,9 @@
 {
-  "generated": 1798818699.703729,
-  "generated_iso": "2027-01-01T23:51:39.703729",
+  "generated": 1798818950.262971,
+  "generated_iso": "2027-01-01T23:55:50.262971",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-bs-count-occurrences",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Binary Search"
-      ],
-      "overdue_days": 1,
-      "statement": "# Count occurrences using both bounds\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 34\n\n## Brief\n\n`nums` is sorted ascending with duplicates. Return how many times `target` occurs.\n\nMust be O(log n) \u2014 a linear scan is not accepted.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- sorted ascending\n\n## Examples\n\n```\n[5,7,7,8,8,10], 8  ->  2\n[5,7,7,8,8,10], 6  ->  0\n[2,2,2,2],      2  ->  4\n[],             1  ->  0\n[1],            1  ->  1\n```\n\n## Signature\n\n```java\npublic int bsCountOccurrences(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
-    },
     {
       "slug": "build-array-from-permutation",
       "difficulty": "Easy",
@@ -80,6 +70,15 @@
           "Recursion"
         ],
         "statement": "# Power of Two\n\nLeetCode 231 \u00b7 Easy \u00b7 https://leetcode.com/problems/power-of-two/\n\n## Brief\n\nReturn whether `n == 2^x` for some integer `x >= 0`.\n\n## Constraints\n\n- `-2^31 <= n <= 2^31 - 1`\n\n## Examples\n\n```\n1   ->  true     2^0\n16  ->  true\n3   ->  false\n```\n\n## Signature\n\n```java\npublic boolean isPowerOfTwo(int n)\n```\n\n## Target complexity\n\nO(1)."
+      },
+      {
+        "slug": "p-bs-count-occurrences",
+        "difficulty": "Drill",
+        "tier": 1,
+        "patterns": [
+          "Binary Search"
+        ],
+        "statement": "# Count occurrences using both bounds\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 34\n\n## Brief\n\n`nums` is sorted ascending with duplicates. Return how many times `target` occurs.\n\nMust be O(log n) \u2014 a linear scan is not accepted.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- sorted ascending\n\n## Examples\n\n```\n[5,7,7,8,8,10], 8  ->  2\n[5,7,7,8,8,10], 6  ->  0\n[2,2,2,2],      2  ->  4\n[],             1  ->  0\n[1],            1  ->  1\n```\n\n## Signature\n\n```java\npublic int bsCountOccurrences(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
       }
     ],
     "2": [
