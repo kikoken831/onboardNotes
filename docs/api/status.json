@@ -1,19 +1,9 @@
 {
-  "generated": 1798820446.718097,
-  "generated_iso": "2027-01-02T00:20:46.718097",
+  "generated": 1798820976.90749,
+  "generated_iso": "2027-01-02T00:29:36.907490",
   "total_solved": 131,
   "total_implemented": 306,
   "due": [
-    {
-      "slug": "p-heap-comparator",
-      "difficulty": "Drill",
-      "tier": 1,
-      "patterns": [
-        "Heap (Priority Queue)"
-      ],
-      "overdue_days": 0,
-      "statement": "# PriorityQueue over int[] with a comparator\n\nTier 1 drill \u00b7 heap \u00b7 unlocks LC 973, 253, 1046, 692\n\n## Brief\n\nGiven `points` as `{x, y}` pairs, return the `k` closest to the origin by Euclidean\ndistance, sorted ascending by distance. Break ties by `x`, then by `y`, so the answer is\nunique.\n\n## Constraints\n\n- `0 <= points.length <= 10^4`\n- `-10^4 <= x, y <= 10^4`\n- `0 <= k <= points.length`\n\n## Examples\n\n```\n[[1,3],[-2,2]], k=1        ->  [[-2,2]]\n[[3,3],[5,-1],[-2,4]], k=2 ->  [[3,3],[-2,4]]\n[], k=0                    ->  []\n[[0,0]], k=1               ->  [[0,0]]\n[[1,0],[0,1]], k=2         ->  [[0,1],[1,0]]   (equal distance; x breaks the tie)\n```\n\n## Signature\n\n```java\npublic int[][] kClosest(int[][] points, int k)\n```\n\n## Target complexity\n\nO(n log k)."
-    },
     {
       "slug": "p-char-frequency",
       "difficulty": "Drill",
