@@ -1,21 +1,9 @@
 {
-  "generated": 1798888325.542668,
-  "generated_iso": "2027-01-02T19:12:05.542668",
+  "generated": 1798888369.0303712,
+  "generated_iso": "2027-01-02T19:12:49.030371",
   "total_solved": 131,
   "total_implemented": 306,
-  "due": [
-    {
-      "slug": "build-array-from-permutation",
-      "difficulty": "Easy",
-      "tier": 2,
-      "patterns": [
-        "Array",
-        "Simulation"
-      ],
-      "overdue_days": 0,
-      "statement": "# Build Array from Permutation\n\nLeetCode 1920 \u00b7 Easy \u00b7 https://leetcode.com/problems/build-array-from-permutation/\n\n## Brief\n\n`nums` is a permutation of `0..n-1`. Return `ans` where `ans[i] = nums[nums[i]]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `0 <= nums[i] < nums.length`, all distinct\n\n## Examples\n\n```\n[0,2,1,5,3,4]  ->  [0,1,2,4,5,3]\n[5,0,1,2,3,4]  ->  [4,5,0,1,2,3]\n```\n\n## Signature\n\n```java\npublic int[] buildArray(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The follow-up asks for O(1) extra space."
-    }
-  ],
+  "due": [],
   "upcoming": {
     "1": [
       {
@@ -66,6 +54,16 @@
           "Binary Search"
         ],
         "statement": "# Count occurrences using both bounds\n\nTier 1 drill \u00b7 binary-search \u00b7 unlocks LC 34\n\n## Brief\n\n`nums` is sorted ascending with duplicates. Return how many times `target` occurs.\n\nMust be O(log n) \u2014 a linear scan is not accepted.\n\n## Constraints\n\n- `0 <= nums.length <= 10^4`\n- sorted ascending\n\n## Examples\n\n```\n[5,7,7,8,8,10], 8  ->  2\n[5,7,7,8,8,10], 6  ->  0\n[2,2,2,2],      2  ->  4\n[],             1  ->  0\n[1],            1  ->  1\n```\n\n## Signature\n\n```java\npublic int bsCountOccurrences(int[] nums, int target)\n```\n\n## Target complexity\n\nO(log n) time, O(1) space."
+      },
+      {
+        "slug": "build-array-from-permutation",
+        "difficulty": "Easy",
+        "tier": 2,
+        "patterns": [
+          "Array",
+          "Simulation"
+        ],
+        "statement": "# Build Array from Permutation\n\nLeetCode 1920 \u00b7 Easy \u00b7 https://leetcode.com/problems/build-array-from-permutation/\n\n## Brief\n\n`nums` is a permutation of `0..n-1`. Return `ans` where `ans[i] = nums[nums[i]]`.\n\n## Constraints\n\n- `1 <= nums.length <= 1000`\n- `0 <= nums[i] < nums.length`, all distinct\n\n## Examples\n\n```\n[0,2,1,5,3,4]  ->  [0,1,2,4,5,3]\n[5,0,1,2,3,4]  ->  [4,5,0,1,2,3]\n```\n\n## Signature\n\n```java\npublic int[] buildArray(int[] nums)\n```\n\n## Target complexity\n\nO(n) time. The follow-up asks for O(1) extra space."
       },
       {
         "slug": "richest-customer-wealth",
